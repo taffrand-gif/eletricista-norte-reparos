@@ -6,6 +6,11 @@
   "framework": "vite",
   "redirects": [
     {
+      "source": "/eletricista-macedo-cavaleiros",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
       "source": "/eletricista-tavora",
       "destination": "/eletricista-tavora",
       "statusCode": 410
