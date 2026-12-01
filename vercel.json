@@ -6,6 +6,11 @@
   "framework": "vite",
   "redirects": [
     {
+      "source": "/eletricista-casa-do-povo-e-sede-da-junta-de-freguesia",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
       "source": "/eletricista-borba-de-godim",
       "destination": "/",
       "statusCode": 410

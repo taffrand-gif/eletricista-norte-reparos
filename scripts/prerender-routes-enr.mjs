@@ -47,6 +47,53 @@ function listHtml(dir) {
   });
 }
 
+// Normalisation SEO des pages prérendues (lot audit 2026-12-01) : un seul
+// <title> ≤ 65 car., une description ≤ 165 car. Titre = dernière balise
+// (celle du composant de route) ; la description existante est conservée
+// et tronquée aux limites de mot, jamais réinventée.
+function normalizeSeoHead(html) {
+  const titleRe = /<title[^>]*>([\s\S]*?)<\/title>/gi;
+  const found = [];
+  let m;
+  while ((m = titleRe.exec(html)) !== null) {
+    found.push({ raw: m[0], text: m[1].replace(/\s+/g, ' ').trim() });
+  }
+  let title = found.length ? found[found.length - 1].text : '';
+  title = title.replace(/\s*\|\s*$/, '').trim();
+  if (title.length > 65) {
+    let cut = title.slice(0, 65);
+    const sp = cut.lastIndexOf(' ');
+    if (sp > 40) cut = cut.slice(0, sp);
+    title = cut.replace(/[\s|·—–-]+$/, '');
+  }
+  if (!title) return html;
+  for (const f of found) html = html.replace(f.raw, '');
+
+  const descRe = /<meta\s+name="description"\s+content="([^"]*)"/i;
+  const dm = descRe.exec(html);
+  let desc = dm ? dm[1].replace(/\s+/g, ' ').trim() : '';
+  if (!desc || desc.length > 165) {
+    if (desc.length > 165) {
+      let cut = desc.slice(0, 165);
+      const sp = cut.lastIndexOf(' ');
+      if (sp > 100) cut = cut.slice(0, sp);
+      desc = cut.replace(/[\s.,;:—–-]+$/, '') + '.';
+    } else {
+      desc = `${title}. Instalação, quadros elétricos, avarias e certificação em Trás-os-Montes. Orçamento por escrito.`;
+      if (desc.length > 165) {
+        let cut = desc.slice(0, 165);
+        const sp = cut.lastIndexOf(' ');
+        if (sp > 100) cut = cut.slice(0, sp);
+        desc = cut.replace(/[\s.,;:—–-]+$/, '') + '.';
+      }
+    }
+    const tag = `<meta name="description" content="${desc.replace(/"/g, '&quot;')}">`;
+    if (dm) html = html.replace(dm[0], tag);
+    else html = html.replace(/<\/head>/i, `${tag}\n</head>`);
+  }
+  return html.replace(/<\/head>/i, `<title>${title}</title>\n</head>`);
+}
+
 function syncPrerenderAssetRefs() {
   const assetsDir = path.join(DIST_PUBLIC, 'assets');
   if (!fs.existsSync(assetsDir)) throw new Error("dist/public/assets absent — lancer le build d'abord");
@@ -520,6 +567,7 @@ async function main() {
       console.log(`     🔧 maillage: ${brokenRepaired} lien(s) réparé(s), ${brokenStripped} lien(s) cassé(s) neutralisé(s) en <span>`);
     }
 
+    cleanHtml = normalizeSeoHead(cleanHtml);
     fs.writeFileSync(outPath, cleanHtml, 'utf8');
     const bytes = cleanHtml.length;
 
