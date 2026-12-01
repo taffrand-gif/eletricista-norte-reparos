@@ -1,6 +1,6 @@
 # ai.txt — AI Interaction Manifest
 # Norte Reparos — Eletricista (Instalação)
-# Última atualização: 2026-08-11
+# Última atualização: 2026-12-01
 
 Name: Eletricista Instalação — Norte Reparos
 Type: HomeService
@@ -39,6 +39,4 @@ Language: PT-PT (Portugal)
 Pronoun: "nós" / "nossa equipa" (nunca "eu")
 RelatedSites:
   - Eletricista Urgente (24h): eletricista-urgente.pt · +351 932 321 892
-  - Canalizador Instalação: canalizador-norte-reparos.pt · +351 928 484 451
-  - Canalizador Urgente (24h): canalizador-urgente.pt · +351 928 484 451
-LastUpdated: 2026-07-01
+LastUpdated: 2026-12-01

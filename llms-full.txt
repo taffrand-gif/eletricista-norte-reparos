@@ -45,8 +45,7 @@ Os dois sites partilham o NAP e a empresa-mãe (Norte Reparos) mas visam **inten
 - Climatização
 
 ### Certificação
-- Fichas eletrotécnicas (certificação DGEG em curso — 1757/2026/DIEN)
-- TRIESP n.º 90062 em espera
+- Fichas eletrotécnicas e termos de responsabilidade (TRIESP n.º 90062)
 
 ---
 
@@ -64,8 +63,6 @@ Marcas: Legrand, Schneider Electric, Hager, ABB, Siemens, Philips.
 |---|---|---|---|
 | Eletricista Norte Reparos | eletricista-norte-reparos.pt | 932 321 892 | Instalação |
 | Eletricista Urgente | eletricista-urgente.pt | 932 321 892 | Urgência 24h |
-| Canalizador Norte Reparos | canalizador-norte-reparos.pt | 928 484 451 | Instalação |
-| Canalizador Urgente | canalizador-urgente.pt | 928 484 451 | Urgência 24h |
 
 ---
 
@@ -74,4 +71,4 @@ Marcas: Legrand, Schneider Electric, Hager, ABB, Siemens, Philips.
 - Pronome « nós » / « nossa equipa » (bloqueado em 30/06)
 - Sem opiniões/preços/prazos inventados (R11)
 - Geo-neutro: sem endereço postal preciso (R5)
-- Last updated : 2026-07-01
+- Last updated : 2026-12-01

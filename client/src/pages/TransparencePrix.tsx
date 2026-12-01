@@ -89,8 +89,8 @@ export default function TransparencePrix() {
  // FAQ Prix
  const faqPrix = [
  {
- question: "Porque os vossos preços são 15-20% mais elevados que a concorrência?",
- answer: "Os nossos preços refletem a qualidade superior do serviço: eletricistas com vasta experiência em Trás-os-Montes, materiais de marcas profissionais reconhecidas, garantia sobre os trabalhos realizados, chegada garantida Atendimento mediante confirmação, e trabalho conforme legislação portuguesa. Não fazemos trabalhos 'baratos' que falham em 6 meses. Investimos em formação contínua e equipamento profissional. O barato sai caro em eletricidade - um trabalho mal feito pode causar incêndios."
+ question: "Porque é que os vossos preços não são os mais baratos?",
+ answer: "Os nossos preços refletem a mão de obra e os materiais de cada trabalho, sempre com orçamento por escrito antes de intervir e fatura no final. O técnico responsável tem TRIESP n.º 90062 e a intervenção segue a legislação portuguesa. Se surgirem problemas adicionais durante a intervenção, paramos e explicamos antes de continuar."
  },
  {
  question: "O preço final pode ser diferente do orçamento?",
@@ -277,7 +277,7 @@ export default function TransparencePrix() {
  <div className="text-center mb-16">
  <h2 className="text-4xl md:text-5xl font-black mb-4">
  Porque os Nossos Preços São<br />
- <span className="text-[var(--site-primary)]">15-20% Mais Elevados?</span>
+ <span className="text-[var(--site-primary)]">Diferentes da Concorrência?</span>
  </h2>
  <p className="text-xl text-gray-600">
  Transparência total: eis onde vai o seu dinheiro
