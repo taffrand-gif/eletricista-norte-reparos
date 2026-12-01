@@ -6,6 +6,31 @@
   "framework": "vite",
   "redirects": [
     {
+      "source": "/eletricista-tavora",
+      "destination": "/eletricista-tavora",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhor-avaria-tavora",
+      "destination": "/melhor-avaria-tavora",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhor-certificacao-dgeg-tavora",
+      "destination": "/melhor-certificacao-dgeg-tavora",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhor-iluminacao-led-tavora",
+      "destination": "/melhor-iluminacao-led-tavora",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhor-quadro-eletrico-tavora",
+      "destination": "/melhor-quadro-eletrico-tavora",
+      "statusCode": 410
+    },
+    {
       "source": "/melhores-alarmes-casa",
       "destination": "/melhores-alarmes-casa",
       "statusCode": 410
@@ -698,8 +723,8 @@
     },
     {
       "source": "/melhor-avaria-tavira",
-      "destination": "/melhor-avaria-tavora",
-      "statusCode": 301
+      "destination": "/melhor-avaria-tavira",
+      "statusCode": 410
     },
     {
       "source": "/melhor-carregador-ve-tavira",
@@ -708,13 +733,13 @@
     },
     {
       "source": "/melhor-certificacao--tavira",
-      "destination": "/eletricista-tavora",
-      "statusCode": 301
+      "destination": "/melhor-certificacao--tavira",
+      "statusCode": 410
     },
     {
       "source": "/melhor-iluminacao-led-tavira",
-      "destination": "/melhor-iluminacao-led-tavora",
-      "statusCode": 301
+      "destination": "/melhor-iluminacao-led-tavira",
+      "statusCode": 410
     },
     {
       "source": "/melhor-painel-solar-tavira",
@@ -723,8 +748,8 @@
     },
     {
       "source": "/melhor-quadro-eletrico-tavira",
-      "destination": "/melhor-quadro-eletrico-tavora",
-      "statusCode": 301
+      "destination": "/melhor-quadro-eletrico-tavira",
+      "statusCode": 410
     },
     {
       "source": "/eletricista-alfndega-da-fe",
@@ -2378,8 +2403,8 @@
     },
     {
       "source": "/melhor-carregador-ve-tavora",
-      "destination": "/eletricista-tavora",
-      "statusCode": 301
+      "destination": "/melhor-carregador-ve-tavora",
+      "statusCode": 410
     },
     {
       "source": "/melhor-carregador-ve-vila-real",
@@ -2428,8 +2453,8 @@
     },
     {
       "source": "/melhor-painel-solar-tavora",
-      "destination": "/eletricista-tavora",
-      "statusCode": 301
+      "destination": "/melhor-painel-solar-tavora",
+      "statusCode": 410
     },
     {
       "source": "/melhor-painel-solar-vila-real",
@@ -3668,8 +3693,8 @@
     },
     {
       "source": "/eletricista-t%C3%A1vora",
-      "destination": "/eletricista-tavora",
-      "statusCode": 301
+      "destination": "/eletricista-t%C3%A1vora",
+      "statusCode": 410
     },
     {
       "source": "/eletricista-campo-de-v%C3%ADboras",
