@@ -20,7 +20,7 @@ Uma das melhores melhorias que pode fazer é trocar todas as lâmpadas halógena
 
 ## Certificação para venda ou arrendamento
 
-Se vai colocar a sua casa em Mirandela no mercado de arrendamento, é obrigatório ter certificado de eficiência energética. E se fizer obras elétricas, vai precisar de certificado de exploração. Emitimos ambos — preços fixos, documentação entregue em 48h.
+Se vai colocar a sua casa em Mirandela no mercado de arrendamento, é obrigatório ter certificado de eficiência energética. E se fizer obras elétricas, vai precisar de certificado de exploração. Emitimos ambos — preços fixos, documentação por escrito.
 
 ## Cobertura e preços
 

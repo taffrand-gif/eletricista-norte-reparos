@@ -532,7 +532,7 @@ keywords: ["iluminação jardim", "iluminação exterior", "LED jardim", "solar 
 ### Resposta Rápida
 
 - **30-60 minutos** em Bragança, Mirandela, Macedo
-- Orçamento 24-48h
+- Orçamento por escrito
 - Instalação agendada
 - Demonstração produtos
 
