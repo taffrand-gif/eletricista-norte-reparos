@@ -6,6 +6,36 @@
   "framework": "vite",
   "redirects": [
     {
+      "source": "/eletricista-borba-de-godim",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-colo-de-pito",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-mezio",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-monteiras",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-baldos",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-vila-garcia",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
       "source": "/eletricista-tavora",
       "destination": "/eletricista-tavora",
       "statusCode": 410

@@ -33,7 +33,7 @@ export default function StructuredData() {
  "Freixo de Espada à Cinta", "Miranda do Douro",
  // Raio 60-90km
  "Chaves", "Vila Real", "Montalegre", "Boticas", "Alijó", "Sabrosa", "Ribeira de Pena", "Vila Pouca de Aguiar",
- // Raio 90-130km
+ // Raio 125 km = marge sous la limite de 130 km par route
  "Lamego", "Peso da Régua", "Mesão Frio", "Tabuaço", "Armamar",
  "Vila Nova de Foz Côa", "Sernancelhe", "Penedono", "São João da Pesqueira", "Mondim de Basto"
  ];
@@ -73,7 +73,7 @@ export default function StructuredData() {
  "latitude": "41.5362124",
  "longitude": "-6.9560267"
  },
- "geoRadius": "130000"
+ "geoRadius": "125000"
  },
  {
  "@type": "City",
@@ -108,7 +108,7 @@ export default function StructuredData() {
  "latitude": "41.5362124",
  "longitude": "-6.9560267"
  },
- "geoRadius": "130000"
+ "geoRadius": "125000"
  },
  "hasOfferCatalog": {
  "@type": "OfferCatalog",
@@ -363,7 +363,7 @@ export default function StructuredData() {
  "name": "Qual é a zona de cobertura?",
  "acceptedAnswer": {
  "@type": "Answer",
- "text": "Cobrimos toda a região de Trás-os-Montes num raio de 130 km, incluindo Bragança, Mirandela, Trás-os-Montes, Miranda do Douro, Vinhais, Chaves, Vila Real, Mogadouro, Torre de Moncorvo, Freixo de Espada à Cinta, Valpaços e Alfândega da Fé."
+ "text": "Servimos localidades até 130 km por estrada a partir de Macedo de Cavaleiros, incluindo Bragança, Mirandela, Trás-os-Montes, Miranda do Douro, Vinhais, Chaves, Vila Real, Mogadouro, Torre de Moncorvo, Freixo de Espada à Cinta, Valpaços e Alfândega da Fé."
  }
  },
  {
