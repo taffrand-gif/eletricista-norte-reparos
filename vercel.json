@@ -6,6 +6,211 @@
   "framework": "vite",
   "redirects": [
     {
+      "source": "/melhores-alarmes-casa",
+      "destination": "/melhores-alarmes-casa",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-alicates-eletricista",
+      "destination": "/melhores-alicates-eletricista",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-apliques-parede",
+      "destination": "/melhores-apliques-parede",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-brocas-betao-eletricista",
+      "destination": "/melhores-brocas-betao-eletricista",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-cabos-eletricos-instalacao",
+      "destination": "/melhores-cabos-eletricos-instalacao",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-caixas-ferramentas-eletricista",
+      "destination": "/melhores-caixas-ferramentas-eletricista",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-camaras-vigilancia",
+      "destination": "/melhores-camaras-vigilancia",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-cameras-termicas",
+      "destination": "/melhores-cameras-termicas",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-candeeiros-teto",
+      "destination": "/melhores-candeeiros-teto",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-chaves-fendas-isoladas",
+      "destination": "/melhores-chaves-fendas-isoladas",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-convectores-eletricos",
+      "destination": "/melhores-convectores-eletricos",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-desumidificadores",
+      "destination": "/melhores-desumidificadores",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-detetores-fumo",
+      "destination": "/melhores-detetores-fumo",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-detetores-monoxido",
+      "destination": "/melhores-detetores-monoxido",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-detetores-tensao",
+      "destination": "/melhores-detetores-tensao",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-disjuntores-casa",
+      "destination": "/melhores-disjuntores-casa",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-downlights-encastrar",
+      "destination": "/melhores-downlights-encastrar",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-estores-eletricos",
+      "destination": "/melhores-estores-eletricos",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-extensoes-eletricas-profissionais",
+      "destination": "/melhores-extensoes-eletricas-profissionais",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-fechaduras-eletricas",
+      "destination": "/melhores-fechaduras-eletricas",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-fitas-isoladoras",
+      "destination": "/melhores-fitas-isoladoras",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-fitas-led",
+      "destination": "/melhores-fitas-led",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-focos-led-exterior",
+      "destination": "/melhores-focos-led-exterior",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-interruptores-inteligentes",
+      "destination": "/melhores-interruptores-inteligentes",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-interruptores-wifi",
+      "destination": "/melhores-interruptores-wifi",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-lampadas-inteligentes",
+      "destination": "/melhores-lampadas-inteligentes",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-lampadas-led-casa",
+      "destination": "/melhores-lampadas-led-casa",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-lanternas-trabalho",
+      "destination": "/melhores-lanternas-trabalho",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-luzes-emergencia",
+      "destination": "/melhores-luzes-emergencia",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-motores-portao",
+      "destination": "/melhores-motores-portao",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-multimetros-eletricista",
+      "destination": "/melhores-multimetros-eletricista",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-passa-cabos-guias",
+      "destination": "/melhores-passa-cabos-guias",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-projetores-exterior",
+      "destination": "/melhores-projetores-exterior",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-protetores-sobretensao",
+      "destination": "/melhores-protetores-sobretensao",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-purificadores-ar",
+      "destination": "/melhores-purificadores-ar",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-radiadores-oleo",
+      "destination": "/melhores-radiadores-oleo",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-sensores-movimento",
+      "destination": "/melhores-sensores-movimento",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-testadores-tomadas",
+      "destination": "/melhores-testadores-tomadas",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-tomadas-inteligentes",
+      "destination": "/melhores-tomadas-inteligentes",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-ups-protetor-computador",
+      "destination": "/melhores-ups-protetor-computador",
+      "statusCode": 410
+    },
+    {
+      "source": "/melhores-videoporteiros",
+      "destination": "/melhores-videoporteiros",
+      "statusCode": 410
+    },
+    {
       "source": "/eletricista-andavas",
       "destination": "/eletricista-andavas",
       "statusCode": 410
