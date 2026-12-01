@@ -6,6 +6,226 @@
   "framework": "vite",
   "redirects": [
     {
+      "source": "/avaria-eletrica-armamar",
+      "destination": "/avaria-eletrica-armamar",
+      "statusCode": 410
+    },
+    {
+      "source": "/avaria-eletrica-chaves",
+      "destination": "/avaria-eletrica-chaves",
+      "statusCode": 410
+    },
+    {
+      "source": "/avaria-eletrica-ervedosa-do-douro",
+      "destination": "/avaria-eletrica-ervedosa-do-douro",
+      "statusCode": 410
+    },
+    {
+      "source": "/avaria-eletrica-favaios",
+      "destination": "/avaria-eletrica-favaios",
+      "statusCode": 410
+    },
+    {
+      "source": "/avaria-eletrica-torre-de-moncorvo",
+      "destination": "/avaria-eletrica-torre-de-moncorvo",
+      "statusCode": 410
+    },
+    {
+      "source": "/avaria-eletrica-valpacos",
+      "destination": "/avaria-eletrica-valpacos",
+      "statusCode": 410
+    },
+    {
+      "source": "/avaria-eletrica-vilar-de-macada",
+      "destination": "/avaria-eletrica-vilar-de-macada",
+      "statusCode": 410
+    },
+    {
+      "source": "/avaria-eletrica-vimioso",
+      "destination": "/avaria-eletrica-vimioso",
+      "statusCode": 410
+    },
+    {
+      "source": "/iluminacao-almendra",
+      "destination": "/iluminacao-almendra",
+      "statusCode": 410
+    },
+    {
+      "source": "/iluminacao-boticas",
+      "destination": "/iluminacao-boticas",
+      "statusCode": 410
+    },
+    {
+      "source": "/iluminacao-braganca",
+      "destination": "/iluminacao-braganca",
+      "statusCode": 410
+    },
+    {
+      "source": "/iluminacao-izeda",
+      "destination": "/iluminacao-izeda",
+      "statusCode": 410
+    },
+    {
+      "source": "/iluminacao-lamego",
+      "destination": "/iluminacao-lamego",
+      "statusCode": 410
+    },
+    {
+      "source": "/iluminacao-macedo-de-cavaleiros",
+      "destination": "/iluminacao-macedo-de-cavaleiros",
+      "statusCode": 410
+    },
+    {
+      "source": "/iluminacao-mesao-frio",
+      "destination": "/iluminacao-mesao-frio",
+      "statusCode": 410
+    },
+    {
+      "source": "/iluminacao-mondim-da-beira",
+      "destination": "/iluminacao-mondim-da-beira",
+      "statusCode": 410
+    },
+    {
+      "source": "/iluminacao-pedras-salgadas",
+      "destination": "/iluminacao-pedras-salgadas",
+      "statusCode": 410
+    },
+    {
+      "source": "/iluminacao-vidago",
+      "destination": "/iluminacao-vidago",
+      "statusCode": 410
+    },
+    {
+      "source": "/iluminacao-vila-flor",
+      "destination": "/iluminacao-vila-flor",
+      "statusCode": 410
+    },
+    {
+      "source": "/iluminacao-vila-franca-das-naves",
+      "destination": "/iluminacao-vila-franca-das-naves",
+      "statusCode": 410
+    },
+    {
+      "source": "/quadro-eletrico-carrazedo-de-montenegro",
+      "destination": "/quadro-eletrico-carrazedo-de-montenegro",
+      "statusCode": 410
+    },
+    {
+      "source": "/quadro-eletrico-mesao-frio",
+      "destination": "/quadro-eletrico-mesao-frio",
+      "statusCode": 410
+    },
+    {
+      "source": "/quadro-eletrico-mirandela",
+      "destination": "/quadro-eletrico-mirandela",
+      "statusCode": 410
+    },
+    {
+      "source": "/quadro-eletrico-montalegre",
+      "destination": "/quadro-eletrico-montalegre",
+      "statusCode": 410
+    },
+    {
+      "source": "/quadro-eletrico-moucos",
+      "destination": "/quadro-eletrico-moucos",
+      "statusCode": 410
+    },
+    {
+      "source": "/quadro-eletrico-murca",
+      "destination": "/quadro-eletrico-murca",
+      "statusCode": 410
+    },
+    {
+      "source": "/quadro-eletrico-peso-da-regua",
+      "destination": "/quadro-eletrico-peso-da-regua",
+      "statusCode": 410
+    },
+    {
+      "source": "/quadro-eletrico-sernancelhe",
+      "destination": "/quadro-eletrico-sernancelhe",
+      "statusCode": 410
+    },
+    {
+      "source": "/quadro-eletrico-vidago",
+      "destination": "/quadro-eletrico-vidago",
+      "statusCode": 410
+    },
+    {
+      "source": "/quadro-eletrico-vila-flor",
+      "destination": "/quadro-eletrico-vila-flor",
+      "statusCode": 410
+    },
+    {
+      "source": "/sem-luz-boticas",
+      "destination": "/sem-luz-boticas",
+      "statusCode": 410
+    },
+    {
+      "source": "/sem-luz-cambres",
+      "destination": "/sem-luz-cambres",
+      "statusCode": 410
+    },
+    {
+      "source": "/sem-luz-carrazedo-de-montenegro",
+      "destination": "/sem-luz-carrazedo-de-montenegro",
+      "statusCode": 410
+    },
+    {
+      "source": "/sem-luz-cedovim",
+      "destination": "/sem-luz-cedovim",
+      "statusCode": 410
+    },
+    {
+      "source": "/sem-luz-chaves",
+      "destination": "/sem-luz-chaves",
+      "statusCode": 410
+    },
+    {
+      "source": "/sem-luz-macedo-de-cavaleiros",
+      "destination": "/sem-luz-macedo-de-cavaleiros",
+      "statusCode": 410
+    },
+    {
+      "source": "/sem-luz-mesao-frio",
+      "destination": "/sem-luz-mesao-frio",
+      "statusCode": 410
+    },
+    {
+      "source": "/sem-luz-mondim-da-beira",
+      "destination": "/sem-luz-mondim-da-beira",
+      "statusCode": 410
+    },
+    {
+      "source": "/sem-luz-penedono",
+      "destination": "/sem-luz-penedono",
+      "statusCode": 410
+    },
+    {
+      "source": "/sem-luz-pinhao",
+      "destination": "/sem-luz-pinhao",
+      "statusCode": 410
+    },
+    {
+      "source": "/sem-luz-torre-de-moncorvo",
+      "destination": "/sem-luz-torre-de-moncorvo",
+      "statusCode": 410
+    },
+    {
+      "source": "/sem-luz-vila-franca-das-naves",
+      "destination": "/sem-luz-vila-franca-das-naves",
+      "statusCode": 410
+    },
+    {
+      "source": "/sem-luz-vila-real",
+      "destination": "/sem-luz-vila-real",
+      "statusCode": 410
+    },
+    {
+      "source": "/sem-luz-vilarandelo",
+      "destination": "/sem-luz-vilarandelo",
+      "statusCode": 410
+    },
+    {
       "source": "/sitemap-plain.xml",
       "destination": "/sitemap.xml",
       "statusCode": 301
@@ -398,8 +618,8 @@
     },
     {
       "source": "/quadros-eletricos-mesao-frio",
-      "destination": "/quadro-eletrico-mesao-frio",
-      "statusCode": 301
+      "destination": "/quadros-eletricos-mesao-frio",
+      "statusCode": 410
     },
     {
       "source": "/quadros-eletricos-miranda-do-douro",
@@ -413,8 +633,8 @@
     },
     {
       "source": "/quadros-eletricos-mirandela",
-      "destination": "/quadro-eletrico-mirandela",
-      "statusCode": 301
+      "destination": "/quadros-eletricos-mirandela",
+      "statusCode": 410
     },
     {
       "source": "/quadros-eletricos-modernizacao",
@@ -443,8 +663,8 @@
     },
     {
       "source": "/quadros-eletricos-montalegre",
-      "destination": "/quadro-eletrico-montalegre",
-      "statusCode": 301
+      "destination": "/quadros-eletricos-montalegre",
+      "statusCode": 410
     },
     {
       "source": "/quadros-eletricos-penedono",
@@ -473,8 +693,8 @@
     },
     {
       "source": "/quadros-eletricos-sernancelhe",
-      "destination": "/quadro-eletrico-sernancelhe",
-      "statusCode": 301
+      "destination": "/quadros-eletricos-sernancelhe",
+      "statusCode": 410
     },
     {
       "source": "/quadros-eletricos-tabuaco",
