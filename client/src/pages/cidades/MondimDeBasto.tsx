@@ -8,6 +8,7 @@ import { businessInfo, getCityAddress } from '@/../../shared/napConfig';
 import { getCidadesProximas } from '@/data/cidadesProximas';
 import { useEffect } from 'react';
 import { Phone, Clock, MapPin, Shield, Zap, CheckCircle } from 'lucide-react';
+import FreguesiasList from '@/components/FreguesiasList';
 export default function MondimDeBasto() {
  useEffect(() => {
  document.title = "Eletricista Mondim de Basto 24h | 932 321 892";
@@ -134,6 +135,7 @@ export default function MondimDeBasto() {
  </div>
  </section>
  {/* Cidades Próximas - Internal Linking */}
+      <FreguesiasList concelho="Mondim de Basto" />
  <CidadesProximas
  currentCity="Mondim de Basto"
  cidades={cidadesProximas}

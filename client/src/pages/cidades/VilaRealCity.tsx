@@ -8,6 +8,7 @@ import { businessInfo, getCityAddress } from '@/../../shared/napConfig';
 import { getCidadesProximas } from '@/data/cidadesProximas';
 import { useEffect } from 'react';
 import { Phone, Clock, MapPin, Shield, Zap, CheckCircle } from 'lucide-react';
+import FreguesiasList from '@/components/FreguesiasList';
 export default function VilaRealCity() {
  useEffect(() => {
  document.title = "Eletricista Vila Pouca Aguiar 24h | 932 321 892";
@@ -135,6 +136,7 @@ export default function VilaRealCity() {
  </div>
  </section>
  {/* Cidades Próximas - Internal Linking */}
+      <FreguesiasList concelho="Vila Pouca de Aguiar" />
  <CidadesProximas
  currentCity="Vila Pouca de Aguiar"
  cidades={cidadesProximas}

@@ -8,6 +8,7 @@ import { businessInfo, getCityAddress } from '@/../../shared/napConfig';
 import { getCidadesProximas } from '@/data/cidadesProximas';
 import { useEffect } from 'react';
 import { Phone, Clock, MapPin, Shield, Zap, CheckCircle } from 'lucide-react';
+import FreguesiasList from '@/components/FreguesiasList';
 export default function PesoDaRegua() {
  useEffect(() => {
  document.title = "Eletricista Peso da Régua 24h | 932 321 892";
@@ -135,6 +136,7 @@ export default function PesoDaRegua() {
  </div>
  </section>
  {/* Cidades Próximas - Internal Linking */}
+      <FreguesiasList concelho="Peso da Régua" />
  <CidadesProximas
  currentCity="Peso da Régua"
  cidades={cidadesProximas}

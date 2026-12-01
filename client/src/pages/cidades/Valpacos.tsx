@@ -8,6 +8,7 @@ import { businessInfo, getCityAddress } from '@/../../shared/napConfig';
 import { getCidadesProximas } from '@/data/cidadesProximas';
 import { useEffect } from 'react';
 import { Phone, Clock, MapPin, Shield, Zap, CheckCircle } from 'lucide-react';
+import FreguesiasList from '@/components/FreguesiasList';
 export default function Valpacos() {
  useEffect(() => {
  document.title = "Eletricista Urgente Valpaços ⚡ 24h | 932 321 892";
@@ -135,6 +136,7 @@ return (
  </div>
  </section>
  {/* Cidades Próximas - Internal Linking */}
+      <FreguesiasList concelho="Valpaços" />
  <CidadesProximas
  currentCity="Valpaços"
  cidades={cidadesProximas}

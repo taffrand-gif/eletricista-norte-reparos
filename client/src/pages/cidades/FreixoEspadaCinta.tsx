@@ -9,6 +9,7 @@ import { businessInfo, getCityAddress } from '@/../../shared/napConfig';
 import { getCidadesProximas } from '@/data/cidadesProximas';
 import { useEffect } from 'react';
 import { Phone, Zap, Shield, CheckCircle } from 'lucide-react';
+import FreguesiasList from '@/components/FreguesiasList';
 export default function FreixoEspadaCinta() {
  useEffect(() => {
  document.title = "Eletricista Freixo Espada à Cinta 24h | 932 321 892";
@@ -112,6 +113,7 @@ export default function FreixoEspadaCinta() {
  </section>
  {/* Related Cities - Maillage interno SEO */}
  {/* Cidades Próximas - Internal Linking */}
+      <FreguesiasList concelho="Freixo de Espada à Cinta" />
  <CidadesProximas
  currentCity="Freixo de Espada à Cinta"
  cidades={cidadesProximas}

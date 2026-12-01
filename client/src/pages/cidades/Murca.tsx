@@ -8,6 +8,7 @@ import { businessInfo, getCityAddress } from '@/../../shared/napConfig';
 import { getCidadesProximas } from '@/data/cidadesProximas';
 import { useEffect } from 'react';
 import { Phone, Clock, MapPin, Shield, Zap, CheckCircle } from 'lucide-react';
+import FreguesiasList from '@/components/FreguesiasList';
 export default function Murca() {
  useEffect(() => {
  document.title = "Eletricista Murça 24h | 932 321 892";
@@ -135,6 +136,7 @@ export default function Murca() {
  </div>
  </section>
  {/* Cidades Próximas - Internal Linking */}
+      <FreguesiasList concelho="Murça" />
  <CidadesProximas
  currentCity="Murça"
  cidades={cidadesProximas}

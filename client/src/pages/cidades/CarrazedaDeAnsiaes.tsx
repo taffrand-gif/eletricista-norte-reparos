@@ -8,6 +8,7 @@ import { businessInfo, getCityAddress } from '@/../../shared/napConfig';
 import { getCidadesProximas } from '@/data/cidadesProximas';
 import { useEffect } from 'react';
 import { Phone, Clock, MapPin, Shield, Zap, CheckCircle } from 'lucide-react';
+import FreguesiasList from '@/components/FreguesiasList';
 export default function CarrazedaDeAnsiaes() {
  useEffect(() => {
  document.title = "Eletricista Carrazeda Ansiães 24h | 932 321 892";
@@ -135,6 +136,7 @@ export default function CarrazedaDeAnsiaes() {
  </div>
  </section>
  {/* Cidades Próximas - Internal Linking */}
+      <FreguesiasList concelho="Carrazeda de Ansiães" />
  <CidadesProximas
  currentCity="Carrazeda de Ansiães"
  cidades={cidadesProximas}

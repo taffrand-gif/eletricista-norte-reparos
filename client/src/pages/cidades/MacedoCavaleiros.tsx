@@ -11,6 +11,7 @@ import { useSite } from '@/contexts/SiteContext';
 import { useEffect } from 'react';
 import { Phone, Clock, MapPin, Shield, Zap, CheckCircle } from 'lucide-react';
 import { getCidadesProximas } from '@/data/cidadesProximas';
+import FreguesiasList from '@/components/FreguesiasList';
 export default function MacedoCavaleiros() {
  const { config } = useSite();
  useEffect(() => {
@@ -262,6 +263,7 @@ export default function MacedoCavaleiros() {
  </div>
  </section>
  {/* Cidades Próximas - Internal Linking */}
+      <FreguesiasList concelho="Macedo de Cavaleiros" />
  <CidadesProximas
  currentCity="Macedo de Cavaleiros"
  cidades={cidadesProximas}

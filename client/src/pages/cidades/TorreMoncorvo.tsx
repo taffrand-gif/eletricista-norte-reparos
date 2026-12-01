@@ -9,6 +9,7 @@ import { businessInfo, getCityAddress } from '@/../../shared/napConfig';
 import { getCidadesProximas } from '@/data/cidadesProximas';
 import { useEffect } from 'react';
 import { Phone, Zap, Shield, CheckCircle } from 'lucide-react';
+import FreguesiasList from '@/components/FreguesiasList';
 export default function TorreMoncorvo() {
  useEffect(() => {
  document.title = "Eletricista Torre Moncorvo ⚡ 24h | 932 321 892";
@@ -116,6 +117,7 @@ export default function TorreMoncorvo() {
  </section>
  {/* Related Cities - Maillage interno SEO */}
  {/* Cidades Próximas - Internal Linking */}
+      <FreguesiasList concelho="Torre de Moncorvo" />
  <CidadesProximas
  currentCity="Torre de Moncorvo"
  cidades={cidadesProximas}

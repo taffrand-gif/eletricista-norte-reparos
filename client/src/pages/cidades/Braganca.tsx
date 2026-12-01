@@ -12,6 +12,7 @@ import { useSite } from '@/contexts/SiteContext';
 import { businessInfo, getCityAddress } from '@/../../shared/napConfig';
 import { useEffect } from 'react';
 import { getCidadesProximas } from '@/data/cidadesProximas';
+import FreguesiasList from '@/components/FreguesiasList';
 export default function Braganca() {
  const { config } = useSite();
  // FAQ Bragança (déclaré hors useEffect pour éviter TS2448/TS2454)
@@ -343,6 +344,7 @@ export default function Braganca() {
  </div>
  </section>
  {/* Cidades Próximas - Internal Linking */}
+      <FreguesiasList concelho="Bragança" />
  <CidadesProximas
  currentCity="Bragança"
  cidades={cidadesProximas}

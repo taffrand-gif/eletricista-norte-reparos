@@ -9,6 +9,7 @@ import { businessInfo, getCityAddress } from '@/../../shared/napConfig';
 import { getCidadesProximas } from '@/data/cidadesProximas';
 import { useEffect } from 'react';
 import { Phone, Clock, MapPin, Shield, Zap, CheckCircle } from 'lucide-react';
+import FreguesiasList from '@/components/FreguesiasList';
 export default function Vinhais() {
  useEffect(() => {
  document.title = "Eletricista Urgente Vinhais ⚡ 24h | 932 321 892";
@@ -136,6 +137,7 @@ export default function Vinhais() {
  </section>
  {/* Related Cities - Maillage interno SEO */}
  {/* Cidades Próximas - Internal Linking */}
+      <FreguesiasList concelho="Vinhais" />
  <CidadesProximas
  currentCity="Vinhais"
  cidades={cidadesProximas}

@@ -9,6 +9,7 @@ import { businessInfo, getCityAddress } from '@/../../shared/napConfig';
 import { getCidadesProximas } from '@/data/cidadesProximas';
 import { useEffect } from 'react';
 import { Phone, Zap, Shield, CheckCircle } from 'lucide-react';
+import FreguesiasList from '@/components/FreguesiasList';
 export default function MirandaDouro() {
  useEffect(() => {
  document.title = "Eletricista Miranda do Douro ⚡ 24h | 932 321 892";
@@ -126,6 +127,7 @@ export default function MirandaDouro() {
  </section>
  {/* Related Cities - Maillage interno SEO */}
  {/* Cidades Próximas - Internal Linking */}
+      <FreguesiasList concelho="Miranda do Douro" />
  <CidadesProximas
  currentCity="Miranda do Douro"
  cidades={cidadesProximas}
