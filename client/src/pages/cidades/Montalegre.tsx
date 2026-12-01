@@ -8,6 +8,7 @@ import { businessInfo, getCityAddress } from '@/../../shared/napConfig';
 import { getCidadesProximas } from '@/data/cidadesProximas';
 import { useEffect } from 'react';
 import { Phone, Clock, MapPin, Shield, Zap, CheckCircle } from 'lucide-react';
+import FreguesiasList from '@/components/FreguesiasList';
 export default function Montalegre() {
  useEffect(() => {
  document.title = "Eletricista Montalegre 24h | Barroso | 932 321 892";
@@ -134,6 +135,7 @@ export default function Montalegre() {
  </div>
  </section>
  {/* Cidades Próximas - Internal Linking */}
+      <FreguesiasList concelho="Montalegre" />
  <CidadesProximas
  currentCity="Montalegre"
  cidades={cidadesProximas}

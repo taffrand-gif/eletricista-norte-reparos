@@ -6,6 +6,7 @@ import TrustBanner from '@/components/TrustBanner';
 import Diagnostico from '@/components/Diagnostico';
 import OrcamentoGratuitoBadge from '@/components/OrcamentoGratuitoBadge';
 import OptimizedServices from '@/components/OptimizedServices';
+import Especialidades from '@/components/Especialidades';
 import StatsCounters from '@/components/StatsCounters';
 import ZonaIntervencao from '@/components/ZonaIntervencao';
 import Equipa from '@/components/Equipa';
@@ -41,6 +42,7 @@ export default function OptimizedHome() {
  <Diagnostico />
  <OrcamentoGratuitoBadge />
  <OptimizedServices />
+ <Especialidades />
  <StatsCounters />
 
  {/* Secção tabela de preços */}

@@ -8,6 +8,7 @@ import { businessInfo, getCityAddress } from '@/../../shared/napConfig';
 import { getCidadesProximas } from '@/data/cidadesProximas';
 import { useEffect } from 'react';
 import { Phone, Clock, MapPin, Shield, Zap, CheckCircle } from 'lucide-react';
+import FreguesiasList from '@/components/FreguesiasList';
 export default function RibeiraDePena() {
  useEffect(() => {
  document.title = "Eletricista Ribeira de Pena 24h | 932 321 892";
@@ -134,6 +135,7 @@ export default function RibeiraDePena() {
  </div>
  </section>
  {/* Cidades Próximas - Internal Linking */}
+      <FreguesiasList concelho="Ribeira de Pena" />
  <CidadesProximas
  currentCity="Ribeira de Pena"
  cidades={cidadesProximas}

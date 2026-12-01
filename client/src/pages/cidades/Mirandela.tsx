@@ -12,6 +12,7 @@ import { businessInfo, getCityAddress } from '@/../../shared/napConfig';
 import { getCidadesProximas } from '@/data/cidadesProximas';
 import { useEffect } from 'react';
 import FAQSection from '@/components/FAQSection';
+import FreguesiasList from '@/components/FreguesiasList';
 export default function Mirandela() {
  const { config } = useSite();
  // FAQ Mirandela (déclaré hors useEffect pour éviter TS2448/TS2454)
@@ -343,6 +344,7 @@ export default function Mirandela() {
  </div>
  </section>
  {/* Cidades Próximas - Internal Linking */}
+      <FreguesiasList concelho="Mirandela" />
  <CidadesProximas
  currentCity="Mirandela"
  cidades={cidadesProximas}

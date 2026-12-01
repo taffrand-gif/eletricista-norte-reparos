@@ -8,6 +8,7 @@ import { businessInfo, getCityAddress } from '@/../../shared/napConfig';
 import { getCidadesProximas } from '@/data/cidadesProximas';
 import { useEffect } from 'react';
 import { Phone, Clock, MapPin, Shield, Zap, CheckCircle } from 'lucide-react';
+import FreguesiasList from '@/components/FreguesiasList';
 export default function AlfandegaDaFe() {
  useEffect(() => {
  document.title = "Eletricista Alfândega da Fé ⚡ 24h | 932 321 892";
@@ -130,6 +131,7 @@ export default function AlfandegaDaFe() {
  </div>
  </section>
  {/* Cidades Próximas - Internal Linking */}
+      <FreguesiasList concelho="Alfândega da Fé" />
  <CidadesProximas
  currentCity="Alfândega da Fé"
  cidades={cidadesProximas}
