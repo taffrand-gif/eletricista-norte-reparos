@@ -6,6 +6,21 @@
   "framework": "vite",
   "redirects": [
     {
+      "source": "/eletricista-andavas",
+      "destination": "/eletricista-andavas",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-baltar",
+      "destination": "/eletricista-baltar",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-la-pena",
+      "destination": "/eletricista-la-pena",
+      "statusCode": 410
+    },
+    {
       "source": "/avaria-eletrica-armamar",
       "destination": "/avaria-eletrica-armamar",
       "statusCode": 410
@@ -448,8 +463,8 @@
     },
     {
       "source": "/eletricista-la-pea",
-      "destination": "/eletricista-la-pena",
-      "statusCode": 301
+      "destination": "/eletricista-la-pea",
+      "statusCode": 410
     },
     {
       "source": "/eletricista-la-vdola",
