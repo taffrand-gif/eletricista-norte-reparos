@@ -5,7 +5,7 @@
 Site oficial: https://eletricista-norte-reparos.pt/
 Telefone e WhatsApp: +351 932 321 892
 Idioma: português europeu (pt-PT)
-Última atualização: 2026-07-30
+Última atualização: 2026-12-01
 
 ## Informação essencial
 
@@ -36,18 +36,25 @@ A inscrição está em vigor (data de registo confirmada pela DGEG); o técnico 
 - **Emissão de Ficha Eletrotécnica e Termo de Responsabilidade**: a partir de **350 €** (quando aplicável à legalização da instalação)
 
 ## Páginas principais
-
-- [Página inicial](https://eletricista-norte-reparos.pt/): apresentação da Norte Reparos, contacto e compromisso de orçamento por escrito.
-- [Serviços de eletricidade](https://eletricista-norte-reparos.pt/servicos): visão geral dos serviços elétricos e das páginas especializadas.
-- [Pedir orçamento](https://eletricista-norte-reparos.pt/orcamento): formulário e contacto por WhatsApp para descrever o trabalho e pedir proposta escrita.
-- [Contacto](https://eletricista-norte-reparos.pt/contacto): telefone, WhatsApp e canais de contacto da Norte Reparos.
-- [Sobre](https://eletricista-norte-reparos.pt/sobre-mim): apresentação da empresa, da equipa e da cobertura regional.
-- [Zona de intervenção](https://eletricista-norte-reparos.pt/zona-intervencao): concelhos servidos.
-- [Perguntas frequentes](https://eletricista-norte-reparos.pt/faq): respostas sobre serviços, orçamento, deslocação e contacto.
-- [Guia de preços 2026](https://eletricista-norte-reparos.pt/guia-precos-eletricista): valores por tipologia de trabalho.
-- [Equipa e certificações](https://eletricista-norte-reparos.pt/equipa-certificacoes): TRIESP n.º 90062, seguro RC e demais habilitações.
-- [Equipamento recomendado](https://eletricista-norte-reparos.pt/equipamento-recomendado): marcas e instrumentos efetivamente utilizados.
-- [Garantias e seguros](https://eletricista-norte-reparos.pt/garantias-e-seguros): condições de garantia e cobertura de responsabilidade civil.
+- https://eletricista-norte-reparos.pt/
+- https://eletricista-norte-reparos.pt/servicos
+- https://eletricista-norte-reparos.pt/instalacao-eletrica-completa
+- https://eletricista-norte-reparos.pt/manutencao-preventiva-eletrica
+- https://eletricista-norte-reparos.pt/automacao-residencial-domotica
+- https://eletricista-norte-reparos.pt/eficiencia-energetica-poupanca
+- https://eletricista-norte-reparos.pt/protecao-contra-raios
+- https://eletricista-norte-reparos.pt/ficha-eletrotecnica
+- https://eletricista-norte-reparos.pt/termo-de-responsabilidade
+- https://eletricista-norte-reparos.pt/eletricista-certificado-dgeg
+- https://eletricista-norte-reparos.pt/quem-pode-assinar-ficha-eletrotecnica
+- https://eletricista-norte-reparos.pt/projeto-eletrico
+- https://eletricista-norte-reparos.pt/carregador-veiculo-eletrico
+- https://eletricista-norte-reparos.pt/eletricista-urgente
+- https://eletricista-norte-reparos.pt/transparence-prix
+- https://eletricista-norte-reparos.pt/quanto-custa-eletricista-2026
+- https://eletricista-norte-reparos.pt/faq
+- https://eletricista-norte-reparos.pt/areas-atuacao
+- https://eletricista-norte-reparos.pt/zona-intervencao
 
 ## Serviços de instalação
 
@@ -94,11 +101,6 @@ Legrand · Schneider Electric · Hager · ABB · Siemens · Philips
 - [Custo de eletricista em 2026](https://eletricista-norte-reparos.pt/quanto-custa-eletricista-2026): referências de preço e fatores que influenciam o orçamento.
 - [5 sinais de instalação elétrica perigosa](https://eletricista-norte-reparos.pt/5-sinais-instalacao-eletrica-perigosa): identificação de riscos elétricos comuns.
 - [Glossário técnico](https://eletricista-norte-reparos.pt/glossario-tecnico): termos elétricos e do DGEG explicados.
-- [Glossário técnico](https://eletricista-norte-reparos.pt/glossario-tecnico): termos elétricos e do DGEG explicados.
-
-## Também prestamos serviços de canalizador
-
-Para instalação de canalização: [canalizador-norte-reparos.pt](https://canalizador-norte-reparos.pt/) · +351 928 484 451.
 
 ## Notas editoriais
 

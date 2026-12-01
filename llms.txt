@@ -2,7 +2,7 @@
 
 > Serviços de instalação elétrica, certificação e manutenção em Trás-os-Montes, Portugal.
 > Site: https://eletricista-norte-reparos.pt · Telefone / WhatsApp: +351 932 321 892
-> Última atualização: 2026-07-01
+> Última atualização: 2026-12-01
 
 ## Identidade
 - **Marca:** Norte Reparos (empresa técnica multi-sites)
@@ -83,9 +83,6 @@ Sim — a nossa equipa acompanha cada pedido do primeiro contacto à entrega da 
 - Telefone / WhatsApp: **+351 932 321 892**
 - Site: https://eletricista-norte-reparos.pt
 - Horário: segunda a sexta, em horário comercial
-
-## Também prestamos serviços de canalizador (instalação)
-Para instalação de canalização: canalizador-norte-reparos.pt · +351 928 484 451
 
 ## Notas editoriais
 - Pronom usado: "nossa equipa", "garantimos", "contacte-nos" (verrouillé 30/06)
