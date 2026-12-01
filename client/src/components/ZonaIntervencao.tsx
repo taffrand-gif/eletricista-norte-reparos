@@ -37,8 +37,7 @@ export default function ZonaIntervencao() {
  Zona de <span className={accentColor}>Intervenção</span>
  </h2>
  <p className="text-xl text-gray-600 max-w-3xl mx-auto">
- Prestamos serviços de {serviceLabel} profissional em toda a região de Trás-os-Montes, 
- num raio de 130 km em toda a região de Trás-os-Montes.
+ Prestamos serviços de {serviceLabel} profissional em localidades até 130 km por estrada a partir de Macedo de Cavaleiros. A disponibilidade é confirmada conforme a localização e a situação operacional.
  </p>
  </div>
  {/* Grelha de cidades */}

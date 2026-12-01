@@ -37,11 +37,11 @@ export default function CidadesProximas({ currentCity, cidades, serviceType }: C
  </p>
  <p className="flex items-center gap-2">
  <span>💰</span>
- <span>Deslocação: {cidade.zona * 10 + 5}€ (Zona {cidade.zona})</span>
+ <span>Deslocação: 30 € (dias úteis) · 50 € (noite, fim de semana, feriado)</span>
  </p>
  <p className="flex items-center gap-2">
  <span>⏱️</span>
- <span>Chegada: {Math.ceil(parseInt(cidade.distance) / 1.5)} minutos</span>
+ <span>Chegada: a confirmar</span>
  </p>
  </div>
  <div className="mt-4 text-blue-600 font-semibold text-sm">
@@ -52,7 +52,7 @@ export default function CidadesProximas({ currentCity, cidades, serviceType }: C
  </div>
  <div className="mt-8 text-center">
  <p className="text-gray-600">
- Cobrimos toda a região de Trás-os-Montes num raio de 130km
+ Servimos localidades até 130 km por estrada a partir de Macedo de Cavaleiros.
  </p>
  </div>
  </div>
