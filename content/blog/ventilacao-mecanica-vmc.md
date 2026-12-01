@@ -473,7 +473,7 @@ keywords: ["VMC", "ventilação mecânica", "humidade casa", "bolor", "Trás-os-
 ### Resposta Rápida
 
 - **30-60 minutos** em Bragança, Mirandela, Macedo
-- Orçamento 24-48h
+- Orçamento por escrito
 - Instalação agendada
 - Garantia 2 anos
 

@@ -53,7 +53,7 @@ tags: ['certificação elétrica', 'documentos', 'processo', 'legal', 'seguranç
 | **Certificação inicial** | €150-€300 | 3-5h | 5 anos |
 | **Renovação** | €100-€200 | 2-4h | 5 anos |
 | **Certificação após obra** | €200-€400 | 4-6h | 5 anos |
-| **Certificação urgente** | €250-€500 | 24-48h | 5 anos |
+| **Certificação urgente** | €250-€500 | sob consulta | 5 anos |
 
 ## Perguntas Frequentes
 
