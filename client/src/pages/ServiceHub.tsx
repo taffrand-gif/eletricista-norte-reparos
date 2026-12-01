@@ -68,9 +68,9 @@ export default function ServiceHub() {
  <h3 className="font-bold text-lg mb-2 text-gray-900">{city.name}</h3>
  <p className="text-gray-600 text-sm mb-3">{service.name}</p>
  <div className="flex items-center justify-between">
- <span className="text-sm font-semibold" style={{ color: accentColor }}>
- Desde {service.basePrice}€
- </span>
+	 <span className="text-sm font-semibold" style={{ color: accentColor }}>
+	 Orçamento por escrito
+	 </span>
  <span className="text-gray-400">→</span>
  </div>
  </a>
@@ -81,17 +81,17 @@ export default function ServiceHub() {
  {/* Pricing */}
  <section className="py-16 px-4 bg-gray-50">
  <div className="max-w-4xl mx-auto text-center">
- <h2 className="text-3xl font-bold mb-8 text-gray-900">Preços Indicativos</h2>
+	 <h2 className="text-3xl font-bold mb-8 text-gray-900">Como é definido o preço</h2>
  <div className="bg-white rounded-xl p-8 shadow-lg">
  <div className="flex justify-between items-center mb-6">
  <span className="text-xl font-semibold text-gray-700">{service.name}</span>
- <span className="text-4xl font-bold" style={{ color: accentColor }}>
- Desde {service.basePrice}€
- </span>
+	 <span className="text-xl font-bold" style={{ color: accentColor }}>
+	 Orçamento por escrito
+	 </span>
  </div>
- <p className="text-gray-600 mb-6">
- Preço base para {service.name.toLowerCase()}. Orçamento final após diagnóstico no local.
- </p>
+	 <p className="text-gray-600 mb-6">
+	 O valor é definido após diagnóstico no local, com orçamento por escrito.
+	 </p>
  <a
  href={`https://wa.me/${ACTIVE_CONFIG.whatsappNumber}?text=${encodeURIComponent(`Olá! Preciso de ${service.name}. Podem fazer orçamento?`)}`}
  className="inline-block bg-green-600 hover:bg-green-700 text-white font-bold px-8 py-4 rounded-xl text-lg transition-colors"
