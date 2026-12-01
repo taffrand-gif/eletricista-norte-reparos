@@ -249,6 +249,15 @@
       ]
     },
     {
+      "source": "/guia-canalizacao(.html)?",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
+        }
+      ]
+    },
+    {
       "source": "/alarme-armamar",
       "headers": [
         {
