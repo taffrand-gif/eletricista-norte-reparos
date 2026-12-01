@@ -6,97 +6,7 @@
   "framework": "vite",
   "redirects": [
     {
-      "source": "/eletricista-eirado",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-pena-verde",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-canadelo",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-carvalho-de-rei",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-chapa",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-folhada",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-fregim",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-freixo-de-baixo",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-freixo-de-cima",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-fridao",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-gatao",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-jazente",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-lufrei",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-mancelos",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-olo",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-padronelo",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-salvador-do-monte",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-sanche",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-vila-cha-do-marao",
+      "source": "/eletricista-borba-de-godim",
       "destination": "/",
       "statusCode": 410
     },
@@ -116,87 +26,12 @@
       "statusCode": 410
     },
     {
-      "source": "/eletricista-borba-de-godim",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-casal-do-monte",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-queiriz",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-vila-garcia",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
       "source": "/eletricista-baldos",
       "destination": "/",
       "statusCode": 410
     },
     {
-      "source": "/eletricista-carnicaes",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-castaide",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-cogula",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-freches",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-moreira-de-rei",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-ribeira-do-freixo",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-rio-de-mel",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-tamanhos",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-terrenho",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-torre-do-terrenho",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-valdujo",
-      "destination": "/",
-      "statusCode": 410
-    },
-    {
-      "source": "/eletricista-vale-do-seixo",
+      "source": "/eletricista-vila-garcia",
       "destination": "/",
       "statusCode": 410
     },
