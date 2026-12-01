@@ -7,467 +7,467 @@
   "redirects": [
     {
       "source": "/eletricista-tavora",
-      "destination": "/eletricista-tavora",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhor-avaria-tavora",
-      "destination": "/melhor-avaria-tavora",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhor-certificacao-dgeg-tavora",
-      "destination": "/melhor-certificacao-dgeg-tavora",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhor-iluminacao-led-tavora",
-      "destination": "/melhor-iluminacao-led-tavora",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhor-quadro-eletrico-tavora",
-      "destination": "/melhor-quadro-eletrico-tavora",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-alarmes-casa",
-      "destination": "/melhores-alarmes-casa",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-alicates-eletricista",
-      "destination": "/melhores-alicates-eletricista",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-apliques-parede",
-      "destination": "/melhores-apliques-parede",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-brocas-betao-eletricista",
-      "destination": "/melhores-brocas-betao-eletricista",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-cabos-eletricos-instalacao",
-      "destination": "/melhores-cabos-eletricos-instalacao",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-caixas-ferramentas-eletricista",
-      "destination": "/melhores-caixas-ferramentas-eletricista",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-camaras-vigilancia",
-      "destination": "/melhores-camaras-vigilancia",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-cameras-termicas",
-      "destination": "/melhores-cameras-termicas",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-candeeiros-teto",
-      "destination": "/melhores-candeeiros-teto",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-chaves-fendas-isoladas",
-      "destination": "/melhores-chaves-fendas-isoladas",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-convectores-eletricos",
-      "destination": "/melhores-convectores-eletricos",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-desumidificadores",
-      "destination": "/melhores-desumidificadores",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-detetores-fumo",
-      "destination": "/melhores-detetores-fumo",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-detetores-monoxido",
-      "destination": "/melhores-detetores-monoxido",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-detetores-tensao",
-      "destination": "/melhores-detetores-tensao",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-disjuntores-casa",
-      "destination": "/melhores-disjuntores-casa",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-downlights-encastrar",
-      "destination": "/melhores-downlights-encastrar",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-estores-eletricos",
-      "destination": "/melhores-estores-eletricos",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-extensoes-eletricas-profissionais",
-      "destination": "/melhores-extensoes-eletricas-profissionais",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-fechaduras-eletricas",
-      "destination": "/melhores-fechaduras-eletricas",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-fitas-isoladoras",
-      "destination": "/melhores-fitas-isoladoras",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-fitas-led",
-      "destination": "/melhores-fitas-led",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-focos-led-exterior",
-      "destination": "/melhores-focos-led-exterior",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-interruptores-inteligentes",
-      "destination": "/melhores-interruptores-inteligentes",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-interruptores-wifi",
-      "destination": "/melhores-interruptores-wifi",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-lampadas-inteligentes",
-      "destination": "/melhores-lampadas-inteligentes",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-lampadas-led-casa",
-      "destination": "/melhores-lampadas-led-casa",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-lanternas-trabalho",
-      "destination": "/melhores-lanternas-trabalho",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-luzes-emergencia",
-      "destination": "/melhores-luzes-emergencia",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-motores-portao",
-      "destination": "/melhores-motores-portao",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-multimetros-eletricista",
-      "destination": "/melhores-multimetros-eletricista",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-passa-cabos-guias",
-      "destination": "/melhores-passa-cabos-guias",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-projetores-exterior",
-      "destination": "/melhores-projetores-exterior",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-protetores-sobretensao",
-      "destination": "/melhores-protetores-sobretensao",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-purificadores-ar",
-      "destination": "/melhores-purificadores-ar",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-radiadores-oleo",
-      "destination": "/melhores-radiadores-oleo",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-sensores-movimento",
-      "destination": "/melhores-sensores-movimento",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-testadores-tomadas",
-      "destination": "/melhores-testadores-tomadas",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-tomadas-inteligentes",
-      "destination": "/melhores-tomadas-inteligentes",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-ups-protetor-computador",
-      "destination": "/melhores-ups-protetor-computador",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-videoporteiros",
-      "destination": "/melhores-videoporteiros",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/eletricista-andavas",
-      "destination": "/eletricista-andavas",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/eletricista-baltar",
-      "destination": "/eletricista-baltar",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/eletricista-la-pena",
-      "destination": "/eletricista-la-pena",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/avaria-eletrica-armamar",
-      "destination": "/avaria-eletrica-armamar",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/avaria-eletrica-chaves",
-      "destination": "/avaria-eletrica-chaves",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/avaria-eletrica-ervedosa-do-douro",
-      "destination": "/avaria-eletrica-ervedosa-do-douro",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/avaria-eletrica-favaios",
-      "destination": "/avaria-eletrica-favaios",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/avaria-eletrica-torre-de-moncorvo",
-      "destination": "/avaria-eletrica-torre-de-moncorvo",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/avaria-eletrica-valpacos",
-      "destination": "/avaria-eletrica-valpacos",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/avaria-eletrica-vilar-de-macada",
-      "destination": "/avaria-eletrica-vilar-de-macada",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/avaria-eletrica-vimioso",
-      "destination": "/avaria-eletrica-vimioso",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/iluminacao-almendra",
-      "destination": "/iluminacao-almendra",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/iluminacao-boticas",
-      "destination": "/iluminacao-boticas",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/iluminacao-braganca",
-      "destination": "/iluminacao-braganca",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/iluminacao-izeda",
-      "destination": "/iluminacao-izeda",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/iluminacao-lamego",
-      "destination": "/iluminacao-lamego",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/iluminacao-macedo-de-cavaleiros",
-      "destination": "/iluminacao-macedo-de-cavaleiros",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/iluminacao-mesao-frio",
-      "destination": "/iluminacao-mesao-frio",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/iluminacao-mondim-da-beira",
-      "destination": "/iluminacao-mondim-da-beira",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/iluminacao-pedras-salgadas",
-      "destination": "/iluminacao-pedras-salgadas",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/iluminacao-vidago",
-      "destination": "/iluminacao-vidago",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/iluminacao-vila-flor",
-      "destination": "/iluminacao-vila-flor",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/iluminacao-vila-franca-das-naves",
-      "destination": "/iluminacao-vila-franca-das-naves",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/quadro-eletrico-carrazedo-de-montenegro",
-      "destination": "/quadro-eletrico-carrazedo-de-montenegro",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/quadro-eletrico-mesao-frio",
-      "destination": "/quadro-eletrico-mesao-frio",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/quadro-eletrico-mirandela",
-      "destination": "/quadro-eletrico-mirandela",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/quadro-eletrico-montalegre",
-      "destination": "/quadro-eletrico-montalegre",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/quadro-eletrico-moucos",
-      "destination": "/quadro-eletrico-moucos",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/quadro-eletrico-murca",
-      "destination": "/quadro-eletrico-murca",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/quadro-eletrico-peso-da-regua",
-      "destination": "/quadro-eletrico-peso-da-regua",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/quadro-eletrico-sernancelhe",
-      "destination": "/quadro-eletrico-sernancelhe",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/quadro-eletrico-vidago",
-      "destination": "/quadro-eletrico-vidago",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/quadro-eletrico-vila-flor",
-      "destination": "/quadro-eletrico-vila-flor",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/sem-luz-boticas",
-      "destination": "/sem-luz-boticas",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/sem-luz-cambres",
-      "destination": "/sem-luz-cambres",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/sem-luz-carrazedo-de-montenegro",
-      "destination": "/sem-luz-carrazedo-de-montenegro",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/sem-luz-cedovim",
-      "destination": "/sem-luz-cedovim",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/sem-luz-chaves",
-      "destination": "/sem-luz-chaves",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/sem-luz-macedo-de-cavaleiros",
-      "destination": "/sem-luz-macedo-de-cavaleiros",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/sem-luz-mesao-frio",
-      "destination": "/sem-luz-mesao-frio",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/sem-luz-mondim-da-beira",
-      "destination": "/sem-luz-mondim-da-beira",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/sem-luz-penedono",
-      "destination": "/sem-luz-penedono",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/sem-luz-pinhao",
-      "destination": "/sem-luz-pinhao",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/sem-luz-torre-de-moncorvo",
-      "destination": "/sem-luz-torre-de-moncorvo",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/sem-luz-vila-franca-das-naves",
-      "destination": "/sem-luz-vila-franca-das-naves",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/sem-luz-vila-real",
-      "destination": "/sem-luz-vila-real",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/sem-luz-vilarandelo",
-      "destination": "/sem-luz-vilarandelo",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -508,12 +508,12 @@
     },
     {
       "source": "/blog/contratar-canalizador-2026",
-      "destination": "/blog/contratar-canalizador-2026",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/blog/guia-completo-canalizacao-casa-antiga",
-      "destination": "/blog/guia-completo-canalizacao-casa-antiga",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -528,12 +528,12 @@
     },
     {
       "source": "/fugas-agua",
-      "destination": "/fugas-agua",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/desentupimentos",
-      "destination": "/desentupimentos",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -663,7 +663,7 @@
     },
     {
       "source": "/eletricista-a-gudia",
-      "destination": "/eletricista-a-gudia",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -693,7 +693,7 @@
     },
     {
       "source": "/eletricista-la-pea",
-      "destination": "/eletricista-la-pea",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -723,7 +723,7 @@
     },
     {
       "source": "/melhor-avaria-tavira",
-      "destination": "/melhor-avaria-tavira",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -733,12 +733,12 @@
     },
     {
       "source": "/melhor-certificacao--tavira",
-      "destination": "/melhor-certificacao--tavira",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhor-iluminacao-led-tavira",
-      "destination": "/melhor-iluminacao-led-tavira",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -748,7 +748,7 @@
     },
     {
       "source": "/melhor-quadro-eletrico-tavira",
-      "destination": "/melhor-quadro-eletrico-tavira",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -783,12 +783,12 @@
     },
     {
       "source": "/eletricista-gallegos-del-ro",
-      "destination": "/eletricista-gallegos-del-ro",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhores-quadros-eletricos-residenciais",
-      "destination": "/melhores-quadros-eletricos-residenciais",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -798,12 +798,12 @@
     },
     {
       "source": "/quadros-eletricos-alfandega",
-      "destination": "/quadros-eletricos-alfandega",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/quadros-eletricos-algoso",
-      "destination": "/quadros-eletricos-algoso",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -828,22 +828,22 @@
     },
     {
       "source": "/quadros-eletricos-duas-igrejas",
-      "destination": "/quadros-eletricos-duas-igrejas",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/quadros-eletricos-figueira-castelo-rodrigo",
-      "destination": "/quadros-eletricos-figueira-castelo-rodrigo",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/quadros-eletricos-fornos-de-algodres",
-      "destination": "/quadros-eletricos-fornos-de-algodres",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/quadros-eletricos-lagoaca",
-      "destination": "/quadros-eletricos-lagoaca",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -853,17 +853,17 @@
     },
     {
       "source": "/quadros-eletricos-macedo",
-      "destination": "/quadros-eletricos-macedo",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/quadros-eletricos-meda",
-      "destination": "/quadros-eletricos-meda",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/quadros-eletricos-mesao-frio",
-      "destination": "/quadros-eletricos-mesao-frio",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -873,17 +873,17 @@
     },
     {
       "source": "/quadros-eletricos-miranda-douro",
-      "destination": "/quadros-eletricos-miranda-douro",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/quadros-eletricos-mirandela",
-      "destination": "/quadros-eletricos-mirandela",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/quadros-eletricos-modernizacao",
-      "destination": "/quadros-eletricos-modernizacao",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -893,22 +893,22 @@
     },
     {
       "source": "/quadros-eletricos-moncorvo",
-      "destination": "/quadros-eletricos-moncorvo",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/quadros-eletricos-mondim-de-basto",
-      "destination": "/quadros-eletricos-mondim-de-basto",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/quadros-eletricos-monforte-de-rio-livre",
-      "destination": "/quadros-eletricos-monforte-de-rio-livre",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/quadros-eletricos-montalegre",
-      "destination": "/quadros-eletricos-montalegre",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -918,7 +918,7 @@
     },
     {
       "source": "/quadros-eletricos-rebordelo",
-      "destination": "/quadros-eletricos-rebordelo",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -928,7 +928,7 @@
     },
     {
       "source": "/quadros-eletricos-santa-marta-penaguiao",
-      "destination": "/quadros-eletricos-santa-marta-penaguiao",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -938,7 +938,7 @@
     },
     {
       "source": "/quadros-eletricos-sernancelhe",
-      "destination": "/quadros-eletricos-sernancelhe",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -948,12 +948,12 @@
     },
     {
       "source": "/quadros-eletricos-torre-moncorvo",
-      "destination": "/quadros-eletricos-torre-moncorvo",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/quadros-eletricos-trancoso",
-      "destination": "/quadros-eletricos-trancoso",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -1263,7 +1263,7 @@
     },
     {
       "source": "/ar-condicionado-monforte-de-rio-livre",
-      "destination": "/ar-condicionado-monforte-de-rio-livre",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -2398,12 +2398,12 @@
     },
     {
       "source": "/melhor-carregador-ve-moimenta-da-beira",
-      "destination": "/melhor-carregador-ve-moimenta-da-beira",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhor-carregador-ve-tavora",
-      "destination": "/melhor-carregador-ve-tavora",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -2448,12 +2448,12 @@
     },
     {
       "source": "/melhor-painel-solar-moimenta-da-beira",
-      "destination": "/melhor-painel-solar-moimenta-da-beira",
+      "destination": "/",
       "statusCode": 410
     },
     {
       "source": "/melhor-painel-solar-tavora",
-      "destination": "/melhor-painel-solar-tavora",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -2603,7 +2603,7 @@
     },
     {
       "source": "/paineis-fotovoltaicos-monforte-de-rio-livre",
-      "destination": "/paineis-fotovoltaicos-monforte-de-rio-livre",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -3058,7 +3058,7 @@
     },
     {
       "source": "/painel-solar-vale-pena",
-      "destination": "/painel-solar-vale-pena",
+      "destination": "/",
       "statusCode": 410
     },
     {
@@ -3693,7 +3693,7 @@
     },
     {
       "source": "/eletricista-t%C3%A1vora",
-      "destination": "/eletricista-t%C3%A1vora",
+      "destination": "/",
       "statusCode": 410
     },
     {
