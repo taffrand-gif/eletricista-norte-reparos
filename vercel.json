@@ -3648,8 +3648,8 @@
     },
     {
       "source": "/eletricista-o-ri%C3%B3s",
-      "destination": "/eletricista-o-rios",
-      "statusCode": 301
+      "destination": "/eletricista-o-ri%C3%B3s",
+      "statusCode": 410
     },
     {
       "source": "/eletricista-p%C3%B3voa-de-lila",
@@ -3838,8 +3838,8 @@
     },
     {
       "source": "/eletricista-vilari%C3%B1o-de-conso",
-      "destination": "/eletricista-vilarino-de-conso",
-      "statusCode": 301
+      "destination": "/eletricista-vilari%C3%B1o-de-conso",
+      "statusCode": 410
     },
     {
       "source": "/eletricista-tabua%C3%A7o",
@@ -4208,8 +4208,8 @@
     },
     {
       "source": "/eletricista-vilardev%C3%B3s",
-      "destination": "/eletricista-vilardevos",
-      "statusCode": 301
+      "destination": "/eletricista-vilardev%C3%B3s",
+      "statusCode": 410
     },
     {
       "source": "/eletricista-s%C3%A3o-jo%C3%A3o-da-pesqueira",
@@ -4228,8 +4228,8 @@
     },
     {
       "source": "/eletricista-ferreruela-de-t%C3%A1bara",
-      "destination": "/eletricista-ferreruela-de-tabara",
-      "statusCode": 301
+      "destination": "/eletricista-ferreruela-de-t%C3%A1bara",
+      "statusCode": 410
     },
     {
       "source": "/eletricista-bou%C3%A7as",
