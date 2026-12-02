@@ -6,6 +6,16 @@
   "framework": "vite",
   "redirects": [
     {
+      "source": "/eletricista-vilardevós",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-ferreruela-de-tábara",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
       "source": "/eletricista-casa-do-povo-e-sede-da-junta-de-freguesia",
       "destination": "/",
       "statusCode": 410
@@ -4295,6 +4305,246 @@
       "source": "/blog/como-ligar-comutador-escada",
       "destination": "/blog/como-ligar-interruptor-duplo",
       "permanent": true
+    },
+    {
+      "source": "/eletricista-avaria-eletrica-vern",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-avaria-eletrica-vern.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-cerezal-de-penahorcada",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-cerezal-de-penahorcada.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-certificacao-eletrica-vern",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-certificacao-eletrica-vern.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-fariza-de-sayago",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-fariza-de-sayago.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-ferreruela-de-tabara",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-ferreruela-de-tabara.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-fuga-corrente-vern",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-fuga-corrente-vern.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-iluminacao-exterior-vern",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-iluminacao-exterior-vern.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-iluminacao-led-vern",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-iluminacao-led-vern.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-la-vidola",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-la-vidola.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-monterrei",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-monterrei.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-o-rios",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-o-rios.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-ombra",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-ombra.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-pedralba-de-la-praderia",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-pedralba-de-la-praderia.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-perena-de-la-ribera",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-perena-de-la-ribera.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-pruoba",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-pruoba.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-quadro-eletrico-vern",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-quadro-eletrico-vern.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-samir-de-los-canos",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-samir-de-los-canos.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-san-pedro-de-la-silba",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-san-pedro-de-la-silba.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-tomada-interruptor-vern",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-tomada-interruptor-vern.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-truchas-trueitas",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-truchas-trueitas.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-urgente-vern",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-urgente-vern.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-vern",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-vern.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-vilardevos",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-vilardevos.html",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-vilarino-de-conso",
+      "statusCode": 410,
+      "destination": "/"
+    },
+    {
+      "source": "/eletricista-vilarino-de-conso.html",
+      "statusCode": 410,
+      "destination": "/"
     }
   ],
   "rewrites": [
