@@ -6,6 +6,16 @@
   "framework": "vite",
   "redirects": [
     {
+      "source": "/eletricista-vilardevós",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
+      "source": "/eletricista-ferreruela-de-tábara",
+      "destination": "/",
+      "statusCode": 410
+    },
+    {
       "source": "/eletricista-casa-do-povo-e-sede-da-junta-de-freguesia",
       "destination": "/",
       "statusCode": 410
