@@ -11,14 +11,21 @@ function FloatingCTA() {
  const { config } = useSite();
  const { trackPhoneClick, trackWhatsAppClick } = useAnalytics();
  const { city, arrivalTime } = useLocationContent();
- const [isVisible, setIsVisible] = useState(true);
+ // Fermeture mémorisée pour la session : la carte ne revient pas à chaque page
+ const [isVisible, setIsVisible] = useState(() => {
+ try { return sessionStorage.getItem('floatingCTA_dismissed') !== '1'; } catch { return true; }
+ });
  const [isMinimized, setIsMinimized] = useState(false);
+ const dismiss = () => {
+ setIsVisible(false);
+ try { sessionStorage.setItem('floatingCTA_dismissed', '1'); } catch {}
+ };
  // Mensagem WhatsApp pré-preenchida com localização
  const whatsappMessage = usePersonalizedWhatsAppMessage(config.whatsappMessage);
  const whatsappUrl = `https://wa.me/${config.whatsapp || '351932321892'}?text=${encodeURIComponent(whatsappMessage)}`;
  if (!isVisible) return null;
  return (
- <div id="floating-cta-react" className={`fixed bottom-4 right-4 z-50 transition-all duration-300 hidden md:block ${isMinimized ? 'w-12 h-12' : 'w-auto'}`}>
+ <div id="floating-cta-react" className={`fixed bottom-24 right-4 z-50 transition-all duration-300 hidden md:block ${isMinimized ? 'w-12 h-12' : 'w-auto'}`}>
  {isMinimized ? (
  // Botão minimizado
  <button
@@ -36,7 +43,7 @@ function FloatingCTA() {
  <div className="flex items-center justify-between p-3 bg-gray-50">
  <div className="flex items-center gap-2">
  <div className="w-3 h-3 bg-green-500 rounded-full animate-pulse"></div>
- <span className="text-sm font-bold text-gray-800">Atendimento 24h</span>
+ <span className="text-sm font-bold text-gray-800">Pedir orçamento</span>
  </div>
  <div className="flex items-center gap-2">
  <button
@@ -47,7 +54,7 @@ function FloatingCTA() {
  <span className="text-gray-600">−</span>
  </button>
  <button
- onClick={() => setIsVisible(false)}
+ onClick={dismiss}
  className="p-1 hover:bg-gray-200 rounded"
  aria-label="Fechar"
  >
@@ -59,7 +66,7 @@ function FloatingCTA() {
  <div className="p-4">
  {/* Urgency headline */}
  <p className="text-center text-sm font-bold text-gray-900 mb-3">
- ⚡ Precisa de ajuda?</p>
+ ⚡ Descreva a sua situação</p>
  <div className="space-y-3">
  {/* Botão telefone */}
  <a
