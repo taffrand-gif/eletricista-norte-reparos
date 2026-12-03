@@ -69,41 +69,6 @@ export default function SEOHead() {
  document.head.appendChild(hreflang);
  }
  hreflang.href = `https://${config.domain}`;
- // Rastreamento Google Ads - diferido para evitar bloquear thread principal
- if (!window.dataLayer) {
- window.dataLayer = [];
- }
- // Diferir carregamento GTM por 3s após carregamento da página para melhor desempenho
- const loadGTM = () => {
- if (localStorage.getItem('rgpd-consent-enr-v1') !== 'granted') return; // RGPD: Google Ads tag only after consent
- if (document.querySelector('script[src*="googletagmanager.com/gtag"]')) return;
- setTimeout(() => {
- const script = document.createElement('script');
- script.async = true;
- script.src = 'https://www.googletagmanager.com/gtag/js?id=AW-17915870228';
- document.head.appendChild(script);
- script.onload = () => {
- function gtag(...args: any[]) {
- window.dataLayer.push(arguments);
- }
- window.gtag = gtag;
- gtag('js', new Date());
- gtag('config', 'AW-17915870228');
- // Modo de Consentimento GDPR (preservado do original)
- gtag('consent', 'default', {
- 'analytics_storage': 'denied',
- 'ad_storage': 'denied',
- 'ad_user_data': 'denied',
- 'ad_personalization': 'denied'
- });
- };
- }, 3000);
- };
- if (document.readyState === 'complete') {
- loadGTM();
- } else {
- window.addEventListener('load', loadGTM, { once: true });
- }
  }, [config, location]);
  return null; // Este componente não renderiza nada
 }
