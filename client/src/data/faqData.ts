@@ -39,7 +39,7 @@ export const electricFaqs: FAQItem[] = [
  },
  {
  question: "Qual é o raio de ação máximo?",
- answer: "Servimos localidades até 130 km por estrada a partir de Macedo de Cavaleiros. A deslocação tem preço único: 30 € em dias úteis (9h–18h), 50 € à noite, fins de semana e feriados. Cobrimos praticamente todo o Nordeste Transmontano. A disponibilidade é confirmada conforme a localização e a situação operacional."
+ answer: "Servimos localidades até 130 km por estrada em Trás-os-Montes. A deslocação tem preço único: 30 € em dias úteis (9h–18h), 50 € à noite, fins de semana e feriados. Cobrimos praticamente todo o Nordeste Transmontano. A disponibilidade é confirmada conforme a localização e a situação operacional."
  },
  {
  question: "Quanto tempo demora uma instalação elétrica nova?",
