@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite --host",
     "build": "vite build",
-    "postbuild": "node scripts/check-sitemap.mjs && node scripts/prerender-routes-enr.mjs --sync-assets && node scripts/curate-core-noindex.mjs",
+    "postbuild": "node scripts/check-sitemap.mjs && node scripts/prerender-routes-enr.mjs --sync-assets && node scripts/curate-core-noindex.mjs && node scripts/dedupe-canonicals.mjs",
     "prebuild": "node scripts/check-city-service-icons.mjs && npm run optimize-images",
     "preview": "vite preview --host",
     "check": "tsc --noEmit",
