@@ -52,7 +52,7 @@ export default function CidadesProximas({ currentCity, cidades, serviceType }: C
  </div>
  <div className="mt-8 text-center">
  <p className="text-gray-600">
- Servimos localidades até 130 km por estrada a partir de Macedo de Cavaleiros.
+ Servimos localidades até 130 km por estrada em Trás-os-Montes.
  </p>
  </div>
  </div>

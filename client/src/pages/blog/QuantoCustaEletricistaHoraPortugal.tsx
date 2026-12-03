@@ -33,7 +33,7 @@ export default function QuantoCustaEletricistaHoraPortugal() {
  {
  question: 'Cobertura geográfica da Norte Reparos em Trás-os-Montes?',
  answer:
- 'Cobrimos os concelhos num raio de cerca de 130 km a partir de Macedo de Cavaleiros: Bragança, Mirandela, Macedo de Cavaleiros, Vinhais, Mogadouro, Miranda do Douro, Freixo de Espada à Cinta, Alfândega da Fé, Vila Flor, Carrazeda de Ansiães, Torre de Moncorvo, Vila Nova de Foz Coa, Chaves, Vila Real e concelhos envolventes. Para confirmar a cobertura, indique-nos o nome da sua localidade ao pedir orçamento.',
+ 'Cobrimos os concelhos num raio de cerca de 130 km em Trás-os-Montes: Bragança, Mirandela, Macedo de Cavaleiros, Vinhais, Mogadouro, Miranda do Douro, Freixo de Espada à Cinta, Alfândega da Fé, Vila Flor, Carrazeda de Ansiães, Torre de Moncorvo, Vila Nova de Foz Coa, Chaves, Vila Real e concelhos envolventes. Para confirmar a cobertura, indique-nos o nome da sua localidade ao pedir orçamento.',
  },
  ];
  return (
@@ -175,7 +175,7 @@ export default function QuantoCustaEletricistaHoraPortugal() {
             </div>
             <div>
               <h3 className="font-bold text-gray-900 mb-2 text-xl">Qual é a área de cobertura?</h3>
-              <p className="text-gray-700">~34 concelhos num raio de cerca de 130 km a partir de Macedo de Cavaleiros. Para confirmar a cobertura, indique-nos a sua localidade.</p>
+              <p className="text-gray-700">~34 concelhos num raio de cerca de 130 km em Trás-os-Montes. Para confirmar a cobertura, indique-nos a sua localidade.</p>
             </div>
             <div>
               <h3 className="font-bold text-gray-900 mb-2 text-xl">Os vossos eletricistas são certificados?</h3>
