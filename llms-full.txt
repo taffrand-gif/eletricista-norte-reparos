@@ -71,7 +71,7 @@ Marcas: Legrand, Schneider Electric, Hager, ABB, Siemens, Philips.
 
 ## 6. Conformidade
 
-- Pronome « nós » / « nossa equipa » (bloqueado em 30/06)
+- Pronome « nós » / « a nossa equipa » (fixado a 30/06).
 - Sem opiniões/preços/prazos inventados (R11)
 - Geo-neutro: sem endereço postal preciso (R5)
-- Last updated : 2026-07-01
+- Última atualização: 2026-12-01
