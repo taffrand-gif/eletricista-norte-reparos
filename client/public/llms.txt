@@ -11,7 +11,7 @@ Idioma: português europeu (pt-PT)
 
 - Marca: Norte Reparos
 - Atividade: serviços de eletricidade em Trás-os-Montes e Douro (instalação, remodelação, certificação e manutenção programada)
-- Área de intervenção: concelhos dos distritos de Bragança, Vila Real e zonas adjacentes, raio ~130 km em torno de Macedo de Cavaleiros
+- Área de intervenção: concelhos dos distritos de Bragança, Vila Real e zonas adjacentes. A disponibilidade é confirmada conforme a localização e a situação operacional.
 - Processo comercial: diagnóstico quando necessário e orçamento por escrito antes do início do trabalho
 - Preços publicados (TTC): dias úteis 09h–18h, 70 €/h + 30 € de deslocação; após as 18h, noite, fins de semana e feriados, 100 €/h + 50 € de deslocação
 - Urgências: consultar o domínio dedicado https://eletricista-urgente.pt/
@@ -83,7 +83,7 @@ Legrand · Schneider Electric · Hager · ABB · Siemens · Philips
 - [Eletricista em Mirandela](https://eletricista-norte-reparos.pt/eletricista-mirandela): serviços elétricos e cobertura local em Mirandela.
 - [Eletricista em Vila Real](https://eletricista-norte-reparos.pt/eletricista-vila-real): serviços elétricos e cobertura local em Vila Real.
 - [Eletricista em Chaves](https://eletricista-norte-reparos.pt/eletricista-chaves): serviços elétricos e cobertura local em Chaves.
-- [Eletricista em Macedo de Cavaleiros](https://eletricista-norte-reparos.pt/eletricista-macedo-cavaleiros): sede operacional e zona de resposta rápida.
+- [Eletricista em Macedo de Cavaleiros](https://eletricista-norte-reparos.pt/eletricista-macedo-cavaleiros): instalação, certificação e manutenção elétrica no concelho.
 - [Eletricista em Mogadouro](https://eletricista-norte-reparos.pt/eletricista-mogadouro): serviços elétricos e cobertura local em Mogadouro.
 - [Eletricista em Torre de Moncorvo](https://eletricista-norte-reparos.pt/eletricista-torre-moncorvo): serviços elétricos e cobertura local em Torre de Moncorvo.
 - [Eletricista em Valpaços](https://eletricista-norte-reparos.pt/eletricista-valpacos): serviços elétricos e cobertura local em Valpaços.
