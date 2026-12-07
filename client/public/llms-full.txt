@@ -98,7 +98,7 @@ Páginas de referência:
 
 - **Fluke T6-1000** — testador de tensão e corrente sem contacto.
 - **Megger MFT1741+** — testador multifunções de instalação.
-- **FLIR E96** — câmara térmica 43 200 px.
+- **câmara térmica FLIR**.
 - **Câmara de inspeção 70 m** — observação interior de condutas e espaços confinados.
 
 Páginas de referência:
