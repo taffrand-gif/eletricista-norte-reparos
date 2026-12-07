@@ -68,7 +68,7 @@ export default function CarrazedaDeAnsiaes() {
  const faqs = [
  {
  question: "Quanto tempo demora a chegar a Carrazeda de Ansiães?",
- answer: "Chegamos a Carrazeda de Ansiaes em aproximadamente 30-40 minutos a partir de Trás-os-Montes. Cobrimos todo o conselho.",
+ answer: "A janela de chegada é confirmada por telefone e depende da situação operacional. Cobrimos todo o conselho.",
  },
  {
  question: "Trabalham nas quintas do Douro em Carrazeda?",

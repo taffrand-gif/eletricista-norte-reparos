@@ -67,7 +67,7 @@ export default function TorreMoncorvo() {
  }, []);
  const cidadesProximas = getCidadesProximas('torre-moncorvo');
  const faqs = [
- { question: "Quanto tempo demora a chegar a Torre de Moncorvo?", answer: "Chegamos a Torre de Moncorvo em aproximadamente 50-60 minutos. Cobrimos todo o concelho." },
+ { question: "Quanto tempo demora a chegar a Torre de Moncorvo?", answer: "A janela de chegada é confirmada por telefone e depende da situação operacional. Cobrimos todo o concelho." },
  {
  question: "Qual o custo de deslocação a Torre de Moncorvo?",
  answer: "Confirmamos a deslocação por telefone. Cobrimos todo o conselho.",

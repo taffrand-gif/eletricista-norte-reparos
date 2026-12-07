@@ -65,7 +65,7 @@ export default function FreixoEspadaCinta() {
  }, []);
  const cidadesProximas = getCidadesProximas('freixo-espada-cinta');
  const faqs = [
- { question: "Chegam a Freixo de Espada à Cinta?", answer: "Sim, cobrimos todo o concelho de Freixo de Espada à Cinta. Tempo de chegada: 60-70 minutos." },
+ { question: "Chegam a Freixo de Espada à Cinta?", answer: "Sim, cobrimos todo o concelho de Freixo de Espada à Cinta. A janela de chegada é confirmada por telefone." },
  {
  question: "Qual o custo de deslocação a Freixo de Espada à Cinta?",
  answer: "Confirmamos a deslocação por telefone. Cobrimos todo o conselho.",

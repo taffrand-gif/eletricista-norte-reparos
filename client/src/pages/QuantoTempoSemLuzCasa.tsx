@@ -138,7 +138,7 @@ export default function QuantoTempoSemLuzCasa() {
  <>
  <Helmet>
  <title>Quanto Tempo Sem Luz Casa? Avaria Arranjada 1-3h | 932 321 892</title>
- <meta name="description" content="Quanto tempo sem luz casa? Avaria arranjada em 1-3h. Disjuntor: 1-2h, Curto-circuito: 2-4h, Quadro: 3-6h. Eletricista chega 30-45min. Urgente 24h: 932 321 892" />
+ <meta name="description" content="Quanto tempo sem luz casa? Avaria arranjada em 1-3h. Disjuntor: 1-2h, Curto-circuito: 2-4h, Quadro: 3-6h. Janela de chegada confirmada por telefone. Urgente 24h: 932 321 892" />
  <script type="application/ld+json">
  {JSON.stringify(schemaData)}
  </script>
