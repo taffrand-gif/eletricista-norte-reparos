@@ -68,7 +68,7 @@ export default function Murca() {
  const faqs = [
  {
  question: "Quanto tempo demora a chegar a Murça?",
- answer: "Chegamos a Murca em aproximadamente 45-60 minutos a partir de Trás-os-Montes. Cobrimos todo o conselho.",
+ answer: "A janela de chegada é confirmada por telefone e depende da situação operacional. Cobrimos todo o conselho.",
  },
  {
  question: "Instalam sistemas elétricos em lagares de azeite?",

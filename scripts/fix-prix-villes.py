@@ -22,6 +22,10 @@ import sys
 from pathlib import Path
 from collections import Counter
 
+# OBSOLETE depuis 2026-12-07 : grille Z1-Z6 désactivée (zones_active=false dans _governance).
+# Tarif en vigueur : 70 €/h + 30 € (jours ouvrés 09:00–18:00) ; 100 €/h + 50 € hors horaire, TTC.
+sys.exit("fix-prix-villes.py est obsolète : la grille Z1-Z6 est désactivée. Ne pas réappliquer.")
+
 # Grille verrouillée (max_km_inclusif, zone_label_sans_Z, prix_eur)
 ZONES = [
     (15,  '1', 15),
