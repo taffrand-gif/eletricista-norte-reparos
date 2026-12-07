@@ -30,10 +30,10 @@ As emergências eléctricas podem ocorrer a qualquer momento - durante a noite, 
 Ao ligar para **+351 932 321 892**, nossa equipa responde imediatamente e agenda a visita técnica.
 
 ### 2. Diagnóstico no Local
-Chegamos em até **1 hora** na zona urbana de Bragança com equipamento de diagnóstico profissional:
+Chegamos com janela confirmada por telefone na zona urbana de Bragança com equipamento de diagnóstico profissional:
 - **Multímetros digitais Fluke** para medições precisas
 - **Detetores de tensão sem contacto** para segurança
-- **Câmaras térmicas FLIR** para identificar sobreaquecimentos
+- **Câmaras térmicas ** para identificar sobreaquecimentos
 
 ### 3. Orçamento Transparente
 Apresentamos o **orçamento por escrito** antes de qualquer intervenção. A deslocação tem preço único: 30 € em dias úteis (9h–18h) e 50 € à noite, fins de semana e feriados, sem variação por zona ou distância. Sem surpresas, sem custos ocultos.

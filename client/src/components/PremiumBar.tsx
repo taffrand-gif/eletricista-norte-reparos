@@ -11,7 +11,7 @@ export default function PremiumBar() {
  { icon: '📡', label: 'Geofone Deteção' },
  ]
  : [
- { icon: '🔬', label: 'Câmara FLIR' },
+ { icon: '🔬', label: 'Câmara ' },
 { icon: '📊', label: 'Fluke T6-1000' },
  ];
  return (

@@ -167,7 +167,7 @@ export default function FreguesiasPage() {
  </div>
  <h3 className="text-xl font-bold mb-2">Resposta mediante contacto</h3>
  <p className="text-gray-600">
- Resposta mediante contacto garantida-45 minutos para urgências
+ Resposta mediante contacto, com janela confirmada por telefone, para urgências
  </p>
  </div>
  <div className="bg-white p-6 rounded-xl shadow-lg text-center">

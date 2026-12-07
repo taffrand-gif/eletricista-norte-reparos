@@ -9,7 +9,7 @@ export default function Equipa() {
    desc: 'Diagnóstico e intervenção conforme o serviço solicitado.'},
  {
  icon: <Shield className="w-10 h-10" />,
- stat: 'FLIR',
+ stat: ' ',
  label: 'Câmara Térmica',
  desc: 'Deteto sobrecargas antes de queimar. O que outros não veem, eu vejo.'},
  {

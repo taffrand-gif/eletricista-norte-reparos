@@ -67,7 +67,7 @@ export const electricFaqs: FAQItem[] = [
  },
  {
  question: "Usam equipamento profissional?",
- answer: "Sim, trabalhamos com equipamento de última geração: analisadores de redes Fluke, detetores de cabos, câmaras térmicas FLIR, ferramentas isoladas 1000V, testadores de continuidade, máquinas de furar profissionais."
+ answer: "Sim, trabalhamos com equipamento de última geração: analisadores de redes Fluke, detetores de cabos, câmaras térmicas, ferramentas isoladas 1000V, testadores de continuidade, máquinas de furar profissionais."
  },
  {
  question: "Que formação têm os eletricistas?",

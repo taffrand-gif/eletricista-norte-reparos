@@ -14,7 +14,7 @@ const InnovativeHero: React.FC = () => {
  ]
  : [
  { icon: '✅', value: 'Fluke', label: 'Diagnóstico Pro' },
- { icon: '🔬', value: 'FLIR', label: 'Câmara Térmica' },
+ { icon: '🔬', value: ' ', label: 'Câmara Térmica' },
      { icon: '⚡', value: 'Profissional', label: 'Diagnóstico elétrico' },
      { icon: '📞', value: 'A confirmar', label: 'Janela de chegada' },
  ];
