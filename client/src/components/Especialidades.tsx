@@ -31,7 +31,7 @@ const items = [
   },
   {
     title: 'Diagnóstico térmico',
-    text: 'Diagnóstico com câmara FLIR E96 e equipamento Fluke para localizar pontos quentes e sobrecargas.',
+    text: 'Diagnóstico com câmara térmica FLIR e equipamento Fluke para localizar pontos quentes e sobrecargas.',
     href: '/termografia-eletrica',
     icon: Thermometer,
     linkLabel: 'Ver diagnóstico térmico',
