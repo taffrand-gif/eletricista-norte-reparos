@@ -20,8 +20,6 @@ Idioma: português europeu (pt-PT)
 
 **Eletricista credenciado pela DGEG — Técnico Responsável de Instalações Elétricas, TRIESP n.º 90062. Execução em Baixa Tensão até 41,4 kVA.** Emitimos **Ficha Eletrotécnica** e **Termo de Responsabilidade** (Lei n.º 14/2015). Seguro de responsabilidade civil profissional até 50.000 €.
 
-A inscrição está em vigor (data de registo confirmada pela DGEG); o técnico responsável acompanha a execução e a entrega da documentação legal.
-
 ## Transparência de preços (regra oficial — valores TTC, IVA incluído)
 
 | Horário | Mão de obra | Deslocação |
@@ -44,9 +42,8 @@ A inscrição está em vigor (data de registo confirmada pela DGEG); o técnico 
 - [Sobre](https://eletricista-norte-reparos.pt/sobre-mim): apresentação da empresa, da equipa e da cobertura regional.
 - [Zona de intervenção](https://eletricista-norte-reparos.pt/zona-intervencao): concelhos servidos.
 - [Perguntas frequentes](https://eletricista-norte-reparos.pt/faq): respostas sobre serviços, orçamento, deslocação e contacto.
-- [Guia de preços 2026](https://eletricista-norte-reparos.pt/guia-precos-eletricista): valores por tipologia de trabalho.
 - [Equipa e certificações](https://eletricista-norte-reparos.pt/equipa-certificacoes): TRIESP n.º 90062, seguro RC e demais habilitações.
-- [Equipamento recomendado](https://eletricista-norte-reparos.pt/equipamento-recomendado): marcas e instrumentos efetivamente utilizados.
+- [Equipamento recomendado](https://eletricista-norte-reparos.pt/equipamento-recomendado): instrumentos de medição e câmara térmica utilizados pela equipa.
 - [Garantias e seguros](https://eletricista-norte-reparos.pt/garantias-e-seguros): garantia do fabricante nos equipamentos e peças.
 
 ## Serviços de instalação
@@ -72,10 +69,6 @@ A inscrição está em vigor (data de registo confirmada pela DGEG); o técnico 
 - Instrumentos de medição Fluke, para medições e diagnóstico da instalação.
 - Câmara térmica FLIR E96, para localizar aquecimentos anómalos em quadros, ligações e cabos.
 - Detetor de humidade, quando pertinente para o diagnóstico elétrico.
-
-## Marcas de materiais (verídicas, utilizadas pela equipa)
-
-Legrand · Schneider Electric · Hager · ABB · Siemens · Philips
 
 ## Principais páginas locais
 
