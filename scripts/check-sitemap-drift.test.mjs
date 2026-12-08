@@ -187,3 +187,30 @@ test('negative: undeclared removal under an inherited manifest fails', () => {
   assert.notEqual(r.code, 0, r.out);
   assert.match(r.out, /1 expected URL\(s\) missing/);
 });
+
+test('positive: home URL added passes when client/index.html (Vite root) is tracked', () => {
+  const dir = fixture();
+  write(dir, 'client/index.html', '<!doctype html><div id="root"></div>');
+  git(dir, 'add', 'client/index.html');
+  appendUrl(dir, `${origin(dir)}/`);
+  const r = run(dir);
+  assert.equal(r.code, 0, r.out);
+  assert.match(r.out, /added_with_html=1/);
+});
+
+test('negative: home URL added without any tracked home HTML fails', () => {
+  const dir = fixture();
+  appendUrl(dir, `${origin(dir)}/`);
+  const r = run(dir);
+  assert.notEqual(r.code, 0, r.out);
+  assert.match(r.out, /1 unexpected URL\(s\)/);
+});
+
+test('negative: home URL added with an untracked client/index.html fails', () => {
+  const dir = fixture();
+  write(dir, 'client/index.html', '<!doctype html>');
+  appendUrl(dir, `${origin(dir)}/`);
+  const r = run(dir);
+  assert.notEqual(r.code, 0, r.out);
+  assert.match(r.out, /1 unexpected URL\(s\)/);
+});

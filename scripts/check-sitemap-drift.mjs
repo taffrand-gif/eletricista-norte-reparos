@@ -61,8 +61,10 @@ const headFiles = DIRS.flatMap((d) =>
 ).filter((f) => SURFACE.test(f));
 
 // Added URL is accepted only if its HTML file is tracked in the head tree and on disk.
-const tracked = new Set(git('ls-files', '--', ...DIRS).split('\n').filter((f) => f.endsWith('.html')));
-const htmlFor = (k) => DIRS.flatMap((d) => (k === '/' ? [`${d}/index.html`] : [`${d}${k}.html`, `${d}${k}/index.html`]));
+// The home page of a Vite app comes from the Vite root client/index.html, not from a public dir.
+const VITE_ROOT_HTML = 'client/index.html';
+const tracked = new Set(git('ls-files', '--', ...DIRS, VITE_ROOT_HTML).split('\n').filter((f) => f.endsWith('.html')));
+const htmlFor = (k) => (k === '/' ? [VITE_ROOT_HTML] : []).concat(DIRS.flatMap((d) => (k === '/' ? [`${d}/index.html`] : [`${d}${k}.html`, `${d}${k}/index.html`])));
 const hasHtml = (u) => htmlFor(key(u)).some((f) => tracked.has(f) && fs.existsSync(path.join(ROOT, f)));
 const originOf = (u) => (u.match(/^https?:\/\/[^/]+/) || [''])[0];
 let addedWithHtml = 0;
