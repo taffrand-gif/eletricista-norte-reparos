@@ -311,7 +311,7 @@ export default function TransparencePrix() {
  <Users className="w-12 h-12 text-orange-600 mb-4" />
  <h3 className="text-xl font-bold mb-3 text-gray-900">Seguro & Legalidade</h3>
  <p className="text-gray-700 leading-relaxed">
- A nossa equipa opera com <strong>seguro de Acidentes de Trabalho</strong> e <strong>seguro de Responsabilidade Civil Profissional</strong>.
+ A nossa equipa tem <strong>seguro de responsabilidade civil profissional</strong> até 50.000 €.
  Faturas legais. Muitos "baratos" trabalham ilegalmente.
  </p>
  </div>
