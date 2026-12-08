@@ -5,6 +5,7 @@ import Footer from '@/components/Footer';
 import { useSite } from '@/contexts/SiteContext';
 import { useEffect } from 'react';
 import { MapPin, Clock, Phone } from 'lucide-react';
+import HubMaillage from '@/components/HubMaillage';
 interface City {
  name: string;
  distance: string;
@@ -210,6 +211,7 @@ export default function Zonas() {
  </div>
  </div>
  </section>
+ <HubMaillage />
  {/* CTA Section */}
  <section className="bg-white py-16 border-t border-gray-200">
  <div className="container mx-auto px-4">
