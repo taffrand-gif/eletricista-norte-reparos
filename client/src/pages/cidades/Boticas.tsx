@@ -68,15 +68,15 @@ export default function Boticas() {
  const faqs = [
  {
  question: "Quanto tempo demora a chegar a Boticas?",
- answer: "A janela de chegada é confirmada por telefone e depende da situação operacional. Cobrimos todo o conselho.",
+ answer: "A janela de chegada é confirmada por telefone e depende da situação operacional. A disponibilidade é confirmada conforme a localização e a situação operacional.",
  },
  {
  question: "Fazem instalações para adegas do Vinho dos Mortos?",
- answer: "Confirmamos a deslocação por telefone. Cobrimos todo o conselho.",
+ answer: "Confirmamos a deslocação por telefone. A disponibilidade é confirmada conforme a localização e a situação operacional.",
  },
  {
  question: "Qual o custo de deslocação a Boticas?",
- answer: "Confirmamos a deslocação por telefone. Cobrimos todo o conselho.",
+ answer: "Confirmamos a deslocação por telefone. A disponibilidade é confirmada conforme a localização e a situação operacional.",
  },
  ];
  return (
