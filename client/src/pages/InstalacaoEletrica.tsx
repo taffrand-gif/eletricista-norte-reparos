@@ -359,7 +359,7 @@ export default function InstalacaoEletrica() {
  Instalação Elétrica em Toda a Região
  </h2>
  <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
- <a href="/eletricista-macedo-cavaleiros" className="bg-white hover:bg-amber-50 border border-gray-300 rounded-lg p-4 text-center transition-colors">
+ <a href="/eletricista-macedo-de-cavaleiros" className="bg-white hover:bg-amber-50 border border-gray-300 rounded-lg p-4 text-center transition-colors">
  <div className="text-amber-600 font-bold">Trás-os-Montes</div>
  <div className="text-sm text-gray-600">Obra nova</div>
  </a>
