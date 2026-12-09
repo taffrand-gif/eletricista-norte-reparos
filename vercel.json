@@ -6,6 +6,26 @@
   "framework": "vite",
   "redirects": [
     {
+      "source": "/eletricista-macedo-cavaleiros",
+      "destination": "/eletricista-macedo-de-cavaleiros",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-miranda-douro",
+      "destination": "/eletricista-miranda-do-douro",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-torre-moncorvo",
+      "destination": "/eletricista-torre-de-moncorvo",
+      "statusCode": 301
+    },
+    {
+      "source": "/eletricista-vila-nova-foz-coa",
+      "destination": "/eletricista-vila-nova-de-foz-coa",
+      "statusCode": 301
+    },
+    {
       "source": "/eletricista-casa-do-povo-e-sede-da-junta-de-freguesia",
       "destination": "/",
       "statusCode": 410
