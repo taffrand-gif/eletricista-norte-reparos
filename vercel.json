@@ -6,6 +6,81 @@
   "framework": "vite",
   "redirects": [
     {
+      "source": "/faq-eletricista-boticas",
+      "destination": "/eletricista-boticas",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq-eletricista-carrazeda-ansiaes",
+      "destination": "/eletricista-carrazeda-de-ansiaes",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq-eletricista-foz-coa",
+      "destination": "/eletricista-vila-nova-de-foz-coa",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq-eletricista-lamego",
+      "destination": "/eletricista-lamego",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq-eletricista-mesao-frio",
+      "destination": "/eletricista-mesao-frio",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/faq-eletricista-braganca",
+      "destination": "/eletricista-braganca",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/faq-eletricista-chaves",
+      "destination": "/eletricista-chaves",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/faq-eletricista-lamego",
+      "destination": "/eletricista-lamego",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/faq-eletricista-macedo",
+      "destination": "/eletricista-macedo-de-cavaleiros",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/faq-eletricista-mirandela",
+      "destination": "/eletricista-mirandela",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/faq-eletricista-mogadouro",
+      "destination": "/eletricista-mogadouro",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/faq-eletricista-torre-moncorvo",
+      "destination": "/eletricista-torre-de-moncorvo",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/faq-eletricista-valpacos",
+      "destination": "/eletricista-valpacos",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/faq-eletricista-vila-real",
+      "destination": "/eletricista-vila-real",
+      "statusCode": 301
+    },
+    {
+      "source": "/faq/faq-eletricista-vinhais",
+      "destination": "/eletricista-vinhais",
+      "statusCode": 301
+    },
+    {
       "source": "/eletricista-macedo-cavaleiros",
       "destination": "/eletricista-macedo-de-cavaleiros",
       "statusCode": 301
