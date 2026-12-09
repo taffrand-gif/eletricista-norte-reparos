@@ -55,6 +55,22 @@ const firstPage = (dir) => {
   return { block, url: block.match(/<loc>\s*([^<]*?)\s*<\/loc>/)[1] };
 };
 
+// Base without the home URL: sitemap.xml lists the home page since #773, so the
+// home-URL tests remove it from the base before adding it back in the head.
+function fixtureWithoutHome() {
+  const dir = fixture();
+  const home = `${origin(dir)}/`;
+  const xml = read(dir, MAIN_SITEMAP);
+  const block = urlBlocks(xml).find((b) => b.includes(`<loc>${home}</loc>`));
+  if (block) {
+    write(dir, MAIN_SITEMAP, xml.replace(block, ''));
+    git(dir, 'add', '-A');
+    git(dir, '-c', 'user.name=t', '-c', 'user.email=t@t', 'commit', '-q', '--amend', '--no-edit');
+    git(dir, 'tag', '-f', 'base');
+  }
+  return dir;
+}
+
 test('positive witness: unchanged head passes', () => {
   const r = run(fixture());
   assert.equal(r.code, 0, r.out);
@@ -189,7 +205,7 @@ test('negative: undeclared removal under an inherited manifest fails', () => {
 });
 
 test('positive: home URL added passes when client/index.html (Vite root) is tracked', () => {
-  const dir = fixture();
+  const dir = fixtureWithoutHome();
   write(dir, 'client/index.html', '<!doctype html><div id="root"></div>');
   git(dir, 'add', 'client/index.html');
   appendUrl(dir, `${origin(dir)}/`);
@@ -199,7 +215,7 @@ test('positive: home URL added passes when client/index.html (Vite root) is trac
 });
 
 test('negative: home URL added without any tracked home HTML fails', () => {
-  const dir = fixture();
+  const dir = fixtureWithoutHome();
   appendUrl(dir, `${origin(dir)}/`);
   const r = run(dir);
   assert.notEqual(r.code, 0, r.out);
@@ -207,7 +223,7 @@ test('negative: home URL added without any tracked home HTML fails', () => {
 });
 
 test('negative: home URL added with an untracked client/index.html fails', () => {
-  const dir = fixture();
+  const dir = fixtureWithoutHome();
   write(dir, 'client/index.html', '<!doctype html>');
   appendUrl(dir, `${origin(dir)}/`);
   const r = run(dir);
