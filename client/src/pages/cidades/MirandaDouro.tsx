@@ -70,7 +70,7 @@ export default function MirandaDouro() {
  { question: "Quanto tempo demora a chegar a Miranda do Douro?", answer: "A janela de chegada é confirmada por telefone e depende da situação operacional. Cobrimos todo o concelho incluindo Sendim e Duas Igrejas." },
  {
  question: "Qual o custo de deslocação a Miranda do Douro?",
- answer: "Confirmamos a deslocação por telefone. Cobrimos todo o conselho.",
+ answer: "Confirmamos a deslocação por telefone. A disponibilidade é confirmada conforme a localização e a situação operacional.",
  },
  { question: "Falam mirandês?", answer: "Entendemos mirandês! Muitos dos nossos clientes na Terra de Miranda preferem falar na sua língua." }
  ];

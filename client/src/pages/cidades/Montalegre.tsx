@@ -68,15 +68,15 @@ export default function Montalegre() {
  const faqs = [
  {
  question: "Quanto tempo demora a chegar a Montalegre?",
- answer: "A janela de chegada é confirmada por telefone e depende da situação operacional. Cobrimos todo o conselho.",
+ answer: "A janela de chegada é confirmada por telefone e depende da situação operacional. A disponibilidade é confirmada conforme a localização e a situação operacional.",
  },
  {
  question: "Trabalham nas zonas das barragens de Montalegre?",
- answer: "Confirmamos a deslocação por telefone. Cobrimos todo o conselho.",
+ answer: "Confirmamos a deslocação por telefone. A disponibilidade é confirmada conforme a localização e a situação operacional.",
  },
  {
  question: "Qual o custo de deslocação a Montalegre?",
- answer: "Confirmamos a deslocação por telefone. Cobrimos todo o conselho.",
+ answer: "Confirmamos a deslocação por telefone. A disponibilidade é confirmada conforme a localização e a situação operacional.",
  },
 ];
 
