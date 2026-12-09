@@ -76,9 +76,9 @@ Idioma: português europeu (pt-PT)
 - [Eletricista em Mirandela](https://eletricista-norte-reparos.pt/eletricista-mirandela): serviços elétricos e cobertura local em Mirandela.
 - [Eletricista em Vila Real](https://eletricista-norte-reparos.pt/eletricista-vila-real): serviços elétricos e cobertura local em Vila Real.
 - [Eletricista em Chaves](https://eletricista-norte-reparos.pt/eletricista-chaves): serviços elétricos e cobertura local em Chaves.
-- [Eletricista em Macedo de Cavaleiros](https://eletricista-norte-reparos.pt/eletricista-macedo-cavaleiros): instalação, certificação e manutenção elétrica no concelho.
+- [Eletricista em Macedo de Cavaleiros](https://eletricista-norte-reparos.pt/eletricista-macedo-de-cavaleiros): instalação, certificação e manutenção elétrica no concelho.
 - [Eletricista em Mogadouro](https://eletricista-norte-reparos.pt/eletricista-mogadouro): serviços elétricos e cobertura local em Mogadouro.
-- [Eletricista em Torre de Moncorvo](https://eletricista-norte-reparos.pt/eletricista-torre-moncorvo): serviços elétricos e cobertura local em Torre de Moncorvo.
+- [Eletricista em Torre de Moncorvo](https://eletricista-norte-reparos.pt/eletricista-torre-de-moncorvo): serviços elétricos e cobertura local em Torre de Moncorvo.
 - [Eletricista em Valpaços](https://eletricista-norte-reparos.pt/eletricista-valpacos): serviços elétricos e cobertura local em Valpaços.
 
 ## Recursos técnicos
