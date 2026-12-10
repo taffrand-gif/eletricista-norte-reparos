@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """F1 ENR (2026-12-10): open the blog -> service hub path.
 
-Static HTML served from client/public (prerender snapshots). Four rules:
+Static HTML served from client/public (prerender snapshots). Rules 1-4 below, plus 5 (core list) and 6 (SPA footer) in core_transform/footer_transform:
 1. blog articles with GSC traffic and no link to their cluster hub (audit
    _audit/2026-12-09-funnel-blog-money/matrice-proposee-ENR.csv) get one
    block before <section class="related">;
@@ -97,7 +97,7 @@ FAQ_OLD = ("Cobrimos toda a região de Trás-os-Montes num raio de 130 km, inclu
 FAQ_NEW = ("A disponibilidade é confirmada conforme a localização e a situação operacional. "
            "Intervimos em Trás-os-Montes, incluindo Bragança, Mirandela, Miranda do Douro")
 
-DEAD = 'href="/quadros-eletricos-modernizacao"'
+DEAD = 'href="/quadros-eletricos-' + 'modernizacao"'
 LIVE = 'href="/quadros-eletricos"'
 
 
@@ -133,9 +133,47 @@ def transform(rel, html):
     return page_transform(rel, html)
 
 
+CORE = ROOT / "scripts" / "core-urls-enr.txt"
+CORE_ADD = ["https://eletricista-norte-reparos.pt/quadros-eletricos",
+            "https://eletricista-norte-reparos.pt/tomadas-interruptores"]
+FOOTER = ROOT / "client" / "src" / "components" / "Footer.tsx"
+_LI = '<li><a href="%s" className="text-gray-200 hover:text-white transition-colors">%s</a></li>'
+FOOTER_INDENT = " "
+FOOTER_RULES = [
+    (_LI % ("/quadros-eletricos-" + "modernizacao", "Quadros Elétricos"),
+     _LI % ("/quadros-eletricos", "Quadros Elétricos") + "\n" + FOOTER_INDENT
+     + _LI % ("/tomadas-interruptores", "Tomadas e Interruptores")),
+    (_LI % ("/iluminacao-led-profissional", "Iluminação LED"), _LI % ("/iluminacao", "Iluminação")),
+]
+
+
+def core_transform(text):
+    """5. open the two hubs: core list read by curate-core-noindex.mjs (postbuild)."""
+    lines = text.rstrip("\n").split("\n")
+    for u in CORE_ADD:
+        if u not in lines:
+            i = next((k for k, x in enumerate(lines) if x > u), len(lines))
+            lines.insert(i, u)
+    return "\n".join(lines) + "\n"
+
+
+def footer_transform(text):
+    """6. SPA footer: 410/404 service links -> live hubs, plus /tomadas-interruptores."""
+    for old, new in FOOTER_RULES:
+        text = text.replace(old, new)
+    return text
+
+
 def main():
     check = "--check" in sys.argv
     changed = []
+    for f, fn in ((CORE, core_transform), (FOOTER, footer_transform)):
+        cur = f.read_text(encoding="utf-8")
+        new = fn(cur)
+        if new != cur:
+            changed.append(f.relative_to(ROOT).as_posix())
+            if not check:
+                f.write_text(new, encoding="utf-8")
     for f in sorted(PUB.rglob("*.html")):
         rel = f.relative_to(PUB).as_posix()
         cur = f.read_text(encoding="utf-8")
