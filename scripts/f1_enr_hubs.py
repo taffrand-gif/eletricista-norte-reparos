@@ -27,6 +27,7 @@ LABELS = {
     "/quadros-eletricos": "quadros elétricos",
     "/instalacao-eletrica": "instalação elétrica",
     "/iluminacao": "iluminação",
+    "https://eletricista-urgente.pt/curto-circuito": "reparação urgente de curto-circuito",
 }
 
 MAP = {
@@ -80,6 +81,25 @@ MAP = {
     'tomada-preta-queimada-o-que-fazer': '/tomadas-interruptores',  # 1 clics/28 j
 }
 
+# F1b (2026-12-10): "panne" cluster of the audit. The keyword "avaria urgente" belongs to
+# eletricista-urgente.pt (keyword split, Filipe 2026-12-10), so /avarias-urgentes stays
+# noindex: wiring/DIY articles go to the ENR hub /instalacao-eletrica, short-circuit and
+# damaged-wire articles to the EU page. guia-falha-energia excluded (EU target noindex).
+MAP.update({
+    "guia-cores-fios-eletricos": "/instalacao-eletrica",  # 179 clics/28 j
+    "eletricidade-fio-azul-e-castanho": "/instalacao-eletrica",  # 22
+    "cor-fios-eletricos": "/instalacao-eletrica",  # 20
+    "qual-a-cor-do-fio-neutro-em-portugal": "/instalacao-eletrica",  # 3
+    "cabo-rigido-vs-flexivel": "/instalacao-eletrica",  # 1
+    "como-instalar-campainha-sem-fios": "/instalacao-eletrica",  # 6
+    "aparelho-da-choque-causas-solucoes": "https://eletricista-urgente.pt/curto-circuito",  # 11
+    "curto-circuito-causas-prevencao": "https://eletricista-urgente.pt/curto-circuito",  # 7
+    "fio-derretido-causas-perigos": "https://eletricista-urgente.pt/curto-circuito",  # 7
+    "aquecimento-cabos-eletricos": "https://eletricista-urgente.pt/curto-circuito",  # 5
+    "fios-eletricos-expostos-riscos": "https://eletricista-urgente.pt/curto-circuito",  # 3
+    "curto-circuito-cozinha-causas-solucoes": "https://eletricista-urgente.pt/curto-circuito",  # 2
+})
+
 
 START, END = "<!-- f1-hub:start -->", "<!-- f1-hub:end -->"
 ANCHOR = '<section class="related"'
@@ -110,9 +130,10 @@ def blog_block(hub):
 
 def blog_transform(html, hub):
     html = OLD_BLOCK.sub("", html)
-    if html.count(ANCHOR) != 1:
-        raise ValueError("anchor count %d" % html.count(ANCHOR))
-    return html.replace(ANCHOR, blog_block(hub) + ANCHOR, 1)
+    anchor = ANCHOR if html.count(ANCHOR) == 1 else "</main>"
+    if html.count(anchor) != 1:
+        raise ValueError("anchor count %d" % html.count(anchor))
+    return html.replace(anchor, blog_block(hub) + anchor, 1)
 
 
 def page_transform(name, html):
