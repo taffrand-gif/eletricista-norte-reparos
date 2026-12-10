@@ -5,7 +5,7 @@
 Site oficial: https://eletricista-norte-reparos.pt/
 Telefone e WhatsApp: +351 932 321 892
 Idioma: português europeu (pt-PT)
-Última atualização: 2026-12-07
+Última atualização: 2026-12-10
 
 ## Informação essencial
 
@@ -36,33 +36,29 @@ Idioma: português europeu (pt-PT)
 ## Páginas principais
 
 - [Página inicial](https://eletricista-norte-reparos.pt/): apresentação da Norte Reparos, contacto e compromisso de orçamento por escrito.
-- [Serviços de eletricidade](https://eletricista-norte-reparos.pt/servicos): visão geral dos serviços elétricos e das páginas especializadas.
-- [Pedir orçamento](https://eletricista-norte-reparos.pt/orcamento): formulário e contacto por WhatsApp para descrever o trabalho e pedir proposta escrita.
+- [Instalação elétrica](https://eletricista-norte-reparos.pt/instalacao-eletrica): visão geral dos serviços de instalação e remodelação.
+- [Tabela de preços](https://eletricista-norte-reparos.pt/precos): preços publicados TTC e orçamento por escrito antes do trabalho.
 - [Contacto](https://eletricista-norte-reparos.pt/contacto): telefone, WhatsApp e canais de contacto da Norte Reparos.
-- [Sobre](https://eletricista-norte-reparos.pt/sobre-mim): apresentação da empresa, da equipa e da cobertura regional.
+- [Sobre](https://eletricista-norte-reparos.pt/sobre): apresentação da empresa, da equipa e da cobertura regional.
 - [Zona de intervenção](https://eletricista-norte-reparos.pt/zona-intervencao): concelhos servidos.
-- [Perguntas frequentes](https://eletricista-norte-reparos.pt/faq): respostas sobre serviços, orçamento, deslocação e contacto.
-- [Equipa e certificações](https://eletricista-norte-reparos.pt/equipa-certificacoes): TRIESP n.º 90062, seguro RC e demais habilitações.
-- [Equipamento recomendado](https://eletricista-norte-reparos.pt/equipamento-recomendado): instrumentos de medição e câmara térmica utilizados pela equipa.
-- [Garantias e seguros](https://eletricista-norte-reparos.pt/garantias-e-seguros): garantia do fabricante nos equipamentos e peças.
+- [Eletricista credenciado DGEG](https://eletricista-norte-reparos.pt/eletricista-certificado-dgeg): TRIESP n.º 90062, Execução em Baixa Tensão até 41,4 kVA.
+- [Garantias e seguros](https://eletricista-norte-reparos.pt/garantias): garantia do fabricante nos equipamentos e peças.
 
 ## Serviços de instalação
 
 - [Instalação elétrica completa](https://eletricista-norte-reparos.pt/instalacao-eletrica-completa): redes para moradias, apartamentos e espaços comerciais.
 - [Remodelação de instalação elétrica](https://eletricista-norte-reparos.pt/instalacao-eletrica-completa): substituição e modernização de instalações antigas.
-- [Quadros elétricos](https://eletricista-norte-reparos.pt/quadro-eletrico-braganca): substituição de quadros, disjuntores e diferenciais.
-- [Iluminação LED](https://eletricista-norte-reparos.pt/instalacao-eletrica-completa): iluminação interior, exterior e de destaque com tecnologia LED.
-- [Aquecimento elétrico](https://eletricista-norte-reparos.pt/eficiencia-energetica-poupanca): instalação e otimização de soluções de aquecimento elétrico.
-- [Automação residencial / domótica](https://eletricista-norte-reparos.pt/automacao-residencial-domotica): sistemas de domótica básica para habitação.
-- [Eficiência energética](https://eletricista-norte-reparos.pt/eficiencia-energetica-poupanca): diagnóstico e melhorias para poupança de energia.
-- [Proteção contra raios](https://eletricista-norte-reparos.pt/protecao-contra-raios): soluções de proteção atmosférica para edificações.
-- [Manutenção preventiva elétrica](https://eletricista-norte-reparos.pt/manutencao-preventiva-eletrica): inspeção programada da instalação.
-- [Reparação de avarias elétricas](https://eletricista-norte-reparos.pt/reparacao-avarias-eletricas): diagnóstico e resolução de curtos-circuitos, disjuntores e falhas.
+- [Quadros elétricos](https://eletricista-norte-reparos.pt/quanto-custa-quadro-eletrico-novo): substituição de quadros, disjuntores e diferenciais.
+- [Aumento de potência](https://eletricista-norte-reparos.pt/aumento-de-potencia): alteração da potência contratada e adaptação do quadro.
+- [Carregador de veículo elétrico (wallbox)](https://eletricista-norte-reparos.pt/carregador-veiculo-eletrico): instalação sob orçamento.
+- [Iluminação LED](https://eletricista-norte-reparos.pt/iluminacao): iluminação interior, exterior e de destaque com tecnologia LED.
+- [Disjuntor cai sempre](https://eletricista-norte-reparos.pt/disjuntor-cai-sempre-o-que-fazer): causas e diagnóstico de disparos repetidos.
 
 ## Certificação e legalização
 
-- [Certificação DGEG](https://eletricista-norte-reparos.pt/equipa-certificacoes): TRIESP n.º 90062 e domínio de Execução em Baixa Tensão.
-- [Emissão de Ficha Eletrotécnica e Termo de Responsabilidade](https://eletricista-norte-reparos.pt/equipa-certificacoes): Ficha eletrotécnica e Termos de responsabilidade: a partir de 350 € TTC, sob orçamento conforme o caso.
+- [Eletricista credenciado DGEG](https://eletricista-norte-reparos.pt/eletricista-certificado-dgeg): TRIESP n.º 90062 e domínio de Execução em Baixa Tensão.
+- [Ficha Eletrotécnica](https://eletricista-norte-reparos.pt/ficha-eletrotecnica): a partir de 350 € TTC, sob orçamento conforme o caso.
+- [Termo de Responsabilidade](https://eletricista-norte-reparos.pt/termo-de-responsabilidade): o que é, quem assina e quando é pedido.
 
 ## Equipamento profissional
 
@@ -83,9 +79,9 @@ Idioma: português europeu (pt-PT)
 
 ## Recursos técnicos
 
-- [Custo de eletricista em 2026](https://eletricista-norte-reparos.pt/quanto-custa-eletricista-2026): referências de preço e fatores que influenciam o orçamento.
+- [Custo de eletricista](https://eletricista-norte-reparos.pt/quanto-custa-eletricista): referências de preço e fatores que influenciam o orçamento.
 - [5 sinais de instalação elétrica perigosa](https://eletricista-norte-reparos.pt/5-sinais-instalacao-eletrica-perigosa): identificação de riscos elétricos comuns.
-- [Glossário técnico](https://eletricista-norte-reparos.pt/glossario-tecnico): termos elétricos e do DGEG explicados.
+- [Glossário técnico](https://eletricista-norte-reparos.pt/glossario-eletricidade): termos elétricos e do DGEG explicados.
 
 ## Também prestamos serviços de canalizador
 
