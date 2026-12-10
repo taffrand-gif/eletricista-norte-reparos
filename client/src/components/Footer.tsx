@@ -40,9 +40,10 @@ function Footer() {
  <h4 className="text-lg font-black mb-4">Serviços</h4>
  <ul className="space-y-2 text-sm">
  <li><a href="/instalacao-eletrica-completa" className="text-gray-200 hover:text-white transition-colors">Instalação Elétrica</a></li>
- <li><a href="/quadros-eletricos-modernizacao" className="text-gray-200 hover:text-white transition-colors">Quadros Elétricos</a></li>
+ <li><a href="/quadros-eletricos" className="text-gray-200 hover:text-white transition-colors">Quadros Elétricos</a></li>
+ <li><a href="/tomadas-interruptores" className="text-gray-200 hover:text-white transition-colors">Tomadas e Interruptores</a></li>
  <li><a href="/reparacao-avarias-eletricas" className="text-gray-200 hover:text-white transition-colors">Arranjo Avarias</a></li>
- <li><a href="/iluminacao-led-profissional" className="text-gray-200 hover:text-white transition-colors">Iluminação LED</a></li>
+ <li><a href="/iluminacao" className="text-gray-200 hover:text-white transition-colors">Iluminação</a></li>
  </ul>
  </div>
  {/* Zonas */}
