@@ -64,6 +64,8 @@ def main():
     anchor = "<!-- maillage:start -->" if "<!-- maillage:start -->" in base else "</main>"
     assert base.count(anchor) == 1, f"index sans {anchor} unique"
     new = base.replace(anchor, block + anchor, 1)
+    # F3 (2026-12-10) : le H1 « Blog — N Artigos » donne le nombre d'articles vivants (tous liés par l'index).
+    new = re.sub(r"(<h1>Blog — )\d+( Artigos</h1>)", lambda m: f"{m.group(1)}{len(live)}{m.group(2)}", new, count=1)
     linked = len(present & set(live)) + len(missing)
     print(f"articles_vivants={len(live)} deja_lies={len(present & set(live))} ajoutes={len(missing)} couverts={linked}/{len(live)}")
     if "--check" in sys.argv:
