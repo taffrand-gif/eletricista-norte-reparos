@@ -58,15 +58,15 @@ RULES = [
 ]
 RULES = [(re.compile(p), r) for p, r in RULES]
 
-LITERAL = {
-    # commentaire d'outil interne : pas de distance depuis la base dans le dépôt
-    "tools/p0.5-self-audit/self-audit-zones.py": [
-        ("(~130 km de Mac" + "edo CV)", "(~130 km, voir _governance)"),
-        ("(~130 km autour de " + M + ")", "(~130 km, voir _governance)"),
-    ],
-}
-
 TARGETS = ["client/public/**/*.html", "client/src/pages/Zonas.tsx", "client/src/pages/cidades/*.tsx"]
+
+
+def fix(text):
+    for rx, rep in RULES:
+        text = rx.sub(rep, text)
+    return text
+
+
 LD = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
 
 
@@ -76,24 +76,12 @@ def main():
     for g in TARGETS:
         for p in sorted(ROOT.glob(g)):
             t = p.read_text(encoding="utf-8")
-            n = t
-            for rx, rep in RULES:
-                n = rx.sub(rep, n)
+            n = fix(t)
             if n == t:
                 continue
             if p.suffix == ".html":
                 for block in LD.findall(n):
                     json.loads(block)  # le JSON-LD doit rester valide
-            changed.append(p.relative_to(ROOT))
-            if not check:
-                p.write_text(n, encoding="utf-8")
-    for rel, pairs in LITERAL.items():
-        p = ROOT / rel
-        t = p.read_text(encoding="utf-8")
-        n = t
-        for old, new in pairs:
-            n = n.replace(old, new)
-        if n != t:
             changed.append(p.relative_to(ROOT))
             if not check:
                 p.write_text(n, encoding="utf-8")
