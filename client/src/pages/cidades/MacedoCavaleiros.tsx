@@ -127,7 +127,7 @@ export default function MacedoCavaleiros() {
  Eletricista em Macedo de Cavaleiros
  </h1>
  <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">
- A nossa base é aqui. Chegamos Resposta mediante contacto garantida. Serviço 24h para urgências elétricas.
+ Chegamos Resposta mediante contacto garantida. Serviço 24h para urgências elétricas.
  </p>
  <div className="flex flex-col sm:flex-row gap-4 justify-center">
  <a
@@ -159,7 +159,7 @@ export default function MacedoCavaleiros() {
  </div>
  <h3 className="text-xl font-bold mb-2">Sede Local</h3>
  <p className="text-gray-600">
- Estamos sediados em Macedo de Cavaleiros. Conhecemos cada rua, cada bairro, cada aldeia.
+ Conhecemos cada rua, cada bairro, cada aldeia.
  </p>
  </div>
  <div className="bg-white p-6 rounded-xl shadow-lg text-center">
@@ -216,7 +216,7 @@ export default function MacedoCavaleiros() {
  Aldeias e Freguesias que Servimos
  </h2>
  <p className="text-center text-gray-600 mb-8 max-w-2xl mx-auto">
- A partir de Macedo de Cavaleiros, cobrimos todas as freguesias do concelho e arredores:
+ Cobrimos todas as freguesias do concelho e arredores:
  </p>
  <div className="flex flex-wrap justify-center gap-3 max-w-4xl mx-auto">
  {[
