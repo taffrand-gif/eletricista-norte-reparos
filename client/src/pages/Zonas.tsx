@@ -1,5 +1,5 @@
 // Página SEO: Zona de Intervenção - Eletricista em Trás-os-Montes
-// Lista completa das 34 cidades servidas com distâncias desde a nossa base
+// Lista completa das 34 cidades servidas
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { useSite } from '@/contexts/SiteContext';
@@ -127,7 +127,7 @@ export default function Zonas() {
  <h3 className="font-semibold text-gray-900 mb-1">{city.name}</h3>
  <div className="flex items-center text-sm text-gray-600">
  <MapPin className="w-4 h-4 mr-1" />
- <span>{city.distance} de Macedo</span>
+ <span>Localidade servida</span>
  </div>
  </div>
  <div className="text-[#c2410c] text-sm font-medium">Ver página →</div>

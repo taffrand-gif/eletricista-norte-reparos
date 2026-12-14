@@ -19,7 +19,7 @@ export default function AlfandegaDaFe() {
  metaDescription.setAttribute('name', 'description');
  document.head.appendChild(metaDescription);
  }
- metaDescription.setAttribute('content', 'Problema elétrico em Alfândega da Fé? A 30km de Macedo, Confirmamos a deslocação por telefone. Orçamento sem compromisso. Ligue: 932 321 892');
+ metaDescription.setAttribute('content', 'Problema elétrico em Alfândega da Fé? Confirmamos a deslocação por telefone. Orçamento sem compromisso. Ligue: 932 321 892');
  let canonical = document.querySelector('link[rel="canonical"]');
  if (!canonical) {
  canonical = document.createElement('link');
