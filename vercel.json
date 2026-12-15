@@ -4855,7 +4855,7 @@
     },
     {
       "source": "/(.*)",
-      "destination": "/index.html"
+      "destination": "/app"
     }
   ],
   "headers": [

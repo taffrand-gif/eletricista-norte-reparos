@@ -65,6 +65,10 @@ function normalizeSeoHead(html) {
     const sp = cut.lastIndexOf(' ');
     if (sp > 40) cut = cut.slice(0, sp);
     title = cut.replace(/[\s|·—–-]+$/, '');
+    // Une coupe ne doit pas finir sur un mot-outil (« … remodelação em »).
+    while (/\s(?:em|de|da|do|das|dos|e|a|o|para|com|no|na)$/i.test(title)) {
+      title = title.replace(/\s+\S+$/, '').replace(/[\s,|·—–-]+$/, '');
+    }
   }
   if (!title) return html;
   for (const f of found) html = html.replace(f.raw, '');
@@ -240,7 +244,17 @@ const ROUTES = [
   // ─── LOT 2 (fin) zones / maillage (1 route) ───
   { route: '/zonas',                                          kind: 'M',    priority: 'haute',
     output: 'zonas.html', note: 'service-hub couverture 34 villes' },
+
+  // ─── Accueil (2026-12-15) : sans snapshot, `/` servait le shell SPA (1 lien,
+  // 0 H1 en HTML brut). home.html devient dist/public/index.html au postbuild
+  // (scripts/spa-entry-rename.mjs) ; l'entrée SPA devient app.html.
+  { route: '/',                                               kind: 'M',    priority: 'haute',
+    output: 'home.html', note: 'accueil servi à / via spa-entry-rename.mjs' },
 ];
+
+// --only=/a,/b : ne rend que ces routes (évite de réécrire les 26 snapshots).
+const ONLY = (process.argv.find((a) => a.startsWith('--only=')) || '').slice('--only='.length);
+const TARGETS = ONLY ? ROUTES.filter((r) => ONLY.split(',').includes(r.route)) : ROUTES;
 
 // ============================================================================
 // Helpers
@@ -316,6 +330,9 @@ async function fetchRenderedHtml(browser, url) {
 
     // Récupérer le DOM sérialisé complet (avec toutes les meta JSON-LD
     // injectées en runtime dans <head>).
+    // La bannière RGPD n'a pas sa place dans un snapshot statique : React la
+    // recrée au montage selon le consentement réel du visiteur.
+    await page.evaluate(() => document.getElementById('rgpd-banner-enr-react')?.remove());
     const html = await page.content();
 
     // Extraire quelques invariants pour le logging/qualité
@@ -344,13 +361,27 @@ async function fetchRenderedHtml(browser, url) {
 
 async function main() {
   console.log(`=== prerender-routes-enr.mjs ===`);
-  console.log(`Routes ciblées : ${ROUTES.length}`);
+  console.log(`Routes ciblées : ${TARGETS.length}/${ROUTES.length}`);
   console.log(`Output dir    : ${path.relative(REPO_ROOT, CLIENT_PUBLIC)}`);
 
   if (!fs.existsSync(DIST_PUBLIC)) {
     console.error(`❌ dist/public absent — lancer 'npm run build' d'abord.`);
     process.exit(1);
   }
+
+  // Après spa-entry-rename.mjs, dist/public/index.html est l'accueil statique et
+  // l'entrée SPA est app.html. vite preview retombe sur index.html : on y remet
+  // l'entrée SPA le temps du rendu, puis on restaure l'accueil.
+  const SPA_APP = path.join(DIST_PUBLIC, 'app.html');
+  const SPA_INDEX = path.join(DIST_PUBLIC, 'index.html');
+  const HOME_BAK = path.join(DIST_PUBLIC, 'index.home.prerender-bak');
+  const swapped = fs.existsSync(SPA_APP);
+  if (swapped) {
+    fs.copyFileSync(SPA_INDEX, HOME_BAK);
+    fs.copyFileSync(SPA_APP, SPA_INDEX);
+  }
+  const restore = () => { if (swapped && fs.existsSync(HOME_BAK)) fs.renameSync(HOME_BAK, SPA_INDEX); };
+  process.on('exit', restore);
 
   // Trouver un port libre
   const port = 4183;
@@ -378,7 +409,7 @@ async function main() {
 
   const results = { ok: 0, warnings: 0, errors: 0, files: [] };
 
-  for (const r of ROUTES) {
+  for (const r of TARGETS) {
     const url = `${previewInfo.baseUrl}${r.route}`;
     process.stdout.write(`→ ${r.route.padEnd(58)} `);
     let res;

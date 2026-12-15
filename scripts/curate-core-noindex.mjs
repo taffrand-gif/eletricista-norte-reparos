@@ -12,7 +12,7 @@
  * Passe postbuild sur `dist/public/**\/*.html` :
  *   - page du noyau  -> doit rester indexable, sinon le build échoue ;
  *   - page hors noyau -> `<meta name="robots" content="noindex, follow">` ;
- *   - `index.html` (entrée SPA cible du rewrite `/(.*)`) -> jamais touchée.
+ *   - `app.html` (entrée SPA cible du rewrite `/(.*)`) -> jamais touchée.
  *
  * Idempotent. Options : --dir=<chemin> --dry-run.
  */
@@ -28,9 +28,10 @@ const dir = dirArg ? path.resolve(dirArg.slice('--dir='.length)) : path.join(roo
 const listFile = path.join(root, 'scripts', 'core-urls-enr.txt');
 const DOMAIN = 'https://eletricista-norte-reparos.pt';
 
-// index.html = entrée SPA visée par le rewrite /(.*) : la noindexer noindexerait
-// toutes les routes rendues côté client.
-const SKIP = new Set(['index.html']);
+// app.html = entrée SPA visée par le rewrite /(.*) -> /app : la noindexer
+// noindexerait toutes les routes rendues côté client. index.html = accueil
+// prérendu (spa-entry-rename.mjs), contrôlé comme « / » (doit rester indexable).
+const SKIP = new Set(['app.html']);
 
 const ROBOTS_RE = /<meta\s+name=["']robots["']\s+content=["']([^"']*)["'][^>]*>/i;
 
