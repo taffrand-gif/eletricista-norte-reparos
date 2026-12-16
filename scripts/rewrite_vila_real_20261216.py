@@ -180,6 +180,11 @@ def fix(h):
     return h
 
 
+def fix_for(name, text):
+    """Interface for lot_manifest.py: only the target page changes."""
+    return fix(text) if name == PAGE else text
+
+
 def main():
     root = Path(sys.argv[1] if len(sys.argv) > 1 else ".")
     p = root / PAGE
