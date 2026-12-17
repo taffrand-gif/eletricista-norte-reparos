@@ -1,0 +1,1652 @@
+{
+ "alfandega-da-fe": {
+  "name": "Alfândega da Fé",
+  "page": "/eletricista-alfandega-da-fe",
+  "concelho": null,
+  "serv": [
+   [
+    "/eletricista-avaria-eletrica-alfandega-da-fe",
+    "Avarias elétricas"
+   ],
+   [
+    "/eletricista-quadro-eletrico-alfandega-da-fe",
+    "Quadros elétricos"
+   ],
+   [
+    "/eletricista-tomada-interruptor-alfandega-da-fe",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/eletricista-iluminacao-led-alfandega-da-fe",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [
+   [
+    "/eletricista-cerejais",
+    "Cerejais"
+   ],
+   [
+    "/eletricista-sambade",
+    "Sambade"
+   ],
+   [
+    "/eletricista-vilar-chao",
+    "Vilar Chão"
+   ],
+   [
+    "/eletricista-vilarelhos",
+    "Vilarelhos"
+   ],
+   [
+    "/eletricista-vilares-de-vilarica",
+    "Vilares de Vilariça"
+   ]
+  ],
+  "km_seat": 30.4
+ },
+ "alijo": {
+  "name": "Alijó",
+  "page": "/eletricista-alijo",
+  "concelho": "/concelhos/alijo",
+  "serv": [
+   [
+    "/eletricista-avaria-eletrica-alijo",
+    "Avarias elétricas"
+   ],
+   [
+    "/eletricista-quadro-eletrico-alijo",
+    "Quadros elétricos"
+   ],
+   [
+    "/eletricista-tomada-interruptor-alijo",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/eletricista-iluminacao-led-alijo",
+    "Iluminação LED"
+   ],
+   [
+    "/certificacao-certiel-alijo",
+    "Inspeção e certificação"
+   ]
+  ],
+  "prob": [
+   [
+    "/disjuntor-salta-alijo",
+    "Disjuntor ou diferencial a disparar"
+   ],
+   [
+    "/cheiro-queimado-alijo",
+    "Cheiro a queimado numa tomada ou no quadro"
+   ],
+   [
+    "/quadro-antigo-alijo",
+    "Quadro elétrico antigo, com fusíveis"
+   ]
+  ],
+  "freg": [
+   [
+    "/eletricista-favaios",
+    "Favaios"
+   ],
+   [
+    "/eletricista-pegarinhos",
+    "Pegarinhos"
+   ],
+   [
+    "/eletricista-pinhao",
+    "Pinhão"
+   ],
+   [
+    "/eletricista-sanfins-do-douro",
+    "Sanfins do Douro"
+   ],
+   [
+    "/eletricista-santa-eugenia",
+    "Santa Eugénia"
+   ],
+   [
+    "/eletricista-sao-mamede-de-ribatua",
+    "São Mamede de Ribatua"
+   ],
+   [
+    "/eletricista-vila-cha",
+    "Vila Chã"
+   ],
+   [
+    "/eletricista-vila-verde",
+    "Vila Verde"
+   ],
+   [
+    "/eletricista-vilar-de-macada",
+    "Vilar de Maçada"
+   ]
+  ],
+  "km_seat": 72.5
+ },
+ "amarante": {
+  "name": "Amarante",
+  "page": "/eletricista-amarante",
+  "concelho": "/concelhos/amarante",
+  "serv": [
+   [
+    "/eletricista-avaria-eletrica-amarante",
+    "Avarias elétricas"
+   ],
+   [
+    "/eletricista-quadro-eletrico-amarante",
+    "Quadros elétricos"
+   ],
+   [
+    "/eletricista-tomada-interruptor-amarante",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/eletricista-iluminacao-led-amarante",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [],
+  "km_seat": 118.3
+ },
+ "boticas": {
+  "name": "Boticas",
+  "page": "/eletricista-boticas",
+  "concelho": null,
+  "serv": [
+   [
+    "/eletricista-avaria-eletrica-boticas",
+    "Avarias elétricas"
+   ],
+   [
+    "/eletricista-quadro-eletrico-boticas",
+    "Quadros elétricos"
+   ],
+   [
+    "/eletricista-tomada-interruptor-boticas",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/eletricista-iluminacao-led-boticas",
+    "Iluminação LED"
+   ],
+   [
+    "/certificacao-certiel-boticas",
+    "Inspeção e certificação"
+   ]
+  ],
+  "prob": [
+   [
+    "/disjuntor-salta-boticas",
+    "Disjuntor ou diferencial a disparar"
+   ],
+   [
+    "/cheiro-queimado-boticas",
+    "Cheiro a queimado numa tomada ou no quadro"
+   ],
+   [
+    "/quadro-antigo-boticas",
+    "Quadro elétrico antigo, com fusíveis"
+   ]
+  ],
+  "freg": [
+   [
+    "/eletricista-beca",
+    "Beça"
+   ],
+   [
+    "/eletricista-covas-do-barroso",
+    "Covas do Barroso"
+   ],
+   [
+    "/eletricista-dornelas",
+    "Dornelas"
+   ],
+   [
+    "/eletricista-pinho",
+    "Pinho"
+   ],
+   [
+    "/eletricista-sapiaos",
+    "Sapiãos"
+   ]
+  ],
+  "km_seat": 100.0
+ },
+ "carrazeda-de-ansiaes": {
+  "name": "Carrazeda de Ansiães",
+  "page": "/eletricista-carrazeda-de-ansiaes",
+  "concelho": null,
+  "serv": [
+   [
+    "/eletricista-avaria-eletrica-carrazeda-de-ansiaes",
+    "Avarias elétricas"
+   ],
+   [
+    "/eletricista-quadro-eletrico-carrazeda-de-ansiaes",
+    "Quadros elétricos"
+   ],
+   [
+    "/eletricista-tomada-interruptor-carrazeda-de-ansiaes",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/eletricista-iluminacao-led-carrazeda-de-ansiaes",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [
+   [
+    "/eletricista-fonte-longa",
+    "Fonte Longa"
+   ],
+   [
+    "/eletricista-linhares",
+    "Linhares"
+   ],
+   [
+    "/eletricista-marzagao",
+    "Marzagão"
+   ],
+   [
+    "/eletricista-parambos",
+    "Parambos"
+   ],
+   [
+    "/eletricista-pereiros",
+    "Pereiros"
+   ],
+   [
+    "/eletricista-pinhal-do-norte",
+    "Pinhal do Norte"
+   ],
+   [
+    "/eletricista-pombal",
+    "Pombal"
+   ],
+   [
+    "/eletricista-seixo-de-ansiaes",
+    "Seixo de Ansiães"
+   ],
+   [
+    "/eletricista-vilarinho-da-castanheira",
+    "Vilarinho da Castanheira"
+   ]
+  ],
+  "km_seat": 52.2
+ },
+ "chaves": {
+  "name": "Chaves",
+  "page": "/eletricista-chaves",
+  "concelho": "/concelhos/chaves",
+  "serv": [
+   [
+    "/eletricista-avaria-eletrica-chaves",
+    "Avarias elétricas"
+   ],
+   [
+    "/eletricista-quadro-eletrico-chaves",
+    "Quadros elétricos"
+   ],
+   [
+    "/instalacao-eletrica-chaves",
+    "Instalação elétrica"
+   ],
+   [
+    "/eletricista-tomada-interruptor-chaves",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/eletricista-iluminacao-led-chaves",
+    "Iluminação LED"
+   ],
+   [
+    "/certificacao-certiel-chaves",
+    "Inspeção e certificação"
+   ]
+  ],
+  "prob": [
+   [
+    "/disjuntor-disparar-chaves",
+    "Disjuntor ou diferencial a disparar"
+   ],
+   [
+    "/cheiro-queimado-chaves",
+    "Cheiro a queimado numa tomada ou no quadro"
+   ],
+   [
+    "/curto-circuito-chaves",
+    "Curto-circuito"
+   ],
+   [
+    "/quadro-antigo-chaves",
+    "Quadro elétrico antigo, com fusíveis"
+   ]
+  ],
+  "freg": [
+   [
+    "/eletricista-anelhe",
+    "Anelhe"
+   ],
+   [
+    "/eletricista-bustelo",
+    "Bustelo"
+   ],
+   [
+    "/eletricista-cimo-de-vila-da-castanheira",
+    "Cimo de Vila da Castanheira"
+   ],
+   [
+    "/eletricista-curalha",
+    "Curalha"
+   ],
+   [
+    "/eletricista-ervededo",
+    "Ervededo"
+   ],
+   [
+    "/eletricista-faioes",
+    "Faiões"
+   ],
+   [
+    "/eletricista-lama-de-arcos",
+    "Lama de Arcos"
+   ],
+   [
+    "/eletricista-mairos",
+    "Mairos"
+   ],
+   [
+    "/eletricista-moreiras",
+    "Moreiras"
+   ],
+   [
+    "/eletricista-nogueira-da-montanha",
+    "Nogueira da Montanha"
+   ],
+   [
+    "/eletricista-oura",
+    "Oura"
+   ],
+   [
+    "/eletricista-outeiro-seco",
+    "Outeiro Seco"
+   ],
+   [
+    "/eletricista-paradela",
+    "Paradela"
+   ],
+   [
+    "/eletricista-redondelo",
+    "Redondelo"
+   ],
+   [
+    "/eletricista-sanfins",
+    "Sanfins"
+   ],
+   [
+    "/eletricista-santa-leocadia",
+    "Santa Leocádia"
+   ],
+   [
+    "/eletricista-santa-maria-maior",
+    "Santa Maria Maior"
+   ],
+   [
+    "/eletricista-santo-antonio-de-monforte",
+    "Santo António de Monforte"
+   ],
+   [
+    "/eletricista-santo-estevao",
+    "Santo Estêvão"
+   ],
+   [
+    "/eletricista-sao-pedro-de-agostem",
+    "São Pedro de Agostém"
+   ],
+   [
+    "/eletricista-sao-vicente",
+    "São Vicente"
+   ],
+   [
+    "/eletricista-tronco",
+    "Tronco"
+   ],
+   [
+    "/eletricista-vale-de-anta",
+    "Vale de Anta"
+   ],
+   [
+    "/eletricista-vila-verde-da-raia",
+    "Vila Verde da Raia"
+   ],
+   [
+    "/eletricista-vilar-de-nantes",
+    "Vilar de Nantes"
+   ],
+   [
+    "/eletricista-vilarelho-da-raia",
+    "Vilarelho da Raia"
+   ],
+   [
+    "/eletricista-vilas-boas",
+    "Vilas Boas"
+   ],
+   [
+    "/eletricista-vilela-seca",
+    "Vilela Seca"
+   ],
+   [
+    "/eletricista-vilela-do-tamega",
+    "Vilela do Tâmega"
+   ],
+   [
+    "/eletricista-aguas-frias",
+    "Águas Frias"
+   ]
+  ],
+  "km_seat": 69.0
+ },
+ "freixo-de-espada-a-cinta": {
+  "name": "Freixo de Espada à Cinta",
+  "page": "/eletricista-freixo-de-espada-a-cinta",
+  "concelho": null,
+  "serv": [
+   [
+    "/eletricista-avaria-eletrica-freixo-de-espada-a-cinta",
+    "Avarias elétricas"
+   ],
+   [
+    "/eletricista-quadro-eletrico-freixo-de-espada-a-cinta",
+    "Quadros elétricos"
+   ],
+   [
+    "/eletricista-tomada-interruptor-freixo-de-espada-a-cinta",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/eletricista-iluminacao-led-freixo-de-espada-a-cinta",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [
+   [
+    "/eletricista-ligares",
+    "Ligares"
+   ],
+   [
+    "/eletricista-poiares",
+    "Poiares"
+   ]
+  ],
+  "km_seat": 91.6
+ },
+ "lamego": {
+  "name": "Lamego",
+  "page": "/eletricista-lamego",
+  "concelho": "/concelhos/lamego",
+  "serv": [
+   [
+    "/eletricista-avaria-eletrica-lamego",
+    "Avarias elétricas"
+   ],
+   [
+    "/eletricista-quadro-eletrico-lamego",
+    "Quadros elétricos"
+   ],
+   [
+    "/instalacao-eletrica-lamego",
+    "Instalação elétrica"
+   ],
+   [
+    "/eletricista-tomada-interruptor-lamego",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/eletricista-iluminacao-led-lamego",
+    "Iluminação LED"
+   ],
+   [
+    "/certificacao-certiel-lamego",
+    "Inspeção e certificação"
+   ]
+  ],
+  "prob": [
+   [
+    "/disjuntor-disparar-lamego",
+    "Disjuntor ou diferencial a disparar"
+   ],
+   [
+    "/cheiro-queimado-lamego",
+    "Cheiro a queimado numa tomada ou no quadro"
+   ],
+   [
+    "/curto-circuito-lamego",
+    "Curto-circuito"
+   ],
+   [
+    "/quadro-antigo-lamego",
+    "Quadro elétrico antigo, com fusíveis"
+   ]
+  ],
+  "freg": [],
+  "km_seat": 111.3
+ },
+ "mesao-frio": {
+  "name": "Mesão Frio",
+  "page": "/eletricista-mesao-frio",
+  "concelho": null,
+  "serv": [
+   [
+    "/eletricista-avaria-eletrica-mesao-frio",
+    "Avarias elétricas"
+   ],
+   [
+    "/eletricista-quadro-eletrico-mesao-frio",
+    "Quadros elétricos"
+   ],
+   [
+    "/eletricista-tomada-interruptor-mesao-frio",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/eletricista-iluminacao-led-mesao-frio",
+    "Iluminação LED"
+   ],
+   [
+    "/certificacao-certiel-mesao-frio",
+    "Inspeção e certificação"
+   ]
+  ],
+  "prob": [
+   [
+    "/disjuntor-salta-mesao-frio",
+    "Disjuntor ou diferencial a disparar"
+   ],
+   [
+    "/cheiro-queimado-mesao-frio",
+    "Cheiro a queimado numa tomada ou no quadro"
+   ],
+   [
+    "/quadro-antigo-mesao-frio",
+    "Quadro elétrico antigo, com fusíveis"
+   ]
+  ],
+  "freg": [],
+  "km_seat": 113.2
+ },
+ "miranda-do-douro": {
+  "name": "Miranda do Douro",
+  "page": "/eletricista-miranda-do-douro",
+  "concelho": "/concelhos/miranda-do-douro",
+  "serv": [
+   [
+    "/eletricista-avaria-eletrica-miranda-do-douro",
+    "Avarias elétricas"
+   ],
+   [
+    "/eletricista-quadro-eletrico-miranda-do-douro",
+    "Quadros elétricos"
+   ],
+   [
+    "/eletricista-tomada-interruptor-miranda-do-douro",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/eletricista-iluminacao-led-miranda-do-douro",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [
+   [
+    "/eletricista-duas-igrejas",
+    "Duas Igrejas"
+   ],
+   [
+    "/eletricista-genisio",
+    "Genísio"
+   ],
+   [
+    "/eletricista-malhadas",
+    "Malhadas"
+   ],
+   [
+    "/eletricista-palacoulo",
+    "Palaçoulo"
+   ],
+   [
+    "/eletricista-picote",
+    "Picote"
+   ],
+   [
+    "/eletricista-povoa",
+    "Póvoa"
+   ],
+   [
+    "/eletricista-sao-martinho-de-angueira",
+    "São Martinho de Angueira"
+   ],
+   [
+    "/eletricista-vila-cha-de-braciosa",
+    "Vila Chã de Braciosa"
+   ]
+  ],
+  "km_seat": 89.8
+ },
+ "mogadouro": {
+  "name": "Mogadouro",
+  "page": "/eletricista-mogadouro",
+  "concelho": "/concelhos/mogadouro",
+  "serv": [
+   [
+    "/eletricista-avaria-eletrica-mogadouro",
+    "Avarias elétricas"
+   ],
+   [
+    "/eletricista-quadro-eletrico-mogadouro",
+    "Quadros elétricos"
+   ],
+   [
+    "/instalacao-eletrica-mogadouro",
+    "Instalação elétrica"
+   ],
+   [
+    "/eletricista-tomada-interruptor-mogadouro",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/eletricista-iluminacao-led-mogadouro",
+    "Iluminação LED"
+   ],
+   [
+    "/certificacao-certiel-mogadouro",
+    "Inspeção e certificação"
+   ]
+  ],
+  "prob": [
+   [
+    "/disjuntor-salta-mogadouro",
+    "Disjuntor ou diferencial a disparar"
+   ],
+   [
+    "/cheiro-queimado-mogadouro",
+    "Cheiro a queimado numa tomada ou no quadro"
+   ],
+   [
+    "/quadro-antigo-mogadouro",
+    "Quadro elétrico antigo, com fusíveis"
+   ]
+  ],
+  "freg": [
+   [
+    "/eletricista-azinhoso",
+    "Azinhoso"
+   ],
+   [
+    "/eletricista-bemposta",
+    "Bemposta"
+   ],
+   [
+    "/eletricista-brunhoso",
+    "Brunhoso"
+   ],
+   [
+    "/eletricista-bruco",
+    "Bruçó"
+   ],
+   [
+    "/eletricista-castelo-branco",
+    "Castelo Branco"
+   ],
+   [
+    "/eletricista-castro-vicente",
+    "Castro Vicente"
+   ],
+   [
+    "/eletricista-meirinhos",
+    "Meirinhos"
+   ],
+   [
+    "/eletricista-paradela",
+    "Paradela"
+   ],
+   [
+    "/eletricista-penas-roias",
+    "Penas Roias"
+   ],
+   [
+    "/eletricista-peredo-da-bemposta",
+    "Peredo da Bemposta"
+   ],
+   [
+    "/eletricista-saldanha",
+    "Saldanha"
+   ],
+   [
+    "/eletricista-sao-martinho-do-peso",
+    "São Martinho do Peso"
+   ],
+   [
+    "/eletricista-travanca",
+    "Travanca"
+   ],
+   [
+    "/eletricista-to",
+    "Tó"
+   ],
+   [
+    "/eletricista-urros",
+    "Urrós"
+   ],
+   [
+    "/eletricista-vale-da-madre",
+    "Vale da Madre"
+   ],
+   [
+    "/eletricista-vila-de-ala",
+    "Vila de Ala"
+   ]
+  ],
+  "km_seat": 52.7
+ },
+ "montalegre": {
+  "name": "Montalegre",
+  "page": "/eletricista-montalegre",
+  "concelho": "/concelhos/montalegre",
+  "serv": [
+   [
+    "/eletricista-avaria-eletrica-montalegre",
+    "Avarias elétricas"
+   ],
+   [
+    "/eletricista-quadro-eletrico-montalegre",
+    "Quadros elétricos"
+   ],
+   [
+    "/eletricista-tomada-interruptor-montalegre",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/eletricista-iluminacao-led-montalegre",
+    "Iluminação LED"
+   ],
+   [
+    "/certificacao-certiel-montalegre",
+    "Inspeção e certificação"
+   ]
+  ],
+  "prob": [
+   [
+    "/disjuntor-salta-montalegre",
+    "Disjuntor ou diferencial a disparar"
+   ],
+   [
+    "/cheiro-queimado-montalegre",
+    "Cheiro a queimado numa tomada ou no quadro"
+   ],
+   [
+    "/quadro-antigo-montalegre",
+    "Quadro elétrico antigo, com fusíveis"
+   ]
+  ],
+  "freg": [],
+  "km_seat": 113.2
+ },
+ "murca": {
+  "name": "Murça",
+  "page": "/eletricista-murca",
+  "concelho": null,
+  "serv": [
+   [
+    "/eletricista-avaria-eletrica-murca",
+    "Avarias elétricas"
+   ],
+   [
+    "/eletricista-quadro-eletrico-murca",
+    "Quadros elétricos"
+   ],
+   [
+    "/eletricista-tomada-interruptor-murca",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/eletricista-iluminacao-led-murca",
+    "Iluminação LED"
+   ],
+   [
+    "/certificacao-certiel-murca",
+    "Inspeção e certificação"
+   ]
+  ],
+  "prob": [
+   [
+    "/disjuntor-salta-murca",
+    "Disjuntor ou diferencial a disparar"
+   ],
+   [
+    "/cheiro-queimado-murca",
+    "Cheiro a queimado numa tomada ou no quadro"
+   ],
+   [
+    "/quadro-antigo-murca",
+    "Quadro elétrico antigo, com fusíveis"
+   ]
+  ],
+  "freg": [
+   [
+    "/eletricista-candedo",
+    "Candedo"
+   ],
+   [
+    "/eletricista-fiolhoso",
+    "Fiolhoso"
+   ],
+   [
+    "/eletricista-jou",
+    "Jou"
+   ],
+   [
+    "/eletricista-valongo-de-milhais",
+    "Valongo de Milhais"
+   ]
+  ],
+  "km_seat": 56.8
+ },
+ "peso-da-regua": {
+  "name": "Peso da Régua",
+  "page": "/eletricista-peso-da-regua",
+  "concelho": "/concelhos/peso-da-regua",
+  "serv": [
+   [
+    "/eletricista-avaria-eletrica-peso-da-regua",
+    "Avarias elétricas"
+   ],
+   [
+    "/eletricista-quadro-eletrico-peso-da-regua",
+    "Quadros elétricos"
+   ],
+   [
+    "/eletricista-tomada-interruptor-peso-da-regua",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/eletricista-iluminacao-led-peso-da-regua",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [
+   [
+    "/eletricista-canelas",
+    "Canelas"
+   ],
+   [
+    "/eletricista-fontelas",
+    "Fontelas"
+   ],
+   [
+    "/eletricista-loureiro",
+    "Loureiro"
+   ],
+   [
+    "/eletricista-poiares",
+    "Poiares"
+   ],
+   [
+    "/eletricista-sedielos",
+    "Sedielos"
+   ],
+   [
+    "/eletricista-vilarinho-dos-freires",
+    "Vilarinho dos Freires"
+   ]
+  ],
+  "km_seat": 100.8
+ },
+ "sabrosa": {
+  "name": "Sabrosa",
+  "page": "/eletricista-sabrosa",
+  "concelho": null,
+  "serv": [
+   [
+    "/eletricista-avaria-eletrica-sabrosa",
+    "Avarias elétricas"
+   ],
+   [
+    "/eletricista-quadro-eletrico-sabrosa",
+    "Quadros elétricos"
+   ],
+   [
+    "/eletricista-tomada-interruptor-sabrosa",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/eletricista-iluminacao-led-sabrosa",
+    "Iluminação LED"
+   ],
+   [
+    "/certificacao-certiel-sabrosa",
+    "Inspeção e certificação"
+   ]
+  ],
+  "prob": [
+   [
+    "/disjuntor-salta-sabrosa",
+    "Disjuntor ou diferencial a disparar"
+   ],
+   [
+    "/cheiro-queimado-sabrosa",
+    "Cheiro a queimado numa tomada ou no quadro"
+   ],
+   [
+    "/quadro-antigo-sabrosa",
+    "Quadro elétrico antigo, com fusíveis"
+   ]
+  ],
+  "freg": [
+   [
+    "/eletricista-celeiros",
+    "Celeirós"
+   ],
+   [
+    "/eletricista-covas-do-douro",
+    "Covas do Douro"
+   ],
+   [
+    "/eletricista-gouvinhas",
+    "Gouvinhas"
+   ],
+   [
+    "/eletricista-parada-de-pinhao",
+    "Parada de Pinhão"
+   ],
+   [
+    "/eletricista-pacos",
+    "Paços"
+   ],
+   [
+    "/eletricista-souto-maior",
+    "Souto Maior"
+   ],
+   [
+    "/eletricista-sao-lourenco-de-ribapinhao",
+    "São Lourenço de Ribapinhão"
+   ],
+   [
+    "/eletricista-torre-do-pinhao",
+    "Torre do Pinhão"
+   ],
+   [
+    "/eletricista-vilarinho-de-sao-romao",
+    "Vilarinho de São Romão"
+   ]
+  ],
+  "km_seat": 80.9
+ },
+ "santa-marta-de-penaguiao": {
+  "name": "Santa Marta de Penaguião",
+  "page": "/eletricista-santa-marta-de-penaguiao",
+  "concelho": null,
+  "serv": [
+   [
+    "/eletricista-avaria-eletrica-santa-marta-de-penaguiao",
+    "Avarias elétricas"
+   ],
+   [
+    "/eletricista-quadro-eletrico-santa-marta-de-penaguiao",
+    "Quadros elétricos"
+   ],
+   [
+    "/eletricista-tomada-interruptor-santa-marta-de-penaguiao",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/eletricista-iluminacao-led-santa-marta-de-penaguiao",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [
+   [
+    "/eletricista-alvacoes-do-corgo",
+    "Alvações do Corgo"
+   ],
+   [
+    "/eletricista-cumieira",
+    "Cumieira"
+   ],
+   [
+    "/eletricista-fontes",
+    "Fontes"
+   ],
+   [
+    "/eletricista-lobrigos-sao-joao-baptista",
+    "Lobrigos (São João Baptista)"
+   ],
+   [
+    "/eletricista-lobrigos-sao-miguel",
+    "Lobrigos (São Miguel)"
+   ],
+   [
+    "/eletricista-medroes",
+    "Medrões"
+   ],
+   [
+    "/eletricista-sanhoane",
+    "Sanhoane"
+   ],
+   [
+    "/eletricista-sever",
+    "Sever"
+   ]
+  ],
+  "km_seat": 103.4
+ },
+ "torre-de-moncorvo": {
+  "name": "Torre de Moncorvo",
+  "page": "/eletricista-torre-de-moncorvo",
+  "concelho": null,
+  "serv": [
+   [
+    "/eletricista-avaria-eletrica-torre-de-moncorvo",
+    "Avarias elétricas"
+   ],
+   [
+    "/eletricista-quadro-eletrico-torre-de-moncorvo",
+    "Quadros elétricos"
+   ],
+   [
+    "/eletricista-tomada-interruptor-torre-de-moncorvo",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/eletricista-iluminacao-led-torre-de-moncorvo",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [
+   [
+    "/eletricista-acoreira",
+    "Açoreira"
+   ],
+   [
+    "/eletricista-cabeca-boa",
+    "Cabeça Boa"
+   ],
+   [
+    "/eletricista-carvicais",
+    "Carviçais"
+   ],
+   [
+    "/eletricista-castedo",
+    "Castedo"
+   ],
+   [
+    "/eletricista-horta-da-vilarica",
+    "Horta da Vilariça"
+   ],
+   [
+    "/eletricista-larinho",
+    "Larinho"
+   ],
+   [
+    "/eletricista-lousa",
+    "Lousa"
+   ],
+   [
+    "/eletricista-mos",
+    "Mós"
+   ]
+  ],
+  "km_seat": 62.9
+ },
+ "valpacos": {
+  "name": "Valpaços",
+  "page": "/eletricista-valpacos",
+  "concelho": "/concelhos/valpacos",
+  "serv": [
+   [
+    "/eletricista-avaria-eletrica-valpacos",
+    "Avarias elétricas"
+   ],
+   [
+    "/eletricista-quadro-eletrico-valpacos",
+    "Quadros elétricos"
+   ],
+   [
+    "/instalacao-eletrica-valpacos",
+    "Instalação elétrica"
+   ],
+   [
+    "/eletricista-tomada-interruptor-valpacos",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/eletricista-iluminacao-led-valpacos",
+    "Iluminação LED"
+   ],
+   [
+    "/certificacao-certiel-valpacos",
+    "Inspeção e certificação"
+   ]
+  ],
+  "prob": [
+   [
+    "/disjuntor-salta-valpacos",
+    "Disjuntor ou diferencial a disparar"
+   ],
+   [
+    "/cheiro-queimado-valpacos",
+    "Cheiro a queimado numa tomada ou no quadro"
+   ],
+   [
+    "/quadro-antigo-valpacos",
+    "Quadro elétrico antigo, com fusíveis"
+   ]
+  ],
+  "freg": [
+   [
+    "/eletricista-algeriz",
+    "Algeriz"
+   ],
+   [
+    "/eletricista-boucoaes",
+    "Bouçoães"
+   ],
+   [
+    "/eletricista-canaveses",
+    "Canaveses"
+   ],
+   [
+    "/eletricista-ervoes",
+    "Ervões"
+   ],
+   [
+    "/eletricista-fornos-do-pinhal",
+    "Fornos do Pinhal"
+   ],
+   [
+    "/eletricista-frioes",
+    "Friões"
+   ],
+   [
+    "/eletricista-possacos",
+    "Possacos"
+   ],
+   [
+    "/eletricista-rio-torto",
+    "Rio Torto"
+   ],
+   [
+    "/eletricista-santa-maria-de-emeres",
+    "Santa Maria de Emeres"
+   ],
+   [
+    "/eletricista-santa-valha",
+    "Santa Valha"
+   ],
+   [
+    "/eletricista-santiago-da-ribeira-de-alhariz",
+    "Santiago da Ribeira de Alhariz"
+   ],
+   [
+    "/eletricista-serapicos",
+    "Serapicos"
+   ],
+   [
+    "/eletricista-sao-joao-da-corveira",
+    "São João da Corveira"
+   ],
+   [
+    "/eletricista-sao-pedro-de-veiga-de-lila",
+    "São Pedro de Veiga de Lila"
+   ],
+   [
+    "/eletricista-vales",
+    "Vales"
+   ],
+   [
+    "/eletricista-vassal",
+    "Vassal"
+   ],
+   [
+    "/eletricista-veiga-de-lila",
+    "Veiga de Lila"
+   ],
+   [
+    "/eletricista-vilarandelo",
+    "Vilarandelo"
+   ]
+  ],
+  "km_seat": 52.7
+ },
+ "vila-flor": {
+  "name": "Vila Flor",
+  "page": "/eletricista-vila-flor",
+  "concelho": null,
+  "serv": [
+   [
+    "/eletricista-avaria-eletrica-vila-flor",
+    "Avarias elétricas"
+   ],
+   [
+    "/eletricista-quadro-eletrico-vila-flor",
+    "Quadros elétricos"
+   ],
+   [
+    "/instalacao-eletrica-vila-flor",
+    "Instalação elétrica"
+   ],
+   [
+    "/eletricista-tomada-interruptor-vila-flor",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/eletricista-iluminacao-led-vila-flor",
+    "Iluminação LED"
+   ],
+   [
+    "/certificacao-certiel-vila-flor",
+    "Inspeção e certificação"
+   ]
+  ],
+  "prob": [
+   [
+    "/disjuntor-salta-vila-flor",
+    "Disjuntor ou diferencial a disparar"
+   ],
+   [
+    "/cheiro-queimado-vila-flor",
+    "Cheiro a queimado numa tomada ou no quadro"
+   ],
+   [
+    "/quadro-antigo-vila-flor",
+    "Quadro elétrico antigo, com fusíveis"
+   ]
+  ],
+  "freg": [
+   [
+    "/eletricista-benlhevai",
+    "Benlhevai"
+   ],
+   [
+    "/eletricista-freixiel",
+    "Freixiel"
+   ],
+   [
+    "/eletricista-roios",
+    "Roios"
+   ],
+   [
+    "/eletricista-sampaio",
+    "Sampaio"
+   ],
+   [
+    "/eletricista-samoes",
+    "Samões"
+   ],
+   [
+    "/eletricista-santa-comba-de-vilarica",
+    "Santa Comba de Vilariça"
+   ],
+   [
+    "/eletricista-seixo-de-manhoses",
+    "Seixo de Manhoses"
+   ],
+   [
+    "/eletricista-trindade",
+    "Trindade"
+   ],
+   [
+    "/eletricista-vale-frechoso",
+    "Vale Frechoso"
+   ]
+  ],
+  "km_seat": 38.7
+ },
+ "vila-nova-de-foz-coa": {
+  "name": "Vila Nova de Foz Côa",
+  "page": "/eletricista-vila-nova-de-foz-coa",
+  "concelho": null,
+  "serv": [
+   [
+    "/eletricista-avaria-eletrica-vila-nova-de-foz-coa",
+    "Avarias elétricas"
+   ],
+   [
+    "/eletricista-quadro-eletrico-vila-nova-de-foz-coa",
+    "Quadros elétricos"
+   ],
+   [
+    "/eletricista-tomada-interruptor-vila-nova-de-foz-coa",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/eletricista-iluminacao-led-vila-nova-de-foz-coa",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [
+   [
+    "/eletricista-almendra",
+    "Almendra"
+   ],
+   [
+    "/eletricista-castelo-melhor",
+    "Castelo Melhor"
+   ],
+   [
+    "/eletricista-cedovim",
+    "Cedovim"
+   ],
+   [
+    "/eletricista-chas",
+    "Chãs"
+   ],
+   [
+    "/eletricista-custoias",
+    "Custóias"
+   ],
+   [
+    "/eletricista-freixo-de-numao",
+    "Freixo de Numão"
+   ],
+   [
+    "/eletricista-horta",
+    "Horta"
+   ],
+   [
+    "/eletricista-muxagata",
+    "Muxagata"
+   ],
+   [
+    "/eletricista-numao",
+    "Numão"
+   ],
+   [
+    "/eletricista-santa-comba",
+    "Santa Comba"
+   ],
+   [
+    "/eletricista-sebadelhe",
+    "Sebadelhe"
+   ],
+   [
+    "/eletricista-seixas",
+    "Seixas"
+   ],
+   [
+    "/eletricista-touca",
+    "Touça"
+   ]
+  ],
+  "km_seat": 68.4
+ },
+ "vila-pouca-de-aguiar": {
+  "name": "Vila Pouca de Aguiar",
+  "page": "/eletricista-vila-pouca-de-aguiar",
+  "concelho": null,
+  "serv": [
+   [
+    "/eletricista-avaria-eletrica-vila-pouca-de-aguiar",
+    "Avarias elétricas"
+   ],
+   [
+    "/eletricista-quadro-eletrico-vila-pouca-de-aguiar",
+    "Quadros elétricos"
+   ],
+   [
+    "/eletricista-tomada-interruptor-vila-pouca-de-aguiar",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/eletricista-iluminacao-led-vila-pouca-de-aguiar",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [
+   [
+    "/eletricista-alfarela-de-jales",
+    "Alfarela de Jales"
+   ],
+   [
+    "/eletricista-alvao",
+    "Alvão"
+   ],
+   [
+    "/eletricista-bornes-de-aguiar",
+    "Bornes de Aguiar"
+   ],
+   [
+    "/eletricista-bragado",
+    "Bragado"
+   ],
+   [
+    "/eletricista-capeludos",
+    "Capeludos"
+   ],
+   [
+    "/eletricista-sabroso-de-aguiar",
+    "Sabroso de Aguiar"
+   ],
+   [
+    "/eletricista-soutelo-de-aguiar",
+    "Soutelo de Aguiar"
+   ],
+   [
+    "/eletricista-teloes",
+    "Telões"
+   ],
+   [
+    "/eletricista-tresminas",
+    "Tresminas"
+   ],
+   [
+    "/eletricista-valoura",
+    "Valoura"
+   ],
+   [
+    "/eletricista-vreia-de-bornes",
+    "Vreia de Bornes"
+   ],
+   [
+    "/eletricista-vreia-de-jales",
+    "Vreia de Jales"
+   ]
+  ],
+  "km_seat": 91.3
+ },
+ "vimioso": {
+  "name": "Vimioso",
+  "page": "/eletricista-vimioso",
+  "concelho": "/concelhos/vimioso",
+  "serv": [
+   [
+    "/eletricista-avaria-eletrica-vimioso",
+    "Avarias elétricas"
+   ],
+   [
+    "/eletricista-quadro-eletrico-vimioso",
+    "Quadros elétricos"
+   ],
+   [
+    "/eletricista-tomada-interruptor-vimioso",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/eletricista-iluminacao-led-vimioso",
+    "Iluminação LED"
+   ],
+   [
+    "/certificacao-certiel-vimioso",
+    "Inspeção e certificação"
+   ]
+  ],
+  "prob": [
+   [
+    "/disjuntor-salta-vimioso",
+    "Disjuntor ou diferencial a disparar"
+   ],
+   [
+    "/cheiro-queimado-vimioso",
+    "Cheiro a queimado numa tomada ou no quadro"
+   ],
+   [
+    "/quadro-antigo-vimioso",
+    "Quadro elétrico antigo, com fusíveis"
+   ]
+  ],
+  "freg": [
+   [
+    "/eletricista-argozelo",
+    "Argozelo"
+   ],
+   [
+    "/eletricista-carcao",
+    "Carção"
+   ],
+   [
+    "/eletricista-matela",
+    "Matela"
+   ],
+   [
+    "/eletricista-pinelo",
+    "Pinelo"
+   ],
+   [
+    "/eletricista-santulhao",
+    "Santulhão"
+   ],
+   [
+    "/eletricista-vilar-seco",
+    "Vilar Seco"
+   ]
+  ],
+  "km_seat": 66.4
+ },
+ "vinhais": {
+  "name": "Vinhais",
+  "page": "/eletricista-vinhais",
+  "concelho": "/concelhos/vinhais",
+  "serv": [
+   [
+    "/eletricista-avaria-eletrica-vinhais",
+    "Avarias elétricas"
+   ],
+   [
+    "/eletricista-quadro-eletrico-vinhais",
+    "Quadros elétricos"
+   ],
+   [
+    "/instalacao-eletrica-vinhais",
+    "Instalação elétrica"
+   ],
+   [
+    "/eletricista-tomada-interruptor-vinhais",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/eletricista-iluminacao-led-vinhais",
+    "Iluminação LED"
+   ],
+   [
+    "/certificacao-certiel-vinhais",
+    "Inspeção e certificação"
+   ]
+  ],
+  "prob": [
+   [
+    "/disjuntor-salta-vinhais",
+    "Disjuntor ou diferencial a disparar"
+   ],
+   [
+    "/cheiro-queimado-vinhais",
+    "Cheiro a queimado numa tomada ou no quadro"
+   ],
+   [
+    "/quadro-antigo-vinhais",
+    "Quadro elétrico antigo, com fusíveis"
+   ]
+  ],
+  "freg": [
+   [
+    "/eletricista-agrochao",
+    "Agrochão"
+   ],
+   [
+    "/eletricista-candedo",
+    "Candedo"
+   ],
+   [
+    "/eletricista-celas",
+    "Celas"
+   ],
+   [
+    "/eletricista-edral",
+    "Edral"
+   ],
+   [
+    "/eletricista-edrosa",
+    "Edrosa"
+   ],
+   [
+    "/eletricista-ervedosa",
+    "Ervedosa"
+   ],
+   [
+    "/eletricista-paco",
+    "Paçó"
+   ],
+   [
+    "/eletricista-penhas-juntas",
+    "Penhas Juntas"
+   ],
+   [
+    "/eletricista-rebordelo",
+    "Rebordelo"
+   ],
+   [
+    "/eletricista-santalha",
+    "Santalha"
+   ],
+   [
+    "/eletricista-tuizelo",
+    "Tuizelo"
+   ],
+   [
+    "/eletricista-vale-das-fontes",
+    "Vale das Fontes"
+   ],
+   [
+    "/eletricista-vila-boa-de-ousilhao",
+    "Vila Boa de Ousilhão"
+   ],
+   [
+    "/eletricista-vila-verde",
+    "Vila Verde"
+   ],
+   [
+    "/eletricista-vilar-seco-de-lomba",
+    "Vilar Seco de Lomba"
+   ],
+   [
+    "/eletricista-vilar-de-ossos",
+    "Vilar de Ossos"
+   ],
+   [
+    "/eletricista-vilar-de-peregrinos",
+    "Vilar de Peregrinos"
+   ]
+  ],
+  "km_seat": 55.1
+ }
+}
