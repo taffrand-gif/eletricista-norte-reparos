@@ -1,0 +1,2254 @@
+{
+ "eletricista-abambres": {
+  "name": "Abambres",
+  "page": "/eletricista-abambres",
+  "cname": "Mirandela",
+  "concelho": "/concelhos/mirandela",
+  "serv": [
+   [
+    "/instalacao-eletrica",
+    "Instalação elétrica"
+   ],
+   [
+    "/quadros-eletricos",
+    "Quadros elétricos"
+   ],
+   [
+    "/tomadas-interruptores",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/iluminacao",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [
+   [
+    "/eletricista-abreiro",
+    "Abreiro"
+   ],
+   [
+    "/eletricista-aguieiras",
+    "Aguieiras"
+   ],
+   [
+    "/eletricista-alvites",
+    "Alvites"
+   ],
+   [
+    "/eletricista-bouca",
+    "Bouça"
+   ],
+   [
+    "/eletricista-cabanelas",
+    "Cabanelas"
+   ],
+   [
+    "/eletricista-caravelas",
+    "Caravelas"
+   ],
+   [
+    "/eletricista-carvalhais",
+    "Carvalhais"
+   ],
+   [
+    "/eletricista-cedaes",
+    "Cedães"
+   ],
+   [
+    "/eletricista-cobro",
+    "Cobro"
+   ],
+   [
+    "/eletricista-fradizela",
+    "Fradizela"
+   ],
+   [
+    "/eletricista-frechas",
+    "Frechas"
+   ],
+   [
+    "/eletricista-lamas-de-orelhao",
+    "Lamas de Orelhão"
+   ],
+   [
+    "/eletricista-mascarenhas",
+    "Mascarenhas"
+   ],
+   [
+    "/eletricista-mirandela",
+    "Mirandela"
+   ],
+   [
+    "/eletricista-murias",
+    "Múrias"
+   ],
+   [
+    "/eletricista-passos",
+    "Passos"
+   ],
+   [
+    "/eletricista-sucaes",
+    "Suçães"
+   ],
+   [
+    "/eletricista-sao-pedro-velho",
+    "São Pedro Velho"
+   ],
+   [
+    "/eletricista-sao-salvador",
+    "São Salvador"
+   ],
+   [
+    "/eletricista-torre-de-dona-chama",
+    "Torre de Dona Chama"
+   ],
+   [
+    "/eletricista-vale-de-asnes",
+    "Vale de Asnes"
+   ],
+   [
+    "/eletricista-vale-de-gouvinhas",
+    "Vale de Gouvinhas"
+   ],
+   [
+    "/eletricista-vale-de-salgueiro",
+    "Vale de Salgueiro"
+   ],
+   [
+    "/eletricista-vale-de-telhas",
+    "Vale de Telhas"
+   ]
+  ]
+ },
+ "eletricista-argozelo": {
+  "name": "Argozelo",
+  "page": "/eletricista-argozelo",
+  "cname": "Vimioso",
+  "concelho": "/concelhos/vimioso",
+  "serv": [
+   [
+    "/instalacao-eletrica",
+    "Instalação elétrica"
+   ],
+   [
+    "/quadros-eletricos",
+    "Quadros elétricos"
+   ],
+   [
+    "/tomadas-interruptores",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/iluminacao",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [
+   [
+    "/eletricista-carcao",
+    "Carção"
+   ],
+   [
+    "/eletricista-matela",
+    "Matela"
+   ],
+   [
+    "/eletricista-pinelo",
+    "Pinelo"
+   ],
+   [
+    "/eletricista-santulhao",
+    "Santulhão"
+   ],
+   [
+    "/eletricista-vilar-seco",
+    "Vilar Seco"
+   ],
+   [
+    "/eletricista-vimioso",
+    "Vimioso"
+   ]
+  ]
+ },
+ "eletricista-burga": {
+  "name": "Burga",
+  "page": "/eletricista-burga",
+  "cname": null,
+  "concelho": null,
+  "serv": [
+   [
+    "/instalacao-eletrica",
+    "Instalação elétrica"
+   ],
+   [
+    "/quadros-eletricos",
+    "Quadros elétricos"
+   ],
+   [
+    "/tomadas-interruptores",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/iluminacao",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": []
+ },
+ "eletricista-carrazedo-de-montenegro": {
+  "name": "Carrazedo de Montenegro",
+  "page": "/eletricista-carrazedo-de-montenegro",
+  "cname": "Valpaços",
+  "concelho": "/concelhos/valpacos",
+  "serv": [
+   [
+    "/instalacao-eletrica",
+    "Instalação elétrica"
+   ],
+   [
+    "/quadros-eletricos",
+    "Quadros elétricos"
+   ],
+   [
+    "/tomadas-interruptores",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/iluminacao",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [
+   [
+    "/eletricista-algeriz",
+    "Algeriz"
+   ],
+   [
+    "/eletricista-boucoaes",
+    "Bouçoães"
+   ],
+   [
+    "/eletricista-canaveses",
+    "Canaveses"
+   ],
+   [
+    "/eletricista-ervoes",
+    "Ervões"
+   ],
+   [
+    "/eletricista-fornos-do-pinhal",
+    "Fornos do Pinhal"
+   ],
+   [
+    "/eletricista-frioes",
+    "Friões"
+   ],
+   [
+    "/eletricista-possacos",
+    "Possacos"
+   ],
+   [
+    "/eletricista-rio-torto",
+    "Rio Torto"
+   ],
+   [
+    "/eletricista-santa-maria-de-emeres",
+    "Santa Maria de Emeres"
+   ],
+   [
+    "/eletricista-santa-valha",
+    "Santa Valha"
+   ],
+   [
+    "/eletricista-santiago-da-ribeira-de-alhariz",
+    "Santiago da Ribeira de Alhariz"
+   ],
+   [
+    "/eletricista-serapicos",
+    "Serapicos"
+   ],
+   [
+    "/eletricista-sao-joao-da-corveira",
+    "São João da Corveira"
+   ],
+   [
+    "/eletricista-sao-pedro-de-veiga-de-lila",
+    "São Pedro de Veiga de Lila"
+   ],
+   [
+    "/eletricista-vales",
+    "Vales"
+   ],
+   [
+    "/eletricista-vassal",
+    "Vassal"
+   ],
+   [
+    "/eletricista-veiga-de-lila",
+    "Veiga de Lila"
+   ],
+   [
+    "/eletricista-vilarandelo",
+    "Vilarandelo"
+   ]
+  ]
+ },
+ "eletricista-castro-vicente": {
+  "name": "Castro Vicente",
+  "page": "/eletricista-castro-vicente",
+  "cname": "Mogadouro",
+  "concelho": "/concelhos/mogadouro",
+  "serv": [
+   [
+    "/instalacao-eletrica",
+    "Instalação elétrica"
+   ],
+   [
+    "/quadros-eletricos",
+    "Quadros elétricos"
+   ],
+   [
+    "/tomadas-interruptores",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/iluminacao",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [
+   [
+    "/eletricista-azinhoso",
+    "Azinhoso"
+   ],
+   [
+    "/eletricista-bemposta",
+    "Bemposta"
+   ],
+   [
+    "/eletricista-brunhoso",
+    "Brunhoso"
+   ],
+   [
+    "/eletricista-bruco",
+    "Bruçó"
+   ],
+   [
+    "/eletricista-castelo-branco",
+    "Castelo Branco"
+   ],
+   [
+    "/eletricista-meirinhos",
+    "Meirinhos"
+   ],
+   [
+    "/eletricista-paradela",
+    "Paradela"
+   ],
+   [
+    "/eletricista-penas-roias",
+    "Penas Roias"
+   ],
+   [
+    "/eletricista-peredo-da-bemposta",
+    "Peredo da Bemposta"
+   ],
+   [
+    "/eletricista-saldanha",
+    "Saldanha"
+   ],
+   [
+    "/eletricista-sao-martinho-do-peso",
+    "São Martinho do Peso"
+   ],
+   [
+    "/eletricista-travanca",
+    "Travanca"
+   ],
+   [
+    "/eletricista-to",
+    "Tó"
+   ],
+   [
+    "/eletricista-urros",
+    "Urrós"
+   ],
+   [
+    "/eletricista-vale-da-madre",
+    "Vale da Madre"
+   ],
+   [
+    "/eletricista-vila-de-ala",
+    "Vila de Ala"
+   ]
+  ]
+ },
+ "eletricista-celas": {
+  "name": "Celas",
+  "page": "/eletricista-celas",
+  "cname": "Vinhais",
+  "concelho": "/concelhos/vinhais",
+  "serv": [
+   [
+    "/instalacao-eletrica",
+    "Instalação elétrica"
+   ],
+   [
+    "/quadros-eletricos",
+    "Quadros elétricos"
+   ],
+   [
+    "/tomadas-interruptores",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/iluminacao",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [
+   [
+    "/eletricista-agrochao",
+    "Agrochão"
+   ],
+   [
+    "/eletricista-candedo",
+    "Candedo"
+   ],
+   [
+    "/eletricista-edral",
+    "Edral"
+   ],
+   [
+    "/eletricista-edrosa",
+    "Edrosa"
+   ],
+   [
+    "/eletricista-ervedosa",
+    "Ervedosa"
+   ],
+   [
+    "/eletricista-paco",
+    "Paçó"
+   ],
+   [
+    "/eletricista-penhas-juntas",
+    "Penhas Juntas"
+   ],
+   [
+    "/eletricista-rebordelo",
+    "Rebordelo"
+   ],
+   [
+    "/eletricista-santalha",
+    "Santalha"
+   ],
+   [
+    "/eletricista-tuizelo",
+    "Tuizelo"
+   ],
+   [
+    "/eletricista-vale-das-fontes",
+    "Vale das Fontes"
+   ],
+   [
+    "/eletricista-vila-boa-de-ousilhao",
+    "Vila Boa de Ousilhão"
+   ],
+   [
+    "/eletricista-vila-verde",
+    "Vila Verde"
+   ],
+   [
+    "/eletricista-vilar-seco-de-lomba",
+    "Vilar Seco de Lomba"
+   ],
+   [
+    "/eletricista-vilar-de-ossos",
+    "Vilar de Ossos"
+   ],
+   [
+    "/eletricista-vilar-de-peregrinos",
+    "Vilar de Peregrinos"
+   ],
+   [
+    "/eletricista-vinhais",
+    "Vinhais"
+   ]
+  ]
+ },
+ "eletricista-cumieira": {
+  "name": "Cumieira",
+  "page": "/eletricista-cumieira",
+  "cname": "Santa Marta de Penaguião",
+  "concelho": "/eletricista-santa-marta-de-penaguiao",
+  "serv": [
+   [
+    "/instalacao-eletrica",
+    "Instalação elétrica"
+   ],
+   [
+    "/quadros-eletricos",
+    "Quadros elétricos"
+   ],
+   [
+    "/tomadas-interruptores",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/iluminacao",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [
+   [
+    "/eletricista-alvacoes-do-corgo",
+    "Alvações do Corgo"
+   ],
+   [
+    "/eletricista-fontes",
+    "Fontes"
+   ],
+   [
+    "/eletricista-lobrigos-sao-joao-baptista",
+    "Lobrigos (São João Baptista)"
+   ],
+   [
+    "/eletricista-lobrigos-sao-miguel",
+    "Lobrigos (São Miguel)"
+   ],
+   [
+    "/eletricista-medroes",
+    "Medrões"
+   ],
+   [
+    "/eletricista-sanhoane",
+    "Sanhoane"
+   ],
+   [
+    "/eletricista-sever",
+    "Sever"
+   ]
+  ]
+ },
+ "eletricista-favaios": {
+  "name": "Favaios",
+  "page": "/eletricista-favaios",
+  "cname": "Alijó",
+  "concelho": "/concelhos/alijo",
+  "serv": [
+   [
+    "/instalacao-eletrica",
+    "Instalação elétrica"
+   ],
+   [
+    "/quadros-eletricos",
+    "Quadros elétricos"
+   ],
+   [
+    "/tomadas-interruptores",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/iluminacao",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [
+   [
+    "/eletricista-alijo",
+    "Alijó"
+   ],
+   [
+    "/eletricista-pegarinhos",
+    "Pegarinhos"
+   ],
+   [
+    "/eletricista-pinhao",
+    "Pinhão"
+   ],
+   [
+    "/eletricista-sanfins-do-douro",
+    "Sanfins do Douro"
+   ],
+   [
+    "/eletricista-santa-eugenia",
+    "Santa Eugénia"
+   ],
+   [
+    "/eletricista-sao-mamede-de-ribatua",
+    "São Mamede de Ribatua"
+   ],
+   [
+    "/eletricista-vila-cha",
+    "Vila Chã"
+   ],
+   [
+    "/eletricista-vila-verde",
+    "Vila Verde"
+   ],
+   [
+    "/eletricista-vilar-de-macada",
+    "Vilar de Maçada"
+   ]
+  ]
+ },
+ "eletricista-gebelim": {
+  "name": "Gebelim",
+  "page": "/eletricista-gebelim",
+  "cname": "Alfândega da Fé",
+  "concelho": "/eletricista-alfandega-da-fe",
+  "serv": [
+   [
+    "/instalacao-eletrica",
+    "Instalação elétrica"
+   ],
+   [
+    "/quadros-eletricos",
+    "Quadros elétricos"
+   ],
+   [
+    "/tomadas-interruptores",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/iluminacao",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [
+   [
+    "/eletricista-alfandega-da-fe",
+    "Alfândega da Fé"
+   ],
+   [
+    "/eletricista-cerejais",
+    "Cerejais"
+   ],
+   [
+    "/eletricista-sambade",
+    "Sambade"
+   ],
+   [
+    "/eletricista-vilar-chao",
+    "Vilar Chão"
+   ],
+   [
+    "/eletricista-vilarelhos",
+    "Vilarelhos"
+   ],
+   [
+    "/eletricista-vilares-de-vilarica",
+    "Vilares de Vilariça"
+   ]
+  ]
+ },
+ "eletricista-izeda": {
+  "name": "Izeda",
+  "page": "/eletricista-izeda",
+  "cname": "Bragança",
+  "concelho": "/concelhos/braganca",
+  "serv": [
+   [
+    "/instalacao-eletrica",
+    "Instalação elétrica"
+   ],
+   [
+    "/quadros-eletricos",
+    "Quadros elétricos"
+   ],
+   [
+    "/tomadas-interruptores",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/iluminacao",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [
+   [
+    "/eletricista-alfaiao",
+    "Alfaião"
+   ],
+   [
+    "/eletricista-babe",
+    "Babe"
+   ],
+   [
+    "/eletricista-bacal",
+    "Baçal"
+   ],
+   [
+    "/eletricista-carragosa",
+    "Carragosa"
+   ],
+   [
+    "/eletricista-castro-de-avelas",
+    "Castro de Avelãs"
+   ],
+   [
+    "/eletricista-coelhoso",
+    "Coelhoso"
+   ],
+   [
+    "/eletricista-donai",
+    "Donai"
+   ],
+   [
+    "/eletricista-espinhosela",
+    "Espinhosela"
+   ],
+   [
+    "/eletricista-franca",
+    "França"
+   ],
+   [
+    "/eletricista-gimonde",
+    "Gimonde"
+   ],
+   [
+    "/eletricista-gondesende",
+    "Gondesende"
+   ],
+   [
+    "/eletricista-gostei",
+    "Gostei"
+   ],
+   [
+    "/eletricista-grijo-de-parada",
+    "Grijó de Parada"
+   ],
+   [
+    "/eletricista-macedo-do-mato",
+    "Macedo do Mato"
+   ],
+   [
+    "/eletricista-mos",
+    "Mós"
+   ],
+   [
+    "/eletricista-nogueira",
+    "Nogueira"
+   ],
+   [
+    "/eletricista-outeiro",
+    "Outeiro"
+   ],
+   [
+    "/eletricista-paramio",
+    "Parâmio"
+   ],
+   [
+    "/eletricista-pinela",
+    "Pinela"
+   ],
+   [
+    "/eletricista-quintanilha",
+    "Quintanilha"
+   ],
+   [
+    "/eletricista-quintela-de-lampacas",
+    "Quintela de Lampaças"
+   ],
+   [
+    "/eletricista-rabal",
+    "Rabal"
+   ],
+   [
+    "/eletricista-rebordaos",
+    "Rebordãos"
+   ],
+   [
+    "/eletricista-salsas",
+    "Salsas"
+   ],
+   [
+    "/eletricista-samil",
+    "Samil"
+   ],
+   [
+    "/eletricista-santa-comba-de-rossas",
+    "Santa Comba de Rossas"
+   ],
+   [
+    "/eletricista-sendas",
+    "Sendas"
+   ],
+   [
+    "/eletricista-serapicos",
+    "Serapicos"
+   ],
+   [
+    "/eletricista-sortes",
+    "Sortes"
+   ],
+   [
+    "/eletricista-sao-pedro-de-sarracenos",
+    "São Pedro de Sarracenos"
+   ],
+   [
+    "/eletricista-zoio",
+    "Zoio"
+   ]
+  ]
+ },
+ "eletricista-lombo": {
+  "name": "Lombo",
+  "page": "/eletricista-lombo",
+  "cname": null,
+  "concelho": null,
+  "serv": [
+   [
+    "/instalacao-eletrica",
+    "Instalação elétrica"
+   ],
+   [
+    "/quadros-eletricos",
+    "Quadros elétricos"
+   ],
+   [
+    "/tomadas-interruptores",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/iluminacao",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": []
+ },
+ "eletricista-lordelo": {
+  "name": "Lordelo",
+  "page": "/eletricista-lordelo",
+  "cname": "Vila Real",
+  "concelho": "/concelhos/vila-real",
+  "serv": [
+   [
+    "/instalacao-eletrica",
+    "Instalação elétrica"
+   ],
+   [
+    "/quadros-eletricos",
+    "Quadros elétricos"
+   ],
+   [
+    "/tomadas-interruptores",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/iluminacao",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [
+   [
+    "/eletricista-abacas",
+    "Abaças"
+   ],
+   [
+    "/eletricista-andraes",
+    "Andrães"
+   ],
+   [
+    "/eletricista-arroios",
+    "Arroios"
+   ],
+   [
+    "/eletricista-campea",
+    "Campeã"
+   ],
+   [
+    "/eletricista-folhadela",
+    "Folhadela"
+   ],
+   [
+    "/eletricista-guiaes",
+    "Guiães"
+   ],
+   [
+    "/eletricista-mateus",
+    "Mateus"
+   ],
+   [
+    "/eletricista-mondroes",
+    "Mondrões"
+   ],
+   [
+    "/eletricista-parada-de-cunhos",
+    "Parada de Cunhos"
+   ],
+   [
+    "/eletricista-torgueda",
+    "Torgueda"
+   ],
+   [
+    "/eletricista-vila-marim",
+    "Vila Marim"
+   ],
+   [
+    "/eletricista-vila-real",
+    "Vila Real"
+   ]
+  ]
+ },
+ "eletricista-moucos": {
+  "name": "Mouçós",
+  "page": "/eletricista-moucos",
+  "cname": "Vila Real",
+  "concelho": "/concelhos/vila-real",
+  "serv": [
+   [
+    "/instalacao-eletrica",
+    "Instalação elétrica"
+   ],
+   [
+    "/quadros-eletricos",
+    "Quadros elétricos"
+   ],
+   [
+    "/tomadas-interruptores",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/iluminacao",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [
+   [
+    "/eletricista-abacas",
+    "Abaças"
+   ],
+   [
+    "/eletricista-andraes",
+    "Andrães"
+   ],
+   [
+    "/eletricista-arroios",
+    "Arroios"
+   ],
+   [
+    "/eletricista-campea",
+    "Campeã"
+   ],
+   [
+    "/eletricista-folhadela",
+    "Folhadela"
+   ],
+   [
+    "/eletricista-guiaes",
+    "Guiães"
+   ],
+   [
+    "/eletricista-lordelo",
+    "Lordelo"
+   ],
+   [
+    "/eletricista-mateus",
+    "Mateus"
+   ],
+   [
+    "/eletricista-mondroes",
+    "Mondrões"
+   ],
+   [
+    "/eletricista-parada-de-cunhos",
+    "Parada de Cunhos"
+   ],
+   [
+    "/eletricista-torgueda",
+    "Torgueda"
+   ],
+   [
+    "/eletricista-vila-marim",
+    "Vila Marim"
+   ],
+   [
+    "/eletricista-vila-real",
+    "Vila Real"
+   ]
+  ]
+ },
+ "eletricista-pombares": {
+  "name": "Pombares",
+  "page": "/eletricista-pombares",
+  "cname": "Bragança",
+  "concelho": "/concelhos/braganca",
+  "serv": [
+   [
+    "/instalacao-eletrica",
+    "Instalação elétrica"
+   ],
+   [
+    "/quadros-eletricos",
+    "Quadros elétricos"
+   ],
+   [
+    "/tomadas-interruptores",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/iluminacao",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [
+   [
+    "/eletricista-alfaiao",
+    "Alfaião"
+   ],
+   [
+    "/eletricista-babe",
+    "Babe"
+   ],
+   [
+    "/eletricista-bacal",
+    "Baçal"
+   ],
+   [
+    "/eletricista-carragosa",
+    "Carragosa"
+   ],
+   [
+    "/eletricista-castro-de-avelas",
+    "Castro de Avelãs"
+   ],
+   [
+    "/eletricista-coelhoso",
+    "Coelhoso"
+   ],
+   [
+    "/eletricista-donai",
+    "Donai"
+   ],
+   [
+    "/eletricista-espinhosela",
+    "Espinhosela"
+   ],
+   [
+    "/eletricista-franca",
+    "França"
+   ],
+   [
+    "/eletricista-gimonde",
+    "Gimonde"
+   ],
+   [
+    "/eletricista-gondesende",
+    "Gondesende"
+   ],
+   [
+    "/eletricista-gostei",
+    "Gostei"
+   ],
+   [
+    "/eletricista-grijo-de-parada",
+    "Grijó de Parada"
+   ],
+   [
+    "/eletricista-macedo-do-mato",
+    "Macedo do Mato"
+   ],
+   [
+    "/eletricista-mos",
+    "Mós"
+   ],
+   [
+    "/eletricista-nogueira",
+    "Nogueira"
+   ],
+   [
+    "/eletricista-outeiro",
+    "Outeiro"
+   ],
+   [
+    "/eletricista-paramio",
+    "Parâmio"
+   ],
+   [
+    "/eletricista-pinela",
+    "Pinela"
+   ],
+   [
+    "/eletricista-quintanilha",
+    "Quintanilha"
+   ],
+   [
+    "/eletricista-quintela-de-lampacas",
+    "Quintela de Lampaças"
+   ],
+   [
+    "/eletricista-rabal",
+    "Rabal"
+   ],
+   [
+    "/eletricista-rebordaos",
+    "Rebordãos"
+   ],
+   [
+    "/eletricista-salsas",
+    "Salsas"
+   ],
+   [
+    "/eletricista-samil",
+    "Samil"
+   ],
+   [
+    "/eletricista-santa-comba-de-rossas",
+    "Santa Comba de Rossas"
+   ],
+   [
+    "/eletricista-sendas",
+    "Sendas"
+   ],
+   [
+    "/eletricista-serapicos",
+    "Serapicos"
+   ],
+   [
+    "/eletricista-sortes",
+    "Sortes"
+   ],
+   [
+    "/eletricista-sao-pedro-de-sarracenos",
+    "São Pedro de Sarracenos"
+   ],
+   [
+    "/eletricista-zoio",
+    "Zoio"
+   ]
+  ]
+ },
+ "eletricista-rebordainhos": {
+  "name": "Rebordainhos",
+  "page": "/eletricista-rebordainhos",
+  "cname": "Bragança",
+  "concelho": "/concelhos/braganca",
+  "serv": [
+   [
+    "/instalacao-eletrica",
+    "Instalação elétrica"
+   ],
+   [
+    "/quadros-eletricos",
+    "Quadros elétricos"
+   ],
+   [
+    "/tomadas-interruptores",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/iluminacao",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [
+   [
+    "/eletricista-alfaiao",
+    "Alfaião"
+   ],
+   [
+    "/eletricista-babe",
+    "Babe"
+   ],
+   [
+    "/eletricista-bacal",
+    "Baçal"
+   ],
+   [
+    "/eletricista-carragosa",
+    "Carragosa"
+   ],
+   [
+    "/eletricista-castro-de-avelas",
+    "Castro de Avelãs"
+   ],
+   [
+    "/eletricista-coelhoso",
+    "Coelhoso"
+   ],
+   [
+    "/eletricista-donai",
+    "Donai"
+   ],
+   [
+    "/eletricista-espinhosela",
+    "Espinhosela"
+   ],
+   [
+    "/eletricista-franca",
+    "França"
+   ],
+   [
+    "/eletricista-gimonde",
+    "Gimonde"
+   ],
+   [
+    "/eletricista-gondesende",
+    "Gondesende"
+   ],
+   [
+    "/eletricista-gostei",
+    "Gostei"
+   ],
+   [
+    "/eletricista-grijo-de-parada",
+    "Grijó de Parada"
+   ],
+   [
+    "/eletricista-macedo-do-mato",
+    "Macedo do Mato"
+   ],
+   [
+    "/eletricista-mos",
+    "Mós"
+   ],
+   [
+    "/eletricista-nogueira",
+    "Nogueira"
+   ],
+   [
+    "/eletricista-outeiro",
+    "Outeiro"
+   ],
+   [
+    "/eletricista-paramio",
+    "Parâmio"
+   ],
+   [
+    "/eletricista-pinela",
+    "Pinela"
+   ],
+   [
+    "/eletricista-quintanilha",
+    "Quintanilha"
+   ],
+   [
+    "/eletricista-quintela-de-lampacas",
+    "Quintela de Lampaças"
+   ],
+   [
+    "/eletricista-rabal",
+    "Rabal"
+   ],
+   [
+    "/eletricista-rebordaos",
+    "Rebordãos"
+   ],
+   [
+    "/eletricista-salsas",
+    "Salsas"
+   ],
+   [
+    "/eletricista-samil",
+    "Samil"
+   ],
+   [
+    "/eletricista-santa-comba-de-rossas",
+    "Santa Comba de Rossas"
+   ],
+   [
+    "/eletricista-sendas",
+    "Sendas"
+   ],
+   [
+    "/eletricista-serapicos",
+    "Serapicos"
+   ],
+   [
+    "/eletricista-sortes",
+    "Sortes"
+   ],
+   [
+    "/eletricista-sao-pedro-de-sarracenos",
+    "São Pedro de Sarracenos"
+   ],
+   [
+    "/eletricista-zoio",
+    "Zoio"
+   ]
+  ]
+ },
+ "eletricista-salsas": {
+  "name": "Salsas",
+  "page": "/eletricista-salsas",
+  "cname": "Bragança",
+  "concelho": "/concelhos/braganca",
+  "serv": [
+   [
+    "/instalacao-eletrica",
+    "Instalação elétrica"
+   ],
+   [
+    "/quadros-eletricos",
+    "Quadros elétricos"
+   ],
+   [
+    "/tomadas-interruptores",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/iluminacao",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [
+   [
+    "/eletricista-alfaiao",
+    "Alfaião"
+   ],
+   [
+    "/eletricista-babe",
+    "Babe"
+   ],
+   [
+    "/eletricista-bacal",
+    "Baçal"
+   ],
+   [
+    "/eletricista-carragosa",
+    "Carragosa"
+   ],
+   [
+    "/eletricista-castro-de-avelas",
+    "Castro de Avelãs"
+   ],
+   [
+    "/eletricista-coelhoso",
+    "Coelhoso"
+   ],
+   [
+    "/eletricista-donai",
+    "Donai"
+   ],
+   [
+    "/eletricista-espinhosela",
+    "Espinhosela"
+   ],
+   [
+    "/eletricista-franca",
+    "França"
+   ],
+   [
+    "/eletricista-gimonde",
+    "Gimonde"
+   ],
+   [
+    "/eletricista-gondesende",
+    "Gondesende"
+   ],
+   [
+    "/eletricista-gostei",
+    "Gostei"
+   ],
+   [
+    "/eletricista-grijo-de-parada",
+    "Grijó de Parada"
+   ],
+   [
+    "/eletricista-macedo-do-mato",
+    "Macedo do Mato"
+   ],
+   [
+    "/eletricista-mos",
+    "Mós"
+   ],
+   [
+    "/eletricista-nogueira",
+    "Nogueira"
+   ],
+   [
+    "/eletricista-outeiro",
+    "Outeiro"
+   ],
+   [
+    "/eletricista-paramio",
+    "Parâmio"
+   ],
+   [
+    "/eletricista-pinela",
+    "Pinela"
+   ],
+   [
+    "/eletricista-quintanilha",
+    "Quintanilha"
+   ],
+   [
+    "/eletricista-quintela-de-lampacas",
+    "Quintela de Lampaças"
+   ],
+   [
+    "/eletricista-rabal",
+    "Rabal"
+   ],
+   [
+    "/eletricista-rebordaos",
+    "Rebordãos"
+   ],
+   [
+    "/eletricista-samil",
+    "Samil"
+   ],
+   [
+    "/eletricista-santa-comba-de-rossas",
+    "Santa Comba de Rossas"
+   ],
+   [
+    "/eletricista-sendas",
+    "Sendas"
+   ],
+   [
+    "/eletricista-serapicos",
+    "Serapicos"
+   ],
+   [
+    "/eletricista-sortes",
+    "Sortes"
+   ],
+   [
+    "/eletricista-sao-pedro-de-sarracenos",
+    "São Pedro de Sarracenos"
+   ],
+   [
+    "/eletricista-zoio",
+    "Zoio"
+   ]
+  ]
+ },
+ "eletricista-sambade": {
+  "name": "Sambade",
+  "page": "/eletricista-sambade",
+  "cname": "Alfândega da Fé",
+  "concelho": "/eletricista-alfandega-da-fe",
+  "serv": [
+   [
+    "/instalacao-eletrica",
+    "Instalação elétrica"
+   ],
+   [
+    "/quadros-eletricos",
+    "Quadros elétricos"
+   ],
+   [
+    "/tomadas-interruptores",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/iluminacao",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [
+   [
+    "/eletricista-alfandega-da-fe",
+    "Alfândega da Fé"
+   ],
+   [
+    "/eletricista-cerejais",
+    "Cerejais"
+   ],
+   [
+    "/eletricista-vilar-chao",
+    "Vilar Chão"
+   ],
+   [
+    "/eletricista-vilarelhos",
+    "Vilarelhos"
+   ],
+   [
+    "/eletricista-vilares-de-vilarica",
+    "Vilares de Vilariça"
+   ]
+  ]
+ },
+ "eletricista-sanfins-do-douro": {
+  "name": "Sanfins do Douro",
+  "page": "/eletricista-sanfins-do-douro",
+  "cname": "Alijó",
+  "concelho": "/concelhos/alijo",
+  "serv": [
+   [
+    "/instalacao-eletrica",
+    "Instalação elétrica"
+   ],
+   [
+    "/quadros-eletricos",
+    "Quadros elétricos"
+   ],
+   [
+    "/tomadas-interruptores",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/iluminacao",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [
+   [
+    "/eletricista-alijo",
+    "Alijó"
+   ],
+   [
+    "/eletricista-favaios",
+    "Favaios"
+   ],
+   [
+    "/eletricista-pegarinhos",
+    "Pegarinhos"
+   ],
+   [
+    "/eletricista-pinhao",
+    "Pinhão"
+   ],
+   [
+    "/eletricista-santa-eugenia",
+    "Santa Eugénia"
+   ],
+   [
+    "/eletricista-sao-mamede-de-ribatua",
+    "São Mamede de Ribatua"
+   ],
+   [
+    "/eletricista-vila-cha",
+    "Vila Chã"
+   ],
+   [
+    "/eletricista-vila-verde",
+    "Vila Verde"
+   ],
+   [
+    "/eletricista-vilar-de-macada",
+    "Vilar de Maçada"
+   ]
+  ]
+ },
+ "eletricista-santo-estevao": {
+  "name": "Santo Estêvão",
+  "page": "/eletricista-santo-estevao",
+  "cname": "Chaves",
+  "concelho": "/concelhos/chaves",
+  "serv": [
+   [
+    "/instalacao-eletrica",
+    "Instalação elétrica"
+   ],
+   [
+    "/quadros-eletricos",
+    "Quadros elétricos"
+   ],
+   [
+    "/tomadas-interruptores",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/iluminacao",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [
+   [
+    "/eletricista-anelhe",
+    "Anelhe"
+   ],
+   [
+    "/eletricista-bustelo",
+    "Bustelo"
+   ],
+   [
+    "/eletricista-cimo-de-vila-da-castanheira",
+    "Cimo de Vila da Castanheira"
+   ],
+   [
+    "/eletricista-curalha",
+    "Curalha"
+   ],
+   [
+    "/eletricista-ervededo",
+    "Ervededo"
+   ],
+   [
+    "/eletricista-faioes",
+    "Faiões"
+   ],
+   [
+    "/eletricista-lama-de-arcos",
+    "Lama de Arcos"
+   ],
+   [
+    "/eletricista-mairos",
+    "Mairos"
+   ],
+   [
+    "/eletricista-moreiras",
+    "Moreiras"
+   ],
+   [
+    "/eletricista-nogueira-da-montanha",
+    "Nogueira da Montanha"
+   ],
+   [
+    "/eletricista-oura",
+    "Oura"
+   ],
+   [
+    "/eletricista-outeiro-seco",
+    "Outeiro Seco"
+   ],
+   [
+    "/eletricista-paradela",
+    "Paradela"
+   ],
+   [
+    "/eletricista-redondelo",
+    "Redondelo"
+   ],
+   [
+    "/eletricista-sanfins",
+    "Sanfins"
+   ],
+   [
+    "/eletricista-santa-leocadia",
+    "Santa Leocádia"
+   ],
+   [
+    "/eletricista-santa-maria-maior",
+    "Santa Maria Maior"
+   ],
+   [
+    "/eletricista-santo-antonio-de-monforte",
+    "Santo António de Monforte"
+   ],
+   [
+    "/eletricista-sao-pedro-de-agostem",
+    "São Pedro de Agostém"
+   ],
+   [
+    "/eletricista-sao-vicente",
+    "São Vicente"
+   ],
+   [
+    "/eletricista-tronco",
+    "Tronco"
+   ],
+   [
+    "/eletricista-vale-de-anta",
+    "Vale de Anta"
+   ],
+   [
+    "/eletricista-vila-verde-da-raia",
+    "Vila Verde da Raia"
+   ],
+   [
+    "/eletricista-vilar-de-nantes",
+    "Vilar de Nantes"
+   ],
+   [
+    "/eletricista-vilarelho-da-raia",
+    "Vilarelho da Raia"
+   ],
+   [
+    "/eletricista-vilas-boas",
+    "Vilas Boas"
+   ],
+   [
+    "/eletricista-vilela-seca",
+    "Vilela Seca"
+   ],
+   [
+    "/eletricista-vilela-do-tamega",
+    "Vilela do Tâmega"
+   ],
+   [
+    "/eletricista-aguas-frias",
+    "Águas Frias"
+   ]
+  ]
+ },
+ "eletricista-sao-pedro-de-sarracenos": {
+  "name": "São Pedro de Sarracenos",
+  "page": "/eletricista-sao-pedro-de-sarracenos",
+  "cname": "Bragança",
+  "concelho": "/concelhos/braganca",
+  "serv": [
+   [
+    "/instalacao-eletrica",
+    "Instalação elétrica"
+   ],
+   [
+    "/quadros-eletricos",
+    "Quadros elétricos"
+   ],
+   [
+    "/tomadas-interruptores",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/iluminacao",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [
+   [
+    "/eletricista-alfaiao",
+    "Alfaião"
+   ],
+   [
+    "/eletricista-babe",
+    "Babe"
+   ],
+   [
+    "/eletricista-bacal",
+    "Baçal"
+   ],
+   [
+    "/eletricista-carragosa",
+    "Carragosa"
+   ],
+   [
+    "/eletricista-castro-de-avelas",
+    "Castro de Avelãs"
+   ],
+   [
+    "/eletricista-coelhoso",
+    "Coelhoso"
+   ],
+   [
+    "/eletricista-donai",
+    "Donai"
+   ],
+   [
+    "/eletricista-espinhosela",
+    "Espinhosela"
+   ],
+   [
+    "/eletricista-franca",
+    "França"
+   ],
+   [
+    "/eletricista-gimonde",
+    "Gimonde"
+   ],
+   [
+    "/eletricista-gondesende",
+    "Gondesende"
+   ],
+   [
+    "/eletricista-gostei",
+    "Gostei"
+   ],
+   [
+    "/eletricista-grijo-de-parada",
+    "Grijó de Parada"
+   ],
+   [
+    "/eletricista-macedo-do-mato",
+    "Macedo do Mato"
+   ],
+   [
+    "/eletricista-mos",
+    "Mós"
+   ],
+   [
+    "/eletricista-nogueira",
+    "Nogueira"
+   ],
+   [
+    "/eletricista-outeiro",
+    "Outeiro"
+   ],
+   [
+    "/eletricista-paramio",
+    "Parâmio"
+   ],
+   [
+    "/eletricista-pinela",
+    "Pinela"
+   ],
+   [
+    "/eletricista-quintanilha",
+    "Quintanilha"
+   ],
+   [
+    "/eletricista-quintela-de-lampacas",
+    "Quintela de Lampaças"
+   ],
+   [
+    "/eletricista-rabal",
+    "Rabal"
+   ],
+   [
+    "/eletricista-rebordaos",
+    "Rebordãos"
+   ],
+   [
+    "/eletricista-salsas",
+    "Salsas"
+   ],
+   [
+    "/eletricista-samil",
+    "Samil"
+   ],
+   [
+    "/eletricista-santa-comba-de-rossas",
+    "Santa Comba de Rossas"
+   ],
+   [
+    "/eletricista-sendas",
+    "Sendas"
+   ],
+   [
+    "/eletricista-serapicos",
+    "Serapicos"
+   ],
+   [
+    "/eletricista-sortes",
+    "Sortes"
+   ],
+   [
+    "/eletricista-zoio",
+    "Zoio"
+   ]
+  ]
+ },
+ "eletricista-soeima": {
+  "name": "Soeima",
+  "page": "/eletricista-soeima",
+  "cname": "Alfândega da Fé",
+  "concelho": "/eletricista-alfandega-da-fe",
+  "serv": [
+   [
+    "/instalacao-eletrica",
+    "Instalação elétrica"
+   ],
+   [
+    "/quadros-eletricos",
+    "Quadros elétricos"
+   ],
+   [
+    "/tomadas-interruptores",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/iluminacao",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [
+   [
+    "/eletricista-alfandega-da-fe",
+    "Alfândega da Fé"
+   ],
+   [
+    "/eletricista-cerejais",
+    "Cerejais"
+   ],
+   [
+    "/eletricista-sambade",
+    "Sambade"
+   ],
+   [
+    "/eletricista-vilar-chao",
+    "Vilar Chão"
+   ],
+   [
+    "/eletricista-vilarelhos",
+    "Vilarelhos"
+   ],
+   [
+    "/eletricista-vilares-de-vilarica",
+    "Vilares de Vilariça"
+   ]
+  ]
+ },
+ "eletricista-torre-de-dona-chama": {
+  "name": "Torre de Dona Chama",
+  "page": "/eletricista-torre-de-dona-chama",
+  "cname": "Mirandela",
+  "concelho": "/concelhos/mirandela",
+  "serv": [
+   [
+    "/instalacao-eletrica",
+    "Instalação elétrica"
+   ],
+   [
+    "/quadros-eletricos",
+    "Quadros elétricos"
+   ],
+   [
+    "/tomadas-interruptores",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/iluminacao",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [
+   [
+    "/eletricista-abambres",
+    "Abambres"
+   ],
+   [
+    "/eletricista-abreiro",
+    "Abreiro"
+   ],
+   [
+    "/eletricista-aguieiras",
+    "Aguieiras"
+   ],
+   [
+    "/eletricista-alvites",
+    "Alvites"
+   ],
+   [
+    "/eletricista-bouca",
+    "Bouça"
+   ],
+   [
+    "/eletricista-cabanelas",
+    "Cabanelas"
+   ],
+   [
+    "/eletricista-caravelas",
+    "Caravelas"
+   ],
+   [
+    "/eletricista-carvalhais",
+    "Carvalhais"
+   ],
+   [
+    "/eletricista-cedaes",
+    "Cedães"
+   ],
+   [
+    "/eletricista-cobro",
+    "Cobro"
+   ],
+   [
+    "/eletricista-fradizela",
+    "Fradizela"
+   ],
+   [
+    "/eletricista-frechas",
+    "Frechas"
+   ],
+   [
+    "/eletricista-lamas-de-orelhao",
+    "Lamas de Orelhão"
+   ],
+   [
+    "/eletricista-mascarenhas",
+    "Mascarenhas"
+   ],
+   [
+    "/eletricista-mirandela",
+    "Mirandela"
+   ],
+   [
+    "/eletricista-murias",
+    "Múrias"
+   ],
+   [
+    "/eletricista-passos",
+    "Passos"
+   ],
+   [
+    "/eletricista-sucaes",
+    "Suçães"
+   ],
+   [
+    "/eletricista-sao-pedro-velho",
+    "São Pedro Velho"
+   ],
+   [
+    "/eletricista-sao-salvador",
+    "São Salvador"
+   ],
+   [
+    "/eletricista-vale-de-asnes",
+    "Vale de Asnes"
+   ],
+   [
+    "/eletricista-vale-de-gouvinhas",
+    "Vale de Gouvinhas"
+   ],
+   [
+    "/eletricista-vale-de-salgueiro",
+    "Vale de Salgueiro"
+   ],
+   [
+    "/eletricista-vale-de-telhas",
+    "Vale de Telhas"
+   ]
+  ]
+ },
+ "eletricista-vale-de-asnes": {
+  "name": "Vale de Asnes",
+  "page": "/eletricista-vale-de-asnes",
+  "cname": "Mirandela",
+  "concelho": "/concelhos/mirandela",
+  "serv": [
+   [
+    "/instalacao-eletrica",
+    "Instalação elétrica"
+   ],
+   [
+    "/quadros-eletricos",
+    "Quadros elétricos"
+   ],
+   [
+    "/tomadas-interruptores",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/iluminacao",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [
+   [
+    "/eletricista-abambres",
+    "Abambres"
+   ],
+   [
+    "/eletricista-abreiro",
+    "Abreiro"
+   ],
+   [
+    "/eletricista-aguieiras",
+    "Aguieiras"
+   ],
+   [
+    "/eletricista-alvites",
+    "Alvites"
+   ],
+   [
+    "/eletricista-bouca",
+    "Bouça"
+   ],
+   [
+    "/eletricista-cabanelas",
+    "Cabanelas"
+   ],
+   [
+    "/eletricista-caravelas",
+    "Caravelas"
+   ],
+   [
+    "/eletricista-carvalhais",
+    "Carvalhais"
+   ],
+   [
+    "/eletricista-cedaes",
+    "Cedães"
+   ],
+   [
+    "/eletricista-cobro",
+    "Cobro"
+   ],
+   [
+    "/eletricista-fradizela",
+    "Fradizela"
+   ],
+   [
+    "/eletricista-frechas",
+    "Frechas"
+   ],
+   [
+    "/eletricista-lamas-de-orelhao",
+    "Lamas de Orelhão"
+   ],
+   [
+    "/eletricista-mascarenhas",
+    "Mascarenhas"
+   ],
+   [
+    "/eletricista-mirandela",
+    "Mirandela"
+   ],
+   [
+    "/eletricista-murias",
+    "Múrias"
+   ],
+   [
+    "/eletricista-passos",
+    "Passos"
+   ],
+   [
+    "/eletricista-sucaes",
+    "Suçães"
+   ],
+   [
+    "/eletricista-sao-pedro-velho",
+    "São Pedro Velho"
+   ],
+   [
+    "/eletricista-sao-salvador",
+    "São Salvador"
+   ],
+   [
+    "/eletricista-torre-de-dona-chama",
+    "Torre de Dona Chama"
+   ],
+   [
+    "/eletricista-vale-de-gouvinhas",
+    "Vale de Gouvinhas"
+   ],
+   [
+    "/eletricista-vale-de-salgueiro",
+    "Vale de Salgueiro"
+   ],
+   [
+    "/eletricista-vale-de-telhas",
+    "Vale de Telhas"
+   ]
+  ]
+ },
+ "eletricista-vilarandelo": {
+  "name": "Vilarandelo",
+  "page": "/eletricista-vilarandelo",
+  "cname": "Valpaços",
+  "concelho": "/concelhos/valpacos",
+  "serv": [
+   [
+    "/instalacao-eletrica",
+    "Instalação elétrica"
+   ],
+   [
+    "/quadros-eletricos",
+    "Quadros elétricos"
+   ],
+   [
+    "/tomadas-interruptores",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/iluminacao",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": [
+   [
+    "/eletricista-algeriz",
+    "Algeriz"
+   ],
+   [
+    "/eletricista-boucoaes",
+    "Bouçoães"
+   ],
+   [
+    "/eletricista-canaveses",
+    "Canaveses"
+   ],
+   [
+    "/eletricista-ervoes",
+    "Ervões"
+   ],
+   [
+    "/eletricista-fornos-do-pinhal",
+    "Fornos do Pinhal"
+   ],
+   [
+    "/eletricista-frioes",
+    "Friões"
+   ],
+   [
+    "/eletricista-possacos",
+    "Possacos"
+   ],
+   [
+    "/eletricista-rio-torto",
+    "Rio Torto"
+   ],
+   [
+    "/eletricista-santa-maria-de-emeres",
+    "Santa Maria de Emeres"
+   ],
+   [
+    "/eletricista-santa-valha",
+    "Santa Valha"
+   ],
+   [
+    "/eletricista-santiago-da-ribeira-de-alhariz",
+    "Santiago da Ribeira de Alhariz"
+   ],
+   [
+    "/eletricista-serapicos",
+    "Serapicos"
+   ],
+   [
+    "/eletricista-sao-joao-da-corveira",
+    "São João da Corveira"
+   ],
+   [
+    "/eletricista-sao-pedro-de-veiga-de-lila",
+    "São Pedro de Veiga de Lila"
+   ],
+   [
+    "/eletricista-vales",
+    "Vales"
+   ],
+   [
+    "/eletricista-vassal",
+    "Vassal"
+   ],
+   [
+    "/eletricista-veiga-de-lila",
+    "Veiga de Lila"
+   ]
+  ]
+ },
+ "eletricista-vilarinho-do-monte": {
+  "name": "Vilarinho do Monte",
+  "page": "/eletricista-vilarinho-do-monte",
+  "cname": null,
+  "concelho": null,
+  "serv": [
+   [
+    "/instalacao-eletrica",
+    "Instalação elétrica"
+   ],
+   [
+    "/quadros-eletricos",
+    "Quadros elétricos"
+   ],
+   [
+    "/tomadas-interruptores",
+    "Tomadas e interruptores"
+   ],
+   [
+    "/iluminacao",
+    "Iluminação LED"
+   ]
+  ],
+  "prob": [],
+  "freg": []
+ }
+}
