@@ -38,7 +38,7 @@ export default function ProtecaoSobrecargas() {
  "name": "Norte Reparos",
  "logo": {
  "@type": "ImageObject",
- "url": "https://eletricista-norte-reparos.pt/logo.png"
+ "url": "https://eletricista-norte-reparos.pt/og-image.png"
  }
  },
  "datePublished": "2026-02-19",

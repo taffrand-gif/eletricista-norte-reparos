@@ -51,7 +51,7 @@ export default function StructuredData() {
  "email": config.email,
  "priceRange":"€€",
  "image": `https://${config.domain}${config.seo.ogImage}`,
- "logo": `https://${config.domain}/logo.png`,
+ "logo": `https://${config.domain}/og-image.png`,
  "address": {
  "@type": "PostalAddress",
  "streetAddress": businessInfo.baseAddress.streetAddress,
@@ -273,7 +273,7 @@ export default function StructuredData() {
  "url": `https://${config.domain}`,
  "logo": {
  "@type": "ImageObject",
- "url": `https://${config.domain}/logo.png`,
+ "url": `https://${config.domain}/og-image.png`,
  "width": "512",
  "height": "512"
  },

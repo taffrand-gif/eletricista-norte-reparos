@@ -152,7 +152,7 @@ export function generateLocalBusinessSchema(ville?: string) {
  "@context": "https://schema.org",
  "@type": "LocalBusiness",
  "name": config.businessName,
- "image": `https://${config.domain}/logo.png`,
+ "image": `https://${config.domain}/og-image.png`,
  "telephone": `+${config.whatsappNumber}`,
  "priceRange":"€€",
  "address": {
@@ -196,7 +196,7 @@ export function generateOrganizationSchema() {
  "@type": "Organization",
  "name": config.businessName,
  "url": `https://${config.domain}`,
- "logo": `https://${config.domain}/logo.png`,
+ "logo": `https://${config.domain}/og-image.png`,
  "contactPoint": {
  "@type": "ContactPoint",
  "telephone": `+${config.whatsappNumber}`,
@@ -248,7 +248,7 @@ export function generateArticleSchema(article: {
  "name": config.businessName,
  "logo": {
  "@type": "ImageObject",
- "url": `https://${config.domain}/logo.png`
+ "url": `https://${config.domain}/og-image.png`
  }
  },
  "datePublished": article.publishedTime,

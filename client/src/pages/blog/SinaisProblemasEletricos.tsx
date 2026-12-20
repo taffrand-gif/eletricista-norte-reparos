@@ -38,7 +38,7 @@ export default function SinaisProblemasEletricos() {
  "name": "Norte Reparos",
  "logo": {
  "@type": "ImageObject",
- "url": "https://eletricista-norte-reparos.pt/logo.png"
+ "url": "https://eletricista-norte-reparos.pt/og-image.png"
  }
  },
  "datePublished": "2026-01-01",
