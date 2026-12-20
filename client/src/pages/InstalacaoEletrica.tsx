@@ -326,7 +326,7 @@ export default function InstalacaoEletrica() {
  },
  {
  question: "Quanto custa uma instalação elétrica completa?",
- answer: "O preço depende do tipo de obra. Uma casa T3 obra nova anda tipicamente entre 1.500€ e 3.000€; uma remodelação completa entre 800€ e 2.000€; uma instalação comercial pequena (50 m²) entre 2.500€ e 5.000€. O serviço certificado de emissão de Ficha Eletrotécnica e Termo de Responsabilidade tem preço de partida de 350€, mediante orçamento escrito antes de qualquer intervenção. Dias úteis (9h–18h): mão de obra 70 €/hora e deslocação 30 €. Noite (18h–9h), fins de semana e feriados: 100 €/hora e deslocação 50 €. Não cobramos nada antes de apresentar o orçamento."
+ answer: "O preço depende do tipo de obra. Uma casa T3 obra nova anda tipicamente entre 1.500€ e 3.000€; uma remodelação completa entre 800€ e 2.000€; uma instalação comercial pequena (50 m²) entre 2.500€ e 5.000€. O serviço certificado de emissão de Ficha Eletrotécnica e Termo de Responsabilidade tem preço de partida de 350€, mediante orçamento escrito antes de qualquer intervenção. Dias úteis (9h–18h): mão de obra 70 €/hora e deslocação 30 €. Noite (18h–9h), fins de semana e feriados: 100 €/hora e deslocação 50 €. O orçamento é entregue por escrito antes de qualquer intervenção; a deslocação é cobrada sempre que se realiza."
  },
  {
  question: "Quem pode fazer uma instalação elétrica em Portugal?",
