@@ -84,7 +84,7 @@ export default function GuiaFalhaEnergia() {
             "@context": "https://schema.org",
             "@type": "Article",
             "headline": "Falha de Energia em Casa: Prevenção, Quadro e Segurança",
-            "description": "Guia informativo sobre falha de energia em casa: como distinguir falha geral da EDP de problema interno, como verificar o quadro, e medidas de prevenção. Espelho do pilar eletricista-urgente.pt/falha-energia.",
+            "description": "Guia informativo sobre falha de energia em casa: como distinguir falha geral da EDP de problema interno, como verificar o quadro, e medidas de prevenção.",
             "author": { "@type": "Organization", "name": "Norte Reparos" },
             "publisher": {
               "@type": "Organization",
@@ -234,7 +234,7 @@ export default function GuiaFalhaEnergia() {
             </div>
             <div>
               <h3 className="font-bold text-gray-900 mb-2 text-xl">Quanto custa prevenir falha de energia?</h3>
-              <p className="text-gray-700">A tarifa interna de eletricista é 70 €/h. A deslocação segue a grelha deslocação 30 € em dias úteis e 50 € à noite, fins de semana e feriados; mão de obra: 70 €/hora em dias úteis (9h–18h) e 100 €/hora à noite (18h–9h), fins de semana e feriados. O custo de um DPS ou de uma revisão preventiva depende do diagnóstico; damos orçamento por escrito antes da intervenção.</p>
+              <p className="text-gray-700">A mão de obra de eletricista é 70 €/h. A deslocação segue a grelha deslocação 30 € em dias úteis e 50 € à noite, fins de semana e feriados; mão de obra: 70 €/hora em dias úteis (9h–18h) e 100 €/hora à noite (18h–9h), fins de semana e feriados. O custo de um DPS ou de uma revisão preventiva depende do diagnóstico; damos orçamento por escrito antes da intervenção.</p>
             </div>
           </div>
 
@@ -254,7 +254,7 @@ export default function GuiaFalhaEnergia() {
           </div>
 
           <div className="mt-8 p-6 bg-gray-50 border-l-4 border-gray-400 rounded-r-lg">
-            <h2 className="text-xl font-bold text-gray-900 mb-3">Página pilar urgência (2.º resultado orgânico)</h2>
+            <h2 className="text-xl font-bold text-gray-900 mb-3">Precisa de intervenção urgente?</h2>
             <p className="text-gray-700 mb-3">
               Esta página cobre a parte <strong>informativa e de prevenção</strong>. Se a falha já está a acontecer e quer intervenção rápida, a página abaixo cobre diagnóstico, intervenção e tarifário 24h:
             </p>
