@@ -157,15 +157,14 @@ export function generateLocalBusinessSchema(ville?: string) {
  "priceRange":"€€",
  "address": {
  "@type": "PostalAddress",
- "addressLocality": ville || "Trás-os-Montes",
- "addressRegion": "Bragança",
+ "addressRegion": "Trás-os-Montes",
  "addressCountry": "PT"
  },
- "geo": {
+ ...(ville ? { "geo": {
  "@type": "GeoCoordinates",
- "latitude": ville ? getCityCoordinates(ville).lat : 41.5382,
- "longitude": ville ? getCityCoordinates(ville).lng : -6.9667
- },
+ "latitude": getCityCoordinates(ville).lat,
+ "longitude": getCityCoordinates(ville).lng
+ } } : {}),
  "url": `https://${config.domain}${ville ? `/servicos/${getCitySlug(ville)}` : ''}`,
  "openingHoursSpecification": {
  "@type": "OpeningHoursSpecification",
