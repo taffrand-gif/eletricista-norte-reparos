@@ -35,7 +35,7 @@ const CustoEletricistaTrasOsMontesPrecos: React.FC = () => {
  "@type": "Organization",
  "name": "Norte Reparos",
  "url": "https://eletricista-norte-reparos.pt",
- "logo": { "@type": "ImageObject", "url": "https://eletricista-norte-reparos.pt/logo.png" }
+ "logo": { "@type": "ImageObject", "url": "https://eletricista-norte-reparos.pt/og-image.png" }
  },
  "datePublished": "2026-01-01",
  "dateModified": "2026-06-18",
