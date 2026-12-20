@@ -84,7 +84,7 @@ export default function GuiaCurtoCircuito() {
             "@context": "https://schema.org",
             "@type": "Article",
             "headline": "Curto-Circuito: Causas, Prevenção e Sinais no Quadro",
-            "description": "Guia informativo sobre curto-circuito: o que é, o que provoca, como prevenir e quando chamar eletricista. Espelho do pilar eletricista-urgente.pt/curto-circuito com intenção puramente informativa.",
+            "description": "Guia informativo sobre curto-circuito: o que é, o que provoca, como prevenir e quando chamar eletricista.",
             "author": { "@type": "Organization", "name": "Norte Reparos" },
             "publisher": {
               "@type": "Organization",
@@ -240,7 +240,7 @@ export default function GuiaCurtoCircuito() {
             </div>
             <div>
               <h3 className="font-bold text-gray-900 mb-2 text-xl">Quanto custa prevenir/reparar curto-circuitos?</h3>
-              <p className="text-gray-700">A tarifa interna de eletricista é 70 €/h. A deslocação segue a grelha deslocação 30 € em dias úteis e 50 € à noite, fins de semana e feriados; mão de obra: 70 €/hora em dias úteis (9h–18h) e 100 €/hora à noite (18h–9h), fins de semana e feriados. O orçamento por escrito é preparado antes da intervenção, sem surpresas; o trabalho depende do diagnóstico.</p>
+              <p className="text-gray-700">A mão de obra de eletricista é 70 €/h. A deslocação segue a grelha deslocação 30 € em dias úteis e 50 € à noite, fins de semana e feriados; mão de obra: 70 €/hora em dias úteis (9h–18h) e 100 €/hora à noite (18h–9h), fins de semana e feriados. O orçamento por escrito é preparado antes da intervenção, sem surpresas; o trabalho depende do diagnóstico.</p>
             </div>
             <div>
               <h3 className="font-bold text-gray-900 mb-2 text-xl">Posso prevenir com DPS (dispositivo de proteção contra sobretensões)?</h3>
@@ -268,7 +268,7 @@ export default function GuiaCurtoCircuito() {
           </div>
 
           <div className="mt-8 p-6 bg-gray-50 border-l-4 border-gray-400 rounded-r-lg">
-            <h2 className="text-xl font-bold text-gray-900 mb-3">Página pilar urgência (2.º resultado orgânico)</h2>
+            <h2 className="text-xl font-bold text-gray-900 mb-3">Precisa de intervenção urgente?</h2>
             <p className="text-gray-700 mb-3">
               Esta página cobre a parte <strong>informativa e de prevenção</strong>. Se procura reparação urgente de curto-circuito, a página abaixo cobre diagnóstico, intervenção e tarifário 24h:
             </p>
