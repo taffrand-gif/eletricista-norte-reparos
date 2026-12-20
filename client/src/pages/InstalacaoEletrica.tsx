@@ -39,13 +39,8 @@ export default function InstalacaoEletrica() {
  }
  },
  "areaServed": {
- "@type": "GeoCircle",
- "geoMidpoint": {
- "@type": "GeoCoordinates",
- "latitude": 41.5378,
- "longitude": -6.9603
- },
- "geoRadius": "125000"
+ "@type": "AdministrativeArea",
+ "name": "Trás-os-Montes"
  },
  "hasOfferCatalog": {
  "@type": "OfferCatalog",
