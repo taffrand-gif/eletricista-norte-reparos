@@ -67,7 +67,7 @@ export default function Zonas() {
  }
  metaDescription.setAttribute(
  'content',
- 'Eletricista profissional em 34 cidades de Trás-os-Montes. 130km de Cavaleiros. Orçamento por escrito. Bragança, Vila Real, Chaves, Mirandela e toda a região.'
+ 'Eletricista profissional em 34 cidades de Trás-os-Montes. Orçamento por escrito. Bragança, Vila Real, Chaves, Mirandela e toda a região.'
  );
  let canonical = document.querySelector('link[rel="canonical"]');
  if (!canonical) {
@@ -109,7 +109,7 @@ export default function Zonas() {
  ],
  serviceType: 'Eletricista',
  description:
- 'Serviços de electricidade profissional em 34 cidades de Trás-os-Montes, 130km de Cavaleiros.'});
+ 'Serviços de electricidade profissional em 34 cidades de Trás-os-Montes.'});
  document.head.appendChild(schemaScript);
  return () => {
  if (schemaScript.parentNode) {
@@ -146,7 +146,7 @@ export default function Zonas() {
  Zona de Intervenção — Eletricista em Trás-os-Montes
  </h1>
  <p className="text-xl text-orange-100 mb-8">
- Servimos 34 cidades 130km de Cavaleiros.
+ Servimos 34 cidades de Trás-os-Montes.
  </p>
  <div className="flex flex-wrap justify-center gap-6 text-lg">
  <div className="flex items-center">
@@ -155,7 +155,7 @@ export default function Zonas() {
  </div>
  <div className="flex items-center">
  <MapPin className="w-6 h-6 mr-2" />
- <span>130 km de raio</span>
+ <span>Trás-os-Montes</span>
  </div>
  <div className="flex items-center">
  <Phone className="w-6 h-6 mr-2" />
