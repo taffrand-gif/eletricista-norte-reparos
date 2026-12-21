@@ -2834,16 +2834,8 @@
      "text": "Eletricista em Lamas De Cavalo"
     },
     {
-     "href": "/eletricista-lixa",
-     "text": "Eletricista em Lixa"
-    },
-    {
      "href": "/eletricista-macedinho",
      "text": "Eletricista em Macedinho"
-    },
-    {
-     "href": "/eletricista-marco-de-canaveses",
-     "text": "Eletricista em Marco de Canaveses"
     },
     {
      "href": "/eletricista-padua-freixo",
@@ -2868,10 +2860,6 @@
     {
      "href": "/eletricista-vale-de-madeira",
      "text": "Eletricista em Vale De Madeira"
-    },
-    {
-     "href": "/eletricista-vide-entre-vinhas",
-     "text": "Eletricista em Vide Entre Vinhas"
     },
     {
      "href": "/eletricista-vila-nova-da-rainha",
@@ -2900,10 +2888,6 @@
     {
      "href": "/iluminacao-favaios",
      "text": "Iluminação LED em Favaios"
-    },
-    {
-     "href": "/eletricista-iluminacao-led-marco-de-canaveses",
-     "text": "Iluminação LED em Marco de Canaveses"
     },
     {
      "href": "/iluminacao",
@@ -2980,10 +2964,6 @@
     {
      "href": "/quadro-eletrico-lalim",
      "text": "Quadro Elétrico em Lalim"
-    },
-    {
-     "href": "/eletricista-quadro-eletrico-marco-de-canaveses",
-     "text": "Quadro Elétrico em Marco de Canaveses"
     },
     {
      "href": "/quadro-eletrico-mondim-da-beira",
@@ -3072,6 +3052,6 @@
    ]
   }
  ],
- "count": 699,
+ "count": 694,
  "sans_ancre": []
 }
