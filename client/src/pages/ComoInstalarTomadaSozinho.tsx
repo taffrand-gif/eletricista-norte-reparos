@@ -226,7 +226,7 @@ export default function ComoInstalarTomadaSozinho() {
  <p className="text-gray-600 mb-4">
  ✅ Preço: 40-80€ (instalação simples)<br />
  ✅ Inclui: deslocação, material, diagnóstico elétrico<br />
- ✅ Garantia: 2 anos<br />
+ ✅ Garantia do fabricante nos equipamentos e peças<br />
  ✅ Legal e seguro
  </p>
  <a
