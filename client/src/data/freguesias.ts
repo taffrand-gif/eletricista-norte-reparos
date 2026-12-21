@@ -788,6 +788,7 @@ export const CONCELHOS_FREGUESIAS: ConcelhoFreguesias[] = [
     slug: "mesao-frio",
     page: "/eletricista-mesao-frio",
     freguesias: [
+      { name: "Barqueiros", page: "/eletricista-barqueiros" },
       { name: "Cidadelhe", page: "/eletricista-cidadelhe" },
       { name: "Mesão Frio (Santo André)", page: null },
       { name: "Oliveira", page: null },
@@ -972,6 +973,7 @@ export const CONCELHOS_FREGUESIAS: ConcelhoFreguesias[] = [
     freguesias: [
       { name: "Maceira", page: null },
       { name: "Muxagata", page: "/eletricista-muxagata" },
+      { name: "Queiriz", page: "/eletricista-queiriz" },
       { name: "União das freguesias de Cortiçô e Vila Chã", page: null },
       { name: "União das freguesias de Sobral Pichorro e Fuinhas", page: null },
     ],

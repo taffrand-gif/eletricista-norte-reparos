@@ -1,6 +1,6 @@
 {
   "site": "ENR",
-  "reason": "confirmed out-of-coverage or Spain; Vila Nova da Rainha explicitly authorized for deletion | 2026-12-01 GO Filipe : 44 pages FAQ fosse supprimées (410, 0 clic GSC 90 j). | 2026-12-01 GO Filipe : Andavias (Zamora), Baltar (147,5 km) et La Pena (Salamanca) supprimees (410). | 2026-12-01 GO Filipe : 42 pages melhores-* supprimees (410), 41 deplacees de sitemap_only vers paths. | 2026-12-01 GO Filipe : 5 pages Tavira (619 km, forfaits 110/250/400 EUR, deslocacao 40 EUR) supprimees (410). | 2026-12-01 correction audit zones : 44 concelhos dans la zone (calcul complet Overpass/Nominatim/OSRM). Seules 6 pages restent hors zone : borba-de-godim (Felgueiras 137,1), colo-de-pito/mezio/monteiras (Castro Daire 136,5), baldos (Moimenta da Beira 137,8), vila-garcia (freguesia sud de Guarda 143,8). Les 33 pages d Amarante/Trancoso/Aguiar da Beira/Fornos de Algodres sont restaurees et re-etiquetees au bon concelho ; detail RAPPORT-ZONES-ENR.md. | 2026-12-02 GO Filipe : purge Espagne (24 pages : vern, pruoba, fariza, san pedro de la silba, monterrei, vilardevos, truchas, pedralba, samir, cerezal, la vidola, perena, ferreruela, o rios, ombra, andavas) supprimees (410). | 2026-12-21 lot géo hors zone (Filipe : vérifier qu aucune page ne mentionne de localité hors périmètre) : pages > 130 km par la route (Lixa, Marco de Canaveses, Fornos de Algodres, Guarda, Baião) et Vale da Mula / Vide entre Vinhas / Vila Boa do Mondego passées en noindex et retirées des sitemaps, fichiers conservés. | 2026-12-21 lot géo 2 : Casal do Monte (Fornos de Algodres, 136,6 km), Santo Isidoro (Espagne ou Marco de Canaveses), Quinta de Santa Maria et Senhora da Penha de França (localité invérifiable) passées en noindex et retirées des sitemaps, fichiers conservés. | 2026-12-21 GO Filipe : /distritos/guarda claimed the whole Guarda district (Guarda city 135.9 km by road): noindex + sitemap removal. | 2026-12-21 GO Filipe (« supprime les pages hors zone en 410 ») : 8 pages Espagne supprimées (410) : Fonfría, Gallegos del Río, Pías (2 slugs), Randín, Riofrío de Aliste, Viñas (Zamora/Ourense), Vilvestre (Salamanca, étiquetée à tort Freixo de Espada à Cinta).",
+  "reason": "confirmed out-of-coverage or Spain; Vila Nova da Rainha explicitly authorized for deletion | 2026-12-01 GO Filipe : 44 pages FAQ fosse supprimées (410, 0 clic GSC 90 j). | 2026-12-01 GO Filipe : Andavias (Zamora), Baltar (147,5 km) et La Pena (Salamanca) supprimees (410). | 2026-12-01 GO Filipe : 42 pages melhores-* supprimees (410), 41 deplacees de sitemap_only vers paths. | 2026-12-01 GO Filipe : 5 pages Tavira (619 km, forfaits 110/250/400 EUR, deslocacao 40 EUR) supprimees (410). | 2026-12-01 correction audit zones : 44 concelhos dans la zone (calcul complet Overpass/Nominatim/OSRM). Seules 6 pages restent hors zone : borba-de-godim (Felgueiras 137,1), colo-de-pito/mezio/monteiras (Castro Daire 136,5), baldos (Moimenta da Beira 137,8), vila-garcia (freguesia sud de Guarda 143,8). Les 33 pages d Amarante/Trancoso/Aguiar da Beira/Fornos de Algodres sont restaurees et re-etiquetees au bon concelho ; detail RAPPORT-ZONES-ENR.md. | 2026-12-02 GO Filipe : purge Espagne (24 pages : vern, pruoba, fariza, san pedro de la silba, monterrei, vilardevos, truchas, pedralba, samir, cerezal, la vidola, perena, ferreruela, o rios, ombra, andavas) supprimees (410). | 2026-12-21 lot géo hors zone (Filipe : vérifier qu aucune page ne mentionne de localité hors périmètre) : pages > 130 km par la route (Lixa, Marco de Canaveses, Fornos de Algodres, Guarda, Baião) et Vale da Mula / Vide entre Vinhas / Vila Boa do Mondego passées en noindex et retirées des sitemaps, fichiers conservés. | 2026-12-21 lot géo 2 : Casal do Monte (Fornos de Algodres, 136,6 km), Santo Isidoro (Espagne ou Marco de Canaveses), Quinta de Santa Maria et Senhora da Penha de França (localité invérifiable) passées en noindex et retirées des sitemaps, fichiers conservés. | 2026-12-21 GO Filipe : /distritos/guarda claimed the whole Guarda district (Guarda city 135.9 km by road): noindex + sitemap removal. | 2026-12-21 GO Filipe (« supprime les pages hors zone en 410 ») : 8 pages Espagne supprimées (410) : Fonfría, Gallegos del Río, Pías (2 slugs), Randín, Riofrío de Aliste, Viñas (Zamora/Ourense), Vilvestre (Salamanca, étiquetée à tort Freixo de Espada à Cinta). | 2026-12-21 GO Filipe : Barqueiros (113,4 km), Queiriz (121,6 km) et Vide entre Vinhas (129,1 km), mesurés par TomTom MCP, sont dans la zone : réindexés et remis dans les sitemaps.",
   "excluded": [
     "Chaves",
     "Valpaos",
@@ -208,7 +208,6 @@
     "client/public/eletricista-marco-de-canaveses.html",
     "client/public/eletricista-quadro-eletrico-lixa.html",
     "client/public/eletricista-quadro-eletrico-marco-de-canaveses.html",
-    "client/public/eletricista-queiriz.html",
     "client/public/eletricista-quinta-de-santa-maria.html",
     "client/public/eletricista-santa-cruz-do-douro.html",
     "client/public/eletricista-santo-isidoro.html",
@@ -220,15 +219,13 @@
     "client/public/eletricista-urgente-marco-de-canaveses.html",
     "client/public/eletricista-valadares.html",
     "client/public/eletricista-vale-da-mula.html",
-    "client/public/eletricista-vide-entre-vinhas.html",
     "client/public/eletricista-vila-boa-do-mondego.html",
     "client/public/melhor-avaria-moimenta-da-beira.html",
     "client/public/melhor-certificacao-dgeg-moimenta-da-beira.html",
     "client/public/melhor-iluminacao-led-moimenta-da-beira.html",
     "client/public/melhor-quadro-eletrico-moimenta-da-beira.html",
     "client/public/perguntas-frequentes-eletricista-moimenta-da-beira.html",
-    "client/public/distritos/guarda.html",
-    "client/public/eletricista-barqueiros.html"
+    "client/public/distritos/guarda.html"
   ],
   "sitemap_only_note": "Files kept with noindex. The declared URLs are removed from the targeted client/public sitemaps; IndexNow and public/sitemap.xml are explicit kept surfaces. Declared for scripts/check-sitemap-drift.mjs; no change of scope.",
   "sitemap_only_kept_in": [
