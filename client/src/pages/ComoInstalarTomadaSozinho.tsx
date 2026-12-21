@@ -96,7 +96,7 @@ export default function ComoInstalarTomadaSozinho() {
  "Testa tomada com equipamento profissional",
  "Emite Orçamento por escrito (obrigatório)",
  "Garante conformidade com normas portuguesas",
- "Dá garantia do trabalho (2 anos)"
+ "Indica a garantia do fabricante nos equipamentos e peças"
  ];
  return (
  <>

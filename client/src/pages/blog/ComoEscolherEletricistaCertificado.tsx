@@ -35,7 +35,7 @@ const ComoEscolherEletricistaCertificado: React.FC = () => {
  {"@type": "HowToStep", "name": "Peça referências e avaliações", "text": "Solicite contactos de clientes anteriores. Pesquise avaliações no Google Maps e em plataformas como Fixando ou Zaask."},
  {"@type": "HowToStep", "name": "Solicite orçamento detalhado por escrito", "text": "Um profissional sério dá orçamento escrito com descrição dos trabalhos, materiais incluídos, mão de obra e prazo. Recuse orçamentos verbais."},
  {"@type": "HowToStep", "name": "Confirme seguro de responsabilidade civil", "text": "Peça comprovativo do seguro de responsabilidade civil. Este seguro cobre danos causados durante a obra."},
- {"@type": "HowToStep", "name": "Verifique o prazo e condições de garantia", "text": "Exija garantia mínima de 12 meses nos trabalhos. Confirme o que está coberto e o processo para reclamar."},
+ {"@type": "HowToStep", "name": "Verifique o prazo e condições de garantia", "text": "Pergunte o que está coberto antes da intervenção. Nos equipamentos e peças aplica-se a garantia do fabricante."},
  {"@type": "HowToStep", "name": "Compare preços com contexto regional", "text": "Em Trás-os-Montes, a deslocação tem custo (30 € conforme o caso). Preços muito baixos sem deslocação são sinal de alerta."}
  ]
  }) }} />
