@@ -937,6 +937,10 @@
        "text": "Eletricista em Inspeção Elétrica Mesão Frio"
       },
       {
+       "href": "/eletricista-barqueiros",
+       "text": "Eletricista em Barqueiros"
+      },
+      {
        "href": "/eletricista-santa-marinha-do-zezere",
        "text": "Eletricista urgente em Santa Marinha do Zêzere"
       },
@@ -2844,6 +2848,10 @@
      "text": "Eletricista em Vale De Madeira"
     },
     {
+     "href": "/eletricista-queiriz",
+     "text": "Eletricista em Queiriz"
+    },
+    {
      "href": "/eletricista-vide-entre-vinhas",
      "text": "Eletricista em Vide Entre Vinhas"
     },
@@ -3038,6 +3046,6 @@
    ]
   }
  ],
- "count": 692,
+ "count": 694,
  "sans_ancre": []
 }
