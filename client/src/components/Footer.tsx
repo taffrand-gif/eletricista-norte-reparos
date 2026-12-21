@@ -29,7 +29,7 @@ function Footer() {
  {config.company.shortDescription}
  </p>
  <p className="text-gray-100 text-sm mb-4">
- Cobertura em toda a região de {config.company.coverage}.
+ Cobertura em {config.company.coverage}.
  </p>
  <p className="text-white text-sm font-bold italic border-l-2 border-white pl-3">
  "Orgulho Transmontano. Aqui para servir o Norte."
