@@ -637,16 +637,6 @@
      ]
     },
     {
-     "name": "Guarda",
-     "slug": "guarda",
-     "links": [
-      {
-       "href": "/distritos/guarda",
-       "text": "Eletricista no Distrito de Guarda"
-      }
-     ]
-    },
-    {
      "name": "Mêda",
      "slug": "meda",
      "links": [
@@ -3044,6 +3034,6 @@
    ]
   }
  ],
- "count": 692,
+ "count": 691,
  "sans_ancre": []
 }
