@@ -2846,14 +2846,6 @@
      "text": "Eletricista em Roriz"
     },
     {
-     "href": "/eletricista-santo-isidoro",
-     "text": "Eletricista em Santo Isidoro"
-    },
-    {
-     "href": "/eletricista-senhora-da-penha-de-franca",
-     "text": "Eletricista em Senhora da Penha de França"
-    },
-    {
      "href": "/eletricista-sobreda",
      "text": "Eletricista em Sobreda"
     },
@@ -3052,6 +3044,6 @@
    ]
   }
  ],
- "count": 694,
+ "count": 692,
  "sans_ancre": []
 }
