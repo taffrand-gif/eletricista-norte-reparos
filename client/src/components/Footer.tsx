@@ -63,8 +63,8 @@ function Footer() {
  <h4 className="text-lg font-black mb-4">Blog</h4>
  <ul className="space-y-2 text-sm">
  <li><a href="/blog/como-escolher-eletricista-certificado" className="text-gray-200 hover:text-white transition-colors">Como Escolher Eletricista</a></li>
- <li><a href="/blog/quadro-eletrico-disjuntores-disparar" className="text-gray-200 hover:text-white transition-colors">Disjuntores Disparam</a></li>
- <li><a href="/blog/certificacao-obrigatoria" className="text-gray-200 hover:text-white transition-colors">diagnóstico elétrico</a></li>
+ <li><a href="/blog/disjuntor-dispara-sempre-causas-solucoes" className="text-gray-200 hover:text-white transition-colors">Disjuntores Disparam</a></li>
+ <li><a href="/termografia-eletrica" className="text-gray-200 hover:text-white transition-colors">Diagnóstico térmico elétrico</a></li>
  <li><a href="/blog" className="text-gray-200 hover:text-white transition-colors font-semibold">Ver todos →</a></li>
  </ul>
  </div>
