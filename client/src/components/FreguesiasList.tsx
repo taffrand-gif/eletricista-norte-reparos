@@ -19,7 +19,7 @@ export default function FreguesiasList({ concelho }: Props) {
           </h2>
         </div>
         <p className="text-gray-700 mb-6 max-w-3xl">
-          A Norte Reparos cobre o concelho de {concelho} e as suas {data.freguesias.length} freguesias.
+          A Norte Reparos cobre {data.freguesias.length} freguesias do concelho de {concelho}.
           A disponibilidade é confirmada conforme a localização e a situação operacional.
           Quando existe uma página dedicada à freguesia, o nome abre essa página.
         </p>
