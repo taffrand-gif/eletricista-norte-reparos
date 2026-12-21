@@ -5,7 +5,22 @@
   "installCommand": "npm install --legacy-peer-deps",
   "framework": "vite",
   "redirects": [
-    {
+        {"source": "/eletricista-fonfra", "statusCode": 410, "destination": "/"},
+    {"source": "/eletricista-fonfra.html", "statusCode": 410, "destination": "/"},
+    {"source": "/eletricista-gallegos-del-ro.html", "statusCode": 410, "destination": "/"},
+    {"source": "/eletricista-pas", "statusCode": 410, "destination": "/"},
+    {"source": "/eletricista-pas.html", "statusCode": 410, "destination": "/"},
+    {"source": "/eletricista-pias", "statusCode": 410, "destination": "/"},
+    {"source": "/eletricista-pias.html", "statusCode": 410, "destination": "/"},
+    {"source": "/eletricista-randn", "statusCode": 410, "destination": "/"},
+    {"source": "/eletricista-randn.html", "statusCode": 410, "destination": "/"},
+    {"source": "/eletricista-riofro-de-aliste", "statusCode": 410, "destination": "/"},
+    {"source": "/eletricista-riofro-de-aliste.html", "statusCode": 410, "destination": "/"},
+    {"source": "/eletricista-vias", "statusCode": 410, "destination": "/"},
+    {"source": "/eletricista-vias.html", "statusCode": 410, "destination": "/"},
+    {"source": "/eletricista-vilvestre", "statusCode": 410, "destination": "/"},
+    {"source": "/eletricista-vilvestre.html", "statusCode": 410, "destination": "/"},
+{
       "source": "/faq-eletricista-boticas",
       "destination": "/eletricista-boticas",
       "statusCode": 301
