@@ -28,6 +28,7 @@ EXACT = {
   (r',\{"@type":"Question","name":"(?:Instalam painéis solares em Vila Real\?|Quantos painéis solares preciso para a minha casa\?|Quanto custa a parte elétrica da instalação solar\?)","acceptedAnswer":\{"@type":"Answer","text":"[^"]*"\}\}', ""),
  ],
  "client/public/blog/net-metering-portugal.html": [
+  (r'<head>\n(?!<meta name="robots" content="noindex, follow">)', '<head>\n<meta name="robots" content="noindex, follow">\n'),
   (r'<div class="cta-box"><h3>☀️ Quer painéis solares\?</h3>.*?</div>', ""),
  ],
  "client/public/blog/como-poupar-energia-eletrica.html": [
