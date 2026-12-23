@@ -1,7 +1,6 @@
 https://eletricista-norte-reparos.pt/
 https://eletricista-norte-reparos.pt/4-documentos-instalacao-eletrica-quem-emite-quem-recebe
 https://eletricista-norte-reparos.pt/5-sinais-instalacao-eletrica-perigosa
-https://eletricista-norte-reparos.pt/alarme-boticas
 https://eletricista-norte-reparos.pt/aquecimento-eletrico-mogadouro
 https://eletricista-norte-reparos.pt/aumento-de-potencia
 https://eletricista-norte-reparos.pt/blog
@@ -36,8 +35,6 @@ https://eletricista-norte-reparos.pt/blog/como-escolher-disjuntor-certo
 https://eletricista-norte-reparos.pt/blog/como-escolher-domotica-casa
 https://eletricista-norte-reparos.pt/blog/como-escolher-eletricista-certificado
 https://eletricista-norte-reparos.pt/blog/como-identificar-circuitos-casa
-https://eletricista-norte-reparos.pt/blog/como-instalar-alarme-casa
-https://eletricista-norte-reparos.pt/blog/como-instalar-alarme-casa-completo
 https://eletricista-norte-reparos.pt/blog/como-instalar-aquecedor-toalhas-eletrico
 https://eletricista-norte-reparos.pt/blog/como-instalar-camera-vigilancia
 https://eletricista-norte-reparos.pt/blog/como-instalar-campainha-sem-fios
@@ -61,7 +58,6 @@ https://eletricista-norte-reparos.pt/blog/como-instalar-projetor-exterior
 https://eletricista-norte-reparos.pt/blog/como-instalar-quadro-eletrico-garagem
 https://eletricista-norte-reparos.pt/blog/como-instalar-regulador-intensidade-luz
 https://eletricista-norte-reparos.pt/blog/como-instalar-relogio-programador
-https://eletricista-norte-reparos.pt/blog/como-instalar-sensor-de-alarme
 https://eletricista-norte-reparos.pt/blog/como-instalar-sensor-movimento
 https://eletricista-norte-reparos.pt/blog/como-instalar-sensor-movimento-guia
 https://eletricista-norte-reparos.pt/blog/como-instalar-sistema-videovigilancia
@@ -136,15 +132,6 @@ https://eletricista-norte-reparos.pt/blog/guia-falha-energia
 https://eletricista-norte-reparos.pt/blog/humidade-instalacao-eletrica
 https://eletricista-norte-reparos.pt/blog/iluminacao-direta-vs-indireta
 https://eletricista-norte-reparos.pt/blog/iluminacao-led-vantagens-poupanca
-https://eletricista-norte-reparos.pt/blog/instalacao-alarme-boticas
-https://eletricista-norte-reparos.pt/blog/instalacao-alarme-macedo-cavaleiros
-https://eletricista-norte-reparos.pt/blog/instalacao-alarme-mesao-frio
-https://eletricista-norte-reparos.pt/blog/instalacao-alarme-miranda-douro
-https://eletricista-norte-reparos.pt/blog/instalacao-alarme-mondim-basto
-https://eletricista-norte-reparos.pt/blog/instalacao-alarme-monforte-rio-livre
-https://eletricista-norte-reparos.pt/blog/instalacao-alarme-murca
-https://eletricista-norte-reparos.pt/blog/instalacao-alarme-ribeira-pena
-https://eletricista-norte-reparos.pt/blog/instalacao-alarme-sabrosa
 https://eletricista-norte-reparos.pt/blog/instalacao-eletrica-casa-antiga
 https://eletricista-norte-reparos.pt/blog/instalacao-eletrica-casa-antiga-renovacao
 https://eletricista-norte-reparos.pt/blog/instalacao-eletrica-casa-nova-guia
@@ -185,7 +172,6 @@ https://eletricista-norte-reparos.pt/blog/luzes-piscam-em-casa-causas
 https://eletricista-norte-reparos.pt/blog/manutencao-preventiva-eletrica-guia
 https://eletricista-norte-reparos.pt/blog/maquina-lavar-choque-eletrico-causa
 https://eletricista-norte-reparos.pt/blog/monofasico-vs-trifasico
-https://eletricista-norte-reparos.pt/blog/net-metering-portugal
 https://eletricista-norte-reparos.pt/blog/normas-seguranca-eletrica-2026
 https://eletricista-norte-reparos.pt/blog/perigos-instalacao-eletrica-antiga
 https://eletricista-norte-reparos.pt/blog/piquete-eletricista-urgente-24h
@@ -218,8 +204,6 @@ https://eletricista-norte-reparos.pt/blog/quanto-custa-aumentar-potencia
 https://eletricista-norte-reparos.pt/blog/quanto-custa-certificacao-eletrica
 https://eletricista-norte-reparos.pt/blog/quanto-custa-iluminacao-jardim
 https://eletricista-norte-reparos.pt/blog/quanto-custa-instalacao-eletrica-completa
-https://eletricista-norte-reparos.pt/blog/quanto-custa-instalar-alarme
-https://eletricista-norte-reparos.pt/blog/quanto-custa-instalar-alarme-casa
 https://eletricista-norte-reparos.pt/blog/quanto-custa-instalar-domotica
 https://eletricista-norte-reparos.pt/blog/quanto-custa-instalar-estores-eletricos
 https://eletricista-norte-reparos.pt/blog/quanto-custa-instalar-gerador

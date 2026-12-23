@@ -152,7 +152,7 @@ export default function InstalacaoEletrica() {
  </li>
  <li className="flex items-center gap-3">
  <span className="text-amber-500 text-xl">🏠</span>
- <span><strong>Sistemas especiais:</strong> Videoporteiro, alarme, domótica básica</span>
+ <span><strong>Sistemas especiais:</strong> Videoporteiro, domótica básica</span>
  </li>
  <li className="flex items-center gap-3">
  <span className="text-amber-500 text-xl">🔧</span>

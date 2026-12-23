@@ -841,10 +841,6 @@
        "text": "Faq Eletricista Boticas"
       },
       {
-       "href": "/alarme-boticas",
-       "text": "Instalação de Alarme em Boticas"
-      },
-      {
        "href": "/problemas-comuns-eletricidade-boticas",
        "text": "Problemas Elétricos Comuns em Boticas"
       },
@@ -1802,14 +1798,6 @@
      "text": "Quanto Custa Iluminação LED Completa"
     },
     {
-     "href": "/blog/quanto-custa-instalar-alarme",
-     "text": "Quanto Custa Instalar Alarme"
-    },
-    {
-     "href": "/blog/quanto-custa-instalar-alarme-casa",
-     "text": "Quanto Custa Instalar Alarme Casa"
-    },
-    {
      "href": "/blog/quanto-custa-instalar-domotica",
      "text": "Quanto Custa Instalar Domótica"
     },
@@ -2047,14 +2035,6 @@
      "text": "Como Identificar Circuitos Casa"
     },
     {
-     "href": "/blog/como-instalar-alarme-casa-completo",
-     "text": "Como Instalar Alarme Casa Completo"
-    },
-    {
-     "href": "/blog/como-instalar-alarme-casa",
-     "text": "Como Instalar Alarme em Casa"
-    },
-    {
      "href": "/blog/como-instalar-aquecedor-toalhas-eletrico",
      "text": "Como Instalar Aquecedor de Toalhas"
     },
@@ -2141,10 +2121,6 @@
     {
      "href": "/blog/como-instalar-sensor-movimento-guia",
      "text": "Como Instalar Sensor Movimento Guia"
-    },
-    {
-     "href": "/blog/como-instalar-sensor-de-alarme",
-     "text": "Como Instalar Sensor de Alarme em Portugal — PIR, Magnético e Sirene PT-PT (Guia 2026)"
     },
     {
      "href": "/blog/como-instalar-sensor-movimento",
@@ -2397,42 +2373,6 @@
     {
      "href": "/blog/instalacao-videoporteiro-santa-marta-penaguiao",
      "text": "Instalação Videoporteiro em Santa Marta de Penaguião"
-    },
-    {
-     "href": "/blog/instalacao-alarme-boticas",
-     "text": "Instalação de Alarme em Boticas"
-    },
-    {
-     "href": "/blog/instalacao-alarme-macedo-cavaleiros",
-     "text": "Instalação de Alarme em Macedo de Cavaleiros"
-    },
-    {
-     "href": "/blog/instalacao-alarme-mesao-frio",
-     "text": "Instalação de Alarme em Mesão Frio"
-    },
-    {
-     "href": "/blog/instalacao-alarme-miranda-douro",
-     "text": "Instalação de Alarme em Miranda do Douro"
-    },
-    {
-     "href": "/blog/instalacao-alarme-mondim-basto",
-     "text": "Instalação de Alarme em Mondim de Basto"
-    },
-    {
-     "href": "/blog/instalacao-alarme-monforte-rio-livre",
-     "text": "Instalação de Alarme em Monforte de Rio Livre"
-    },
-    {
-     "href": "/blog/instalacao-alarme-murca",
-     "text": "Instalação de Alarme em Murça"
-    },
-    {
-     "href": "/blog/instalacao-alarme-ribeira-pena",
-     "text": "Instalação de Alarme em Ribeira de Pena"
-    },
-    {
-     "href": "/blog/instalacao-alarme-sabrosa",
-     "text": "Instalação de Alarme em Sabrosa"
     },
     {
      "href": "/blog/instalacao-led-carrazeda-ansiaes",
@@ -3046,6 +2986,6 @@
    ]
   }
  ],
- "count": 694,
+ "count": 679,
  "sans_ancre": []
 }
