@@ -5,6 +5,170 @@
   "installCommand": "npm install --legacy-peer-deps",
   "framework": "vite",
   "redirects": [
+    {"source": "/alarme-alfandega-da-fe", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-alfandega-da-fe.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-algoso", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-algoso.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-armamar", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-armamar.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-boticas", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-boticas.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-braganca", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-braganca.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-carrazeda-de-ansiaes", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-carrazeda-de-ansiaes.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-chaves", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-chaves.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-duas-igrejas", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-duas-igrejas.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-freixo-de-espada-a-cinta", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-freixo-de-espada-a-cinta.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-lagoaca", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-lagoaca.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-macedo-de-cavaleiros", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-macedo-de-cavaleiros.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-mesao-frio", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-mesao-frio.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-miranda-do-douro", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-miranda-do-douro.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-mirandela", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-mirandela.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-mogadouro", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-mogadouro.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-moncorvo", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-moncorvo.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-mondim-de-basto", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-mondim-de-basto.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-monforte-de-rio-livre", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-monforte-de-rio-livre.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-montalegre", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-montalegre.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-murca", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-murca.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-penedono", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-penedono.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-rebordelo", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-rebordelo.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-ribeira-de-pena", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-ribeira-de-pena.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-santa-marta-penaguiao", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-santa-marta-penaguiao.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-sendim", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-sendim.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-sernancelhe", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-sernancelhe.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-tabuaco", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-tabuaco.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-torre-de-moncorvo", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-torre-de-moncorvo.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-valpacos", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-valpacos.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-vila-flor", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-vila-flor.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-vila-pouca-de-aguiar", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-vila-pouca-de-aguiar.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-vila-real", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-vila-real.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-vimioso", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-vimioso.html", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-vinhais", "statusCode": 410, "destination": "/"},
+    {"source": "/alarme-vinhais.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/como-escolher-alarme-casa", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/como-escolher-alarme-casa.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/como-instalar-alarme-casa-completo", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/como-instalar-alarme-casa-completo.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/como-instalar-alarme-casa", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/como-instalar-alarme-casa.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/como-instalar-sensor-de-alarme", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/como-instalar-sensor-de-alarme.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-alfandega-fe", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-alfandega-fe.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-algoso", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-algoso.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-alijo", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-alijo.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-armamar", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-armamar.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-boticas", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-boticas.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-braganca", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-braganca.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-carrazeda-ansiaes", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-carrazeda-ansiaes.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-chaves", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-chaves.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-duas-igrejas", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-duas-igrejas.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-figueira-castelo-rodrigo", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-figueira-castelo-rodrigo.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-foz-coa", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-foz-coa.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-freixo-espada-cinta", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-freixo-espada-cinta.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-lagoaca", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-lagoaca.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-lamego", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-lamego.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-macedo-cavaleiros", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-macedo-cavaleiros.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-meda", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-meda.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-mesao-frio", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-mesao-frio.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-miranda-douro", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-miranda-douro.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-mirandela", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-mirandela.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-mogadouro", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-mogadouro.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-moncorvo", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-moncorvo.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-mondim-basto", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-mondim-basto.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-monforte-rio-livre", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-monforte-rio-livre.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-montalegre", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-montalegre.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-murca", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-murca.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-penedono", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-penedono.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-rebordelo", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-rebordelo.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-regua", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-regua.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-ribeira-pena", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-ribeira-pena.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-sabrosa", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-sabrosa.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-santa-marta-penaguiao", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-santa-marta-penaguiao.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-sao-joao-pesqueira", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-sao-joao-pesqueira.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-sendim", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-sendim.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-sernancelhe", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-sernancelhe.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-tabuaco", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-tabuaco.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-torre-moncorvo", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-torre-moncorvo.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-valpacos", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-valpacos.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-vila-flor", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-vila-flor.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-vila-pouca-aguiar", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-vila-pouca-aguiar.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-vila-real", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-vila-real.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-vimioso", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-vimioso.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-vinhais", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/instalacao-alarme-vinhais.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/quanto-custa-instalar-alarme-casa", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/quanto-custa-instalar-alarme-casa.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/quanto-custa-instalar-alarme", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/quanto-custa-instalar-alarme.html", "statusCode": 410, "destination": "/"},
         {"source": "/eletricista-fonfra", "statusCode": 410, "destination": "/"},
     {"source": "/eletricista-fonfra.html", "statusCode": 410, "destination": "/"},
     {"source": "/eletricista-gallegos-del-ro.html", "statusCode": 410, "destination": "/"},
@@ -4829,10 +4993,6 @@
       "destination": "/ar-condicionado-:city.html"
     },
     {
-      "source": "/alarme-:city",
-      "destination": "/alarme-:city.html"
-    },
-    {
       "source": "/quadros-eletricos-:city",
       "destination": "/quadros-eletricos-:city.html"
     },
@@ -4922,42 +5082,6 @@
         {
           "key": "X-Robots-Tag",
           "value": "noindex, follow"
-        }
-      ]
-    },
-    {
-      "source": "/alarme-armamar",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
-      "source": "/alarme-penedono",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
-      "source": "/alarme-sernancelhe",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
-      "source": "/alarme-tabuaco",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
         }
       ]
     },
@@ -5125,42 +5249,6 @@
     },
     {
       "source": "/blog/escolher-eletricista-certificado-penedono",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
-      "source": "/blog/instalacao-alarme-armamar",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
-      "source": "/blog/instalacao-alarme-penedono",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
-      "source": "/blog/instalacao-alarme-sernancelhe",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
-    },
-    {
-      "source": "/blog/instalacao-alarme-tabuaco",
       "headers": [
         {
           "key": "X-Robots-Tag",
