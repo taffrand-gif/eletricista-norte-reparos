@@ -269,9 +269,12 @@
     "client/public/blog/cor-fios-eletricos.html",
     "client/public/blog/fase-e-neutro-cores.html",
     "client/public/blog/eletricidade-fio-azul-e-castanho.html",
-    "client/public/blog/qual-a-cor-do-fio-neutro-em-portugal.html"
+    "client/public/blog/qual-a-cor-do-fio-neutro-em-portugal.html",
+    "client/public/blog/como-instalar-interruptor.html",
+    "client/public/blog/como-ligar-interruptor-duplo-simples.html",
+    "client/public/blog/como-instalar-sensor-movimento.html"
   ],
-  "scope_note": "Vila Verde da Raia is Chaves and covered; Vila Nova da Rainha is the Macedo de Cavaleiros locality (~25 km) and covered; both excluded from deletion. 2026-12-24: 4 blog pages \"cores de fios\" merged 301 into /blog/guia-cores-fios-eletricos (Filipe GO « GO fusion 301 ENR »).",
+  "scope_note": "Vila Verde da Raia is Chaves and covered; Vila Nova da Rainha is the Macedo de Cavaleiros locality (~25 km) and covered; both excluded from deletion. 2026-12-24: 4 blog pages \"cores de fios\" merged 301 into /blog/guia-cores-fios-eletricos (Filipe GO « GO fusion 301 ENR »). 2026-12-24: 3 cannibal interruptor/sensor pages 301-merged into their dominant pivot (Filipe « GO merge » ENR cannibales).",
   "sitemap_only_paths": [
     "client/public/case-study-certificacao-dgeg.html",
     "client/public/concelhos/fornos-de-algodres.html",
