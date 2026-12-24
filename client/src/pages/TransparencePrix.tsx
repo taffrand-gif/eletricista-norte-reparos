@@ -120,8 +120,8 @@ export default function TransparencePrix() {
  return (
  <>
  <SEOHead
- title={`Transparência de Preços - Um eletricista profissional de Trás-os-Montes que Publica os Seus Preços | ${config.name}`}
- description="Somos Um eletricista profissional em Trás-os-Montes com preços 100% transparentes publicados online. Veja todos os nossos preços, sem surpresas, sem letra pequena. serviços elétricos com mão de obra e deslocação segundo a grelha horária oficial. Garantia satisfeito ."
+ title={`Preços do Eletricista em Trás-os-Montes | ${config.name}`}
+ description="Preços publicados: 70 €/h em dias úteis (9h–18h), 100 €/h fora desse horário, fins de semana e feriados. Deslocação 30 €/50 €. Orçamento por escrito."
  />
  <Header />
  <main>
@@ -137,13 +137,13 @@ export default function TransparencePrix() {
  🏆 TRANSPARÊNCIA TOTAL
  </div>
  <h1 className="text-5xl md:text-6xl font-black mb-6 leading-tight">
- O <span className="text-[var(--site-primary)]">ÚNICO</span> Eletricista de<br />
- Trás-os-Montes que<br />
- Publica os Seus Preços
+ Preços <span className="text-[var(--site-primary)]">Públicos</span> do Eletricista de<br />
+ Trás-os-Montes, Publicados<br />
+ Online
  </h1>
  <p className="text-xl md:text-2xl text-gray-300 mb-8 leading-relaxed">
- Enquanto a concorrência esconde os preços e dá "surpresas" na fatura,<br />
- nós publicamos TUDO online. Sem letra pequena. Sem truques.
+ Preços de mão de obra e deslocação à vista antes de ligar,<br />
+ publicados online. Sem letra pequena. Sem surpresas na fatura.
  </p>
  <div className="flex flex-wrap justify-center gap-4 mb-12">
  <div className="flex items-center gap-2 bg-white/10 px-6 py-3 rounded-lg backdrop-blur-sm">
