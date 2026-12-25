@@ -48,11 +48,11 @@ function listHtml(dir) {
 }
 
 // Normalisation SEO des pages prérendues (lot audit 2026-12-01) : un seul
-// <title> ≤ 65 car., une description ≤ 165 car. Titre = dernière balise
+// <title> ≤ 65 car., une description ≤ 160 car. Titre = dernière balise
 // (celle du composant de route) ; la description existante est conservée
 // et tronquée aux limites de mot, jamais réinventée.
 function normalizeSeoHead(html) {
-  const titleRe = /<title[^>]*>([\s\S]*?)<\/title>/gi;
+  const titleRe = /<title(?=[\s/>])[^>]*>([\s\S]*?)<\/title(?=[\s/>])[^>]*>/gi;
   const found = [];
   let m;
   while ((m = titleRe.exec(html)) !== null) {
@@ -71,31 +71,43 @@ function normalizeSeoHead(html) {
     }
   }
   if (!title) return html;
+  // Keep the final brand intact when cutting a route title; these values come
+  // from 20-BUSINESS-FACTS.json (ENR phone, human phone line 24/7).
+  if (!/Norte Reparos/i.test(title)) {
+    const brand = 'Norte Reparos';
+    title = title.replace(/\s*[|·—–-]+\s*$/, '').trim();
+    if (title.length + brand.length + 3 > 65) {
+      title = title.slice(0, 65 - brand.length - 3).trim().replace(/[\s,|·—–-]+$/, '');
+    }
+    title = `${title} | ${brand}`;
+  }
   for (const f of found) html = html.replace(f.raw, '');
 
-  const descRe = /<meta\s+name="description"\s+content="([^"]*)"/i;
+  const descRe = /<meta\s+name=["']description["']\s+content="([^"]*)"/i;
   const dm = descRe.exec(html);
   let desc = dm ? dm[1].replace(/\s+/g, ' ').trim() : '';
-  if (!desc || desc.length > 165) {
-    if (desc.length > 165) {
-      let cut = desc.slice(0, 165);
+  if (!desc || desc.length < 80 || desc.length > 160) {
+    if (desc.length > 160) {
+      let cut = desc.slice(0, 160);
       const sp = cut.lastIndexOf(' ');
       if (sp > 100) cut = cut.slice(0, sp);
       desc = cut.replace(/[\s.,;:—–-]+$/, '') + '.';
-    } else {
-      desc = `${title}. Instalação, quadros elétricos, avarias e certificação em Trás-os-Montes. Orçamento por escrito.`;
-      if (desc.length > 165) {
-        let cut = desc.slice(0, 165);
-        const sp = cut.lastIndexOf(' ');
-        if (sp > 100) cut = cut.slice(0, sp);
-        desc = cut.replace(/[\s.,;:—–-]+$/, '') + '.';
+    }
+    if (desc.length < 80) {
+      const fallback = 'Eletricista em Trás-os-Montes: instalação, quadros, avarias e iluminação. Orçamento por escrito. 932 321 892.';
+      desc = desc.replace(/[\s.,;:—–-]+$/, '') + (desc ? '. ' : '') + fallback;
+      if (desc.length > 160) {
+        const service = desc.slice(0, desc.indexOf('. ') + 1);
+        const tail = 'Orçamento por escrito. 932 321 892.';
+        desc = service + tail;
+        if (desc.length > 160) desc = `${service.trim()} ${tail}`.slice(0, 160).trim();
       }
     }
     const tag = `<meta name="description" content="${desc.replace(/"/g, '&quot;')}">`;
     if (dm) html = html.replace(dm[0], tag);
     else html = html.replace(/<\/head>/i, `${tag}\n</head>`);
   }
-  return html.replace(/<\/head>/i, `<title>${title}</title>\n</head>`);
+  return html.replace(/<\/head>/i, `<title>${title.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')}</title>\n</head>`);
 }
 
 function syncPrerenderAssetRefs() {

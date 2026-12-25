@@ -99,8 +99,8 @@ function extractJsonLdScripts(helmetBlock) {
 }
 
 function extractTitle(helmetBlock) {
-  const m = helmetBlock.match(/<title>([\s\S]*?)<\/title>/);
-  return m ? m[1].trim() : 'Guia Norte Reparos';
+ const m = helmetBlock.match(/<title>([\s\S]*?)<\/title>/);
+ return m ? m[1].trim() : 'Guia de Instalações Elétricas | Norte Reparos';
 }
 
 function extractDescription(helmetBlock) {

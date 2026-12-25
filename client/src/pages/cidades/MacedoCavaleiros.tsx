@@ -15,7 +15,7 @@ import FreguesiasList from '@/components/FreguesiasList';
 export default function MacedoCavaleiros() {
  const { config } = useSite();
  useEffect(() => {
- document.title = "⚡ Eletricista Macedo Cavaleiros — Orçamento por Escrito | Fatura com NIF";
+ document.title = "Eletricista em Macedo de Cavaleiros · 24h/7 | Norte Reparos";
 
  let metaDescription = document.querySelector('meta[name="description"]');
  if (!metaDescription) {
