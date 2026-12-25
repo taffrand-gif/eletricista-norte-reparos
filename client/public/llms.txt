@@ -77,6 +77,22 @@ Idioma: português europeu (pt-PT)
 - [Eletricista em Torre de Moncorvo](https://eletricista-norte-reparos.pt/eletricista-torre-de-moncorvo): serviços elétricos e cobertura local em Torre de Moncorvo.
 - [Eletricista em Valpaços](https://eletricista-norte-reparos.pt/eletricista-valpacos): serviços elétricos e cobertura local em Valpaços.
 
+## Perguntas frequentes
+**Quanto custa um eletricista?**
+Em dias úteis, das 9h às 18h, a deslocação custa 30 € e a hora 70 €. À noite, ao fim de semana e nos feriados, 50 € e 100 €. Valores TTC, IVA incluído. Cada hora iniciada é devida.
+**Fazem orçamento antes de começar?**
+Sim, orçamento por escrito antes de qualquer intervenção. Quando é necessária deslocação, a deslocação é devida. Uma estimativa à distância, com descrição e fotografias, é indicativa e não definitiva.
+**O que é a Ficha Eletrotécnica e quanto custa?**
+É o documento de conformidade da instalação elétrica exigido pela Lei n.º 14/2015. Emitimo-la, bem como o Termo de Responsabilidade, a partir de 350 € TTC, sob orçamento conforme o caso.
+**Qual é o limite de execução elétrica da empresa?**
+Execução em Baixa Tensão até 41,4 kVA, por eletricista credenciado pela DGEG (Técnico Responsável de Instalações Elétricas, TRIESP n.º 90062).
+**Trabalham de noite e ao fim de semana?**
+O atendimento telefónico está disponível 24h/24, 7 dias por semana. Para urgências elétricas (sem luz, curto-circuito, quadro a disparar), o domínio dedicado é https://eletricista-urgente.pt/, com a mesma equipa e a mesma grelha de preços.
+**Que garantia têm os equipamentos e que seguro existe?**
+Nos equipamentos e peças aplica-se a garantia do fabricante. Seguro de responsabilidade civil profissional até 50.000 €.
+**Emitem fatura?**
+Sim, fatura com NIF emitida no final de cada trabalho.
+
 ## Recursos técnicos
 
 - [Custo de eletricista](https://eletricista-norte-reparos.pt/quanto-custa-eletricista): referências de preço e fatores que influenciam o orçamento.
