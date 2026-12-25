@@ -1,0 +1,231 @@
+
+> eletricista-norte-reparos@2.0.0 prebuild
+> node scripts/check-city-service-icons.mjs && npm run optimize-images
+
+check-city-service-icons OK (33 fichiers)
+
+> eletricista-norte-reparos@2.0.0 optimize-images
+> node scripts/optimize-images.js
+
+🖼️ Optimisation des images pour staff-seekers
+
+📁 16 images trouvées
+
+Optimisation: background/background-energy.png
+ ✓ 320w → background-energy-320w.webp
+ ✓ 640w → background-energy-640w.webp
+ ✓ 1024w → background-energy-1024w.webp
+ ✓ 1920w → background-energy-1920w.webp
+ ✓ default → background-energy.webp
+Optimisation: background/background-water.png
+ ✓ 320w → background-water-320w.webp
+ ✓ 640w → background-water-640w.webp
+ ✓ 1024w → background-water-1024w.webp
+ ✓ 1920w → background-water-1920w.webp
+ ✓ default → background-water.webp
+Optimisation: hero/hero-electrician-portugal.png
+ ✓ 320w → hero-electrician-portugal-320w.webp
+ ✓ 640w → hero-electrician-portugal-640w.webp
+ ✓ 1024w → hero-electrician-portugal-1024w.webp
+ ✓ 1920w → hero-electrician-portugal-1920w.webp
+ ✓ default → hero-electrician-portugal.webp
+Optimisation: hero/hero-plumber-portugal.png
+ ✓ 320w → hero-plumber-portugal-320w.webp
+ ✓ 640w → hero-plumber-portugal-640w.webp
+ ✓ 1024w → hero-plumber-portugal-1024w.webp
+ ✓ 1920w → hero-plumber-portugal-1920w.webp
+ ✓ default → hero-plumber-portugal.webp
+Optimisation: services/service-aquecimento.png
+ ✓ 320w → service-aquecimento-320w.webp
+ ✓ 640w → service-aquecimento-640w.webp
+ ✓ 1024w → service-aquecimento-1024w.webp
+ ✓ default → service-aquecimento.webp
+Optimisation: services/service-certificacao.png
+ ✓ 320w → service-certificacao-320w.webp
+ ✓ 640w → service-certificacao-640w.webp
+ ✓ 1024w → service-certificacao-1024w.webp
+ ✓ default → service-certificacao.webp
+Optimisation: services/service-desentupimentos.png
+ ✓ 320w → service-desentupimentos-320w.webp
+ ✓ 640w → service-desentupimentos-640w.webp
+ ✓ 1024w → service-desentupimentos-1024w.webp
+ ✓ default → service-desentupimentos.webp
+Optimisation: services/service-iluminacao.png
+ ✓ 320w → service-iluminacao-320w.webp
+ ✓ 640w → service-iluminacao-640w.webp
+ ✓ 1024w → service-iluminacao-1024w.webp
+ ✓ default → service-iluminacao.webp
+Optimisation: services/service-instalacao.png
+ ✓ 320w → service-instalacao-320w.webp
+ ✓ 640w → service-instalacao-640w.webp
+ ✓ 1024w → service-instalacao-1024w.webp
+ ✓ default → service-instalacao.webp
+Optimisation: services/service-quadro-eletrico.png
+ ✓ 320w → service-quadro-eletrico-320w.webp
+ ✓ 640w → service-quadro-eletrico-640w.webp
+ ✓ 1024w → service-quadro-eletrico-1024w.webp
+ ✓ default → service-quadro-eletrico.webp
+Optimisation: services/service-sala-banho.png
+ ✓ 320w → service-sala-banho-320w.webp
+ ✓ 640w → service-sala-banho-640w.webp
+ ✓ 1024w → service-sala-banho-1024w.webp
+ ✓ default → service-sala-banho.webp
+Optimisation: services/service-urgencia.png
+ ✓ 320w → service-urgencia-320w.webp
+ ✓ 640w → service-urgencia-640w.webp
+ ✓ 1024w → service-urgencia-1024w.webp
+ ✓ default → service-urgencia.webp
+Optimisation: team/carlos-electrician.jpg
+ ✓ 320w → carlos-electrician-320w.webp
+ ✓ default → carlos-electrician.webp
+Optimisation: team/miguel-electrician.jpg
+ ✓ 320w → miguel-electrician-320w.webp
+ ✓ default → miguel-electrician.webp
+Optimisation: techno/enr-medicao.jpg
+ ✓ 320w → enr-medicao-320w.webp
+ ✓ 640w → enr-medicao-640w.webp
+ ✓ 1024w → enr-medicao-1024w.webp
+ ✓ default → enr-medicao.webp
+Optimisation: techno/enr-quadro.jpg
+ ✓ 320w → enr-quadro-320w.webp
+ ✓ 640w → enr-quadro-640w.webp
+ ✓ 1024w → enr-quadro-1024w.webp
+ ✓ default → enr-quadro.webp
+
+✅ Optimisation terminée!
+📂 Images optimisées dans: /private/tmp/enr-bc-wt-20261225/client/public/images-optimized
+
+> eletricista-norte-reparos@2.0.0 build
+> vite build
+
+vite v7.3.1 building client environment for production...
+transforming...
+✓ 1806 modules transformed.
+rendering chunks...
+📦 Bundle files: [ 'assets/index-Cz_sa0Cl.css', 'assets/index-S8S3qy0u.js' ]
+✅ CSS preload: assets/index-Cz_sa0Cl.css
+✅ JS preload: assets/index-S8S3qy0u.js
+✅ Preload hints injected
+computing gzip size...
+../dist/public/index.html                                                 12.57 kB │ gzip:   4.19 kB
+../dist/public/assets/index-Cz_sa0Cl.css                                  95.22 kB │ gzip:  16.12 kB
+../dist/public/assets/vendor-radix-forms-BU7-1FYH.js                       0.04 kB │ gzip:   0.06 kB
+../dist/public/assets/check-CLS21hN8.js                                    0.12 kB │ gzip:   0.14 kB
+../dist/public/assets/moon-CKgwnWq4.js                                     0.14 kB │ gzip:   0.14 kB
+../dist/public/assets/circle-x-DxMWf8-3.js                                 0.20 kB │ gzip:   0.18 kB
+../dist/public/assets/circle-alert-B3zxnifr.js                             0.25 kB │ gzip:   0.18 kB
+../dist/public/assets/euro-6pzL4nm2.js                                     0.26 kB │ gzip:   0.20 kB
+../dist/public/assets/zap-BqWfaczW.js                                      0.26 kB │ gzip:   0.20 kB
+../dist/public/assets/lightbulb-BLh1kFUp.js                                0.28 kB │ gzip:   0.22 kB
+../dist/public/assets/house-Cb1vJ0Cv.js                                    0.29 kB │ gzip:   0.22 kB
+../dist/public/assets/cityServiceMatrix-DIKmBcyv.js                        0.98 kB │ gzip:   0.54 kB
+../dist/public/assets/Breadcrumbs-DhtoznYS.js                              1.54 kB │ gzip:   0.74 kB
+../dist/public/assets/vendor-radix-core-hNRwuUgX.js                        2.39 kB │ gzip:   1.15 kB
+../dist/public/assets/FAQSection-BVIqnTWn.js                               3.72 kB │ gzip:   1.32 kB
+../dist/public/assets/NotFound-CLAnqVaS.js                                 4.01 kB │ gzip:   1.32 kB
+../dist/public/assets/LocationDetector-CHLt0Ajw.js                         4.16 kB │ gzip:   1.34 kB
+../dist/public/assets/SEOHeadEnhanced-CYNJTGUM.js                          4.19 kB │ gzip:   1.60 kB
+../dist/public/assets/vendor-react-C_kEy9Qf.js                             4.80 kB │ gzip:   2.35 kB
+../dist/public/assets/RelatedArticles-ArRKiGtB.js                          4.90 kB │ gzip:   1.69 kB
+../dist/public/assets/RelatedCities-DUH2I_fr.js                            5.32 kB │ gzip:   1.56 kB
+../dist/public/assets/QuoteCalculator-DG_gm7bk.js                          5.43 kB │ gzip:   1.87 kB
+../dist/public/assets/ServiceHub-CSVtLvt8.js                               6.05 kB │ gzip:   1.74 kB
+../dist/public/assets/useSEO-CrfuOnbT.js                                   7.15 kB │ gzip:   2.28 kB
+../dist/public/assets/FreixoEspadaCinta-Baz4ccGx.js                        8.14 kB │ gzip:   2.41 kB
+../dist/public/assets/Vinhais-CAXQPh2e.js                                  8.20 kB │ gzip:   2.57 kB
+../dist/public/assets/vendor-radix-nav-o2UTqC8X.js                         8.24 kB │ gzip:   3.06 kB
+../dist/public/assets/Mogadouro-DOOxbbCU.js                                8.25 kB │ gzip:   2.58 kB
+../dist/public/assets/Alijo-DGGIDJUC.js                                    8.30 kB │ gzip:   2.60 kB
+../dist/public/assets/Murca-D52kYu_e.js                                    8.30 kB │ gzip:   2.59 kB
+../dist/public/assets/Lamego-CE7YulFh.js                                   8.34 kB │ gzip:   2.60 kB
+../dist/public/assets/Tabuaco-CIUV_N_o.js                                  8.35 kB │ gzip:   2.55 kB
+../dist/public/assets/Armamar-n-Sg29rj.js                                  8.36 kB │ gzip:   2.55 kB
+../dist/public/assets/Boticas-BgtbaOHh.js                                  8.39 kB │ gzip:   2.52 kB
+../dist/public/assets/Vimioso-BoTSsp_f.js                                  8.41 kB │ gzip:   2.56 kB
+../dist/public/assets/Penedono-BYdET3J4.js                                 8.42 kB │ gzip:   2.55 kB
+../dist/public/assets/Sabrosa-DXxcAFUM.js                                  8.43 kB │ gzip:   2.59 kB
+../dist/public/assets/Montalegre-RwkD8k64.js                               8.46 kB │ gzip:   2.57 kB
+../dist/public/assets/TorreMoncorvo-DwNAJZyM.js                            8.46 kB │ gzip:   2.58 kB
+../dist/public/assets/VilaFlor-BicaNU5b.js                                 8.47 kB │ gzip:   2.60 kB
+../dist/public/assets/AlfandegaDaFe-BnywhgTX.js                            8.47 kB │ gzip:   2.62 kB
+../dist/public/assets/MesaoFrio-C_0VbJm3.js                                8.48 kB │ gzip:   2.56 kB
+../dist/public/assets/Valpacos-x-7OKoBK.js                                 8.51 kB │ gzip:   2.62 kB
+../dist/public/assets/Sernancelhe-9euc6_qb.js                              8.56 kB │ gzip:   2.55 kB
+../dist/public/assets/RibeiraDePena-CjRzNrTB.js                            8.57 kB │ gzip:   2.53 kB
+../dist/public/assets/PesoDaRegua-Wdddyo8n.js                              8.58 kB │ gzip:   2.57 kB
+../dist/public/assets/MondimDeBasto-A4iUNwQy.js                            8.59 kB │ gzip:   2.55 kB
+../dist/public/assets/VilaRealCity-Cfb8Ewys.js                             8.76 kB │ gzip:   2.61 kB
+../dist/public/assets/VilaNovaFozCoa-egSqffql.js                           8.82 kB │ gzip:   2.60 kB
+../dist/public/assets/SaoJoaoDaPesqueira-BtQct5LR.js                       8.97 kB │ gzip:   2.57 kB
+../dist/public/assets/CarrazedaDeAnsiaes-CG0C2EJx.js                       8.99 kB │ gzip:   2.58 kB
+../dist/public/assets/SantaMartaDePenaguiao-DCjCXtjm.js                    9.14 kB │ gzip:   2.58 kB
+../dist/public/assets/MirandaDouro-BIn9ssc_.js                             9.36 kB │ gzip:   2.83 kB
+../dist/public/assets/FreguesiasPage-DFuYcRXm.js                           9.63 kB │ gzip:   2.60 kB
+../dist/public/assets/Servicos-vK0VIcRZ.js                                10.97 kB │ gzip:   3.46 kB
+../dist/public/assets/Tarifas-C6Ccov12.js                                 12.32 kB │ gzip:   2.56 kB
+../dist/public/assets/SinaisProblemasEletricos-Crp2NGso.js                12.56 kB │ gzip:   3.42 kB
+../dist/public/assets/TomadaFaisca-D3fpmAM6.js                            12.61 kB │ gzip:   3.02 kB
+../dist/public/assets/BlogIndex-B0tDmbRq.js                               13.18 kB │ gzip:   3.72 kB
+../dist/public/assets/MacedoCavaleiros-BvhKrvmI.js                        13.78 kB │ gzip:   3.50 kB
+../dist/public/assets/FAQ-BXm_Kr37.js                                     15.46 kB │ gzip:   4.61 kB
+../dist/public/assets/QuadroEletricoAntigo-DgP-Glhx.js                    16.11 kB │ gzip:   4.04 kB
+../dist/public/assets/VilaReal-BHYhYoLS.js                                16.41 kB │ gzip:   3.71 kB
+../dist/public/assets/Chaves-CqYtLgYw.js                                  16.78 kB │ gzip:   4.19 kB
+../dist/public/assets/QuantoCustaArranjarQuadroEletrico-BwxKGQUG.js       16.80 kB │ gzip:   3.71 kB
+../dist/public/assets/QuantoTempoSemLuzCasa-BIGT-gBn.js                   16.97 kB │ gzip:   4.00 kB
+../dist/public/assets/Mirandela-SbZvRCM5.js                               17.24 kB │ gzip:   4.20 kB
+../dist/public/assets/ComoInstalarTomadaSozinho-CCLVbJW2.js               17.41 kB │ gzip:   4.16 kB
+../dist/public/assets/Braganca-DBybumum.js                                17.43 kB │ gzip:   4.13 kB
+../dist/public/assets/PrecoEletricistaUrgente24h-CIL5Fdjh.js              17.85 kB │ gzip:   3.62 kB
+../dist/public/assets/QuantoTempoDemoraInstalarTomada-d-_7wco-.js         18.15 kB │ gzip:   3.94 kB
+../dist/public/assets/QuantoTempoDemoraTrocarQuadroEletrico--WDHkwVa.js   21.36 kB │ gzip:   4.53 kB
+../dist/public/assets/CityServicePage-DTgsRH3v.js                         21.49 kB │ gzip:   5.87 kB
+../dist/public/assets/QuantoCustaEletricistaHoraPortugal-Bm2CBuIL.js      23.17 kB │ gzip:   4.73 kB
+../dist/public/assets/ComoInstalarCandeeiroTeto-Ksfw9_VK.js               25.55 kB │ gzip:   4.91 kB
+../dist/public/assets/AutomacaoResidencialGuia-Dv8UF1w0.js                25.71 kB │ gzip:   4.93 kB
+../dist/public/assets/vendor-utils-Bnd8b5w4.js                            26.18 kB │ gzip:   8.50 kB
+../dist/public/assets/TransparencePrix-BX-9Q_gE.js                        26.81 kB │ gzip:   5.82 kB
+../dist/public/assets/GuiaFalhaEnergia-CnxplTw6.js                        27.09 kB │ gzip:   6.56 kB
+../dist/public/assets/ProtecaoSobrecargas-C1K-ZbIo.js                     28.38 kB │ gzip:   5.31 kB
+../dist/public/assets/GuiaCurtoCircuito-C7WfuxwK.js                       28.62 kB │ gzip:   6.57 kB
+../dist/public/assets/PouparEnergiaEletricaDicas-BiU8AE5_.js              33.31 kB │ gzip:   6.01 kB
+../dist/public/assets/InstalacaoEletrica-DIR4Cmp7.js                      33.93 kB │ gzip:   6.73 kB
+../dist/public/assets/QuandoTrocarInstalacaoEletrica-BWVF1YzL.js          34.17 kB │ gzip:   5.76 kB
+../dist/public/assets/InstalacaoEletricaCasaAntiga-ikDqbSw_.js            35.07 kB │ gzip:   5.91 kB
+../dist/public/assets/IluminacaoExteriorJardim-D6JHAGbv.js                35.47 kB │ gzip:   6.21 kB
+../dist/public/assets/PoupancaEnergiaInverno-C8lXJ_sc.js                  38.31 kB │ gzip:   6.78 kB
+../dist/public/assets/ComoEscolherEletricistaCertificado-DBh1uDEE.js      53.91 kB │ gzip:   8.72 kB
+../dist/public/assets/vendor-radix-overlay-DT5XErvw.js                    55.84 kB │ gzip:  20.13 kB
+../dist/public/assets/FreguesiasList-D0SR3Cyh.js                          57.01 kB │ gzip:  11.55 kB
+../dist/public/assets/CustoEletricistaTrasOsMontesPrecos-Behnw4r_.js      59.60 kB │ gzip:   8.83 kB
+../dist/public/assets/Zonas-BT7XLXJw.js                                   77.98 kB │ gzip:  14.90 kB
+../dist/public/assets/index-S8S3qy0u.js                                  429.17 kB │ gzip: 118.69 kB
+✓ built in 3.84s
+
+🖼️ Image optimization summary:
+ Images are pre-optimized in /client/public/images-optimized/
+ - WebP format for modern browsers
+ - Multiple sizes: 320w, 640w, 1024w, 1920w
+ - Lazy loading enabled via OptimizedImage component
+ ✅ No additional optimization needed at build time
+
+
+> eletricista-norte-reparos@2.0.0 postbuild
+> node scripts/check-sitemap.mjs && node scripts/prerender-routes-enr.mjs --sync-assets && node scripts/spa-entry-rename.mjs && node scripts/curate-core-noindex.mjs && node scripts/dedupe-canonicals.mjs
+
+check-sitemap sitemap-blog.xml loc=46 min=1
+check-sitemap sitemap-dynamic.xml loc=2464 min=1
+check-sitemap sitemap-eletricista-norte-reparos.xml loc=21 min=1
+check-sitemap sitemap-full-backup.xml loc=645 min=1
+check-sitemap sitemap-images.xml loc=1 min=1
+check-sitemap sitemap-index.xml loc=2 min=1
+check-sitemap sitemap-pages.xml loc=191 min=1
+check-sitemap sitemap-priority.xml loc=191 min=1
+check-sitemap sitemap.xml loc=3486 min=1000
+check-sitemap eletricista-norte-reparos-indexnow-urls.txt urls=3707 min=1000
+check-sitemap OK
+✓ postbuild prerender assets: 215 refs réalignées dans 23 HTML
+[spa-entry] index.html -> app.html ; home.html -> index.html
+[curate-core-noindex] html=3769 core=620/620 noindex_new=1759 noindex_merged=1136 noindex_already=253 skipped=1 missing_head=0
+[curate-core-noindex] sitemaps: 7044 URLs -> 1311 conservees
+[dedupe-canonicals] pages=0 remplacees=0 inserees=0 deja_ok=0 absentes=0
