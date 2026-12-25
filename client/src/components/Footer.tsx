@@ -3,6 +3,36 @@ import React from 'react';
 import { useSite } from '@/contexts/SiteContext';
 import { Phone, MapPin } from 'lucide-react';
 // memo removed from 'react';
+const footerBlogLinks = [
+ { href: '/blog', text: 'Todos os artigos do blog' },
+ { href: '/blog/aquecimento-eletrico-vs-gas', text: 'Aquecimento Elétrico vs Gás' },
+ { href: '/blog/cabo-eletrico-seccoes', text: 'Cabo Elétrico: Secções' },
+ { href: '/blog/classificacao-ip-casa-banho', text: 'Classificação IP em Casa de Banho' },
+ { href: '/blog/conversar-e-redes-guia', text: 'Como Contactar a E-Redes' },
+ { href: '/blog/diferencial-dispara-como-resolver', text: 'Diferencial Dispara: Causas e Testes' },
+ { href: '/blog/domotica-casa-inteligente-guia', text: 'Domótica: Guia Completo' },
+ { href: '/blog/eletricidade-chuveiro-perigo', text: 'Segurança Elétrica no Chuveiro' },
+ { href: '/blog/humidade-instalacao-eletrica', text: 'Humidade e Instalação Elétrica' },
+ { href: '/blog/instalacao-eletrica-casa-antiga-renovacao', text: 'Renovação Elétrica em Casas Antigas' },
+ { href: '/blog/instalacao-led-sabrosa', text: 'Instalação de LED em Sabrosa' },
+ { href: '/blog/instalacao-tomadas-braganca', text: 'Tomadas em Bragança' },
+ { href: '/blog/instalacao-tomadas-lagoaca', text: 'Tomadas em Lagoaça' },
+ { href: '/blog/instalacao-tomadas-murca', text: 'Tomadas em Murça' },
+ { href: '/blog/instalacao-tomadas-ribeira-pena', text: 'Tomadas em Ribeira de Pena' },
+ { href: '/blog/instalacao-tomadas-torre-moncorvo', text: 'Tomadas em Torre de Moncorvo' },
+ { href: '/blog/instalacao-videoporteiro-macedo-cavaleiros', text: 'Videoporteiro em Macedo de Cavaleiros' },
+ { href: '/blog/instalacao-videoporteiro-monforte-rio-livre', text: 'Videoporteiro em Monforte de Rio Livre' },
+ { href: '/blog/instalacao-videoporteiro-montalegre', text: 'Videoporteiro em Montalegre' },
+ { href: '/blog/instalacao-videoporteiro-regua', text: 'Videoporteiro em Peso da Régua' },
+ { href: '/blog/instalacao-videoporteiro-santa-marta-penaguiao', text: 'Videoporteiro em Santa Marta de Penaguião' },
+ { href: '/blog/luzes-piscam-em-casa-causas', text: 'Luzes Piscam em Casa: Causas' },
+ { href: '/blog/problemas-eletricos-inverno-carrazeda-ansiaes', text: 'Problemas Elétricos no Inverno em Carrazeda de Ansiães' },
+ { href: '/blog/quadro-eletrico-antigo-chaves-substituir', text: 'Quadro Elétrico Antigo em Chaves' },
+ { href: '/blog/reparacao-quadro-eletrico-mogadouro', text: 'Reparação de Quadro Elétrico em Mogadouro' },
+ { href: '/blog/tarifario-bi-horario-compensa', text: 'Tarifário Bi-Horário: Vale a Pena?' },
+ { href: '/eletricista-barqueiros', text: 'Eletricista em Barqueiros' },
+ { href: '/eletricista-queiriz', text: 'Eletricista em Queiriz' },
+];
 function Footer() {
  const { config } = useSite();
  const scrollToSection = (id: string) => {
@@ -94,6 +124,16 @@ function Footer() {
  </ul>
  </div>
  </div>
+ <nav aria-label="Guias e artigos do blog" className="border-t border-white/20 pt-8 mb-8">
+ <h4 className="text-lg font-black mb-4">Guias e artigos do blog</h4>
+ <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-2 text-sm">
+ {footerBlogLinks.map((link) => (
+ <li key={link.href}>
+ <a href={link.href} className="text-gray-200 hover:text-white transition-colors">{link.text}</a>
+ </li>
+ ))}
+ </ul>
+ </nav>
  {/* Certificações e Garantias */}
  <div className="pt-8 border-t-2 border-white/20">
  <div className="text-center mb-6">

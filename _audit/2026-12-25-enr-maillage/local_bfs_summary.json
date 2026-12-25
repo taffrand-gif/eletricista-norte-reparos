@@ -1,0 +1,66 @@
+{
+  "scope": "LOCAL_BFS_DIST_PUBLIC_NOT_PRODUCTION",
+  "base": "audit ENR_pages 200 indexable + blog/orphelins explicités",
+  "baseline_home": "HEAD avant lot, figé dans baseline_home_links.json",
+  "population": 572,
+  "known": 572,
+  "fetched_html": 572,
+  "before": {
+    "orphans": 2,
+    "unreachable_or_depth_gt3": 2,
+    "depth_distribution": {
+      "0": 1,
+      "2": 527,
+      "1": 41,
+      "unreachable": 2,
+      "3": 1
+    }
+  },
+  "after": {
+    "orphans": 0,
+    "unreachable_or_depth_gt3": 0,
+    "depth_distribution": {
+      "0": 1,
+      "2": 502,
+      "1": 68,
+      "3": 1
+    }
+  },
+  "gate_targets": 42,
+  "targets_at_depth_lte3": 42,
+  "baseline_unreachable_remaining": 0,
+  "bad_depths": {},
+  "existing_source_files_missing": [],
+  "footer_block_links": 28,
+  "new_home_hrefs": [
+    "/blog/aquecimento-eletrico-vs-gas",
+    "/blog/cabo-eletrico-seccoes",
+    "/blog/classificacao-ip-casa-banho",
+    "/blog/conversar-e-redes-guia",
+    "/blog/diferencial-dispara-como-resolver",
+    "/blog/domotica-casa-inteligente-guia",
+    "/blog/eletricidade-chuveiro-perigo",
+    "/blog/humidade-instalacao-eletrica",
+    "/blog/instalacao-eletrica-casa-antiga-renovacao",
+    "/blog/instalacao-led-sabrosa",
+    "/blog/instalacao-tomadas-braganca",
+    "/blog/instalacao-tomadas-lagoaca",
+    "/blog/instalacao-tomadas-murca",
+    "/blog/instalacao-tomadas-ribeira-pena",
+    "/blog/instalacao-tomadas-torre-moncorvo",
+    "/blog/instalacao-videoporteiro-macedo-cavaleiros",
+    "/blog/instalacao-videoporteiro-monforte-rio-livre",
+    "/blog/instalacao-videoporteiro-montalegre",
+    "/blog/instalacao-videoporteiro-regua",
+    "/blog/instalacao-videoporteiro-santa-marta-penaguiao",
+    "/blog/luzes-piscam-em-casa-causas",
+    "/blog/problemas-eletricos-inverno-carrazeda-ansiaes",
+    "/blog/quadro-eletrico-antigo-chaves-substituir",
+    "/blog/reparacao-quadro-eletrico-mogadouro",
+    "/blog/tarifario-bi-horario-compensa",
+    "/eletricista-barqueiros",
+    "/eletricista-queiriz"
+  ],
+  "footer_static_parity": true,
+  "existing_blog_index_missing_targets": []
+}
