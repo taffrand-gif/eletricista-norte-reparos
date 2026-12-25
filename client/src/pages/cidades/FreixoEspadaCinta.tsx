@@ -12,7 +12,7 @@ import { Phone, Zap, Shield, CheckCircle } from 'lucide-react';
 import FreguesiasList from '@/components/FreguesiasList';
 export default function FreixoEspadaCinta() {
  useEffect(() => {
- document.title = "Eletricista Freixo Espada à Cinta 24h | 932 321 892";
+ document.title = "Eletricista em Freixo de Espada à Cinta · 24h/7 | Norte Reparos";
  
  let metaDescription = document.querySelector('meta[name="description"]');
  if (!metaDescription) {
