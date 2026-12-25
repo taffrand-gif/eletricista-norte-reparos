@@ -55,6 +55,8 @@ while IFS= read -r f; do
   case "$f" in
     # build paths (Vite) — TOUJOURS build, meme .txt/.json (fix bug .txt whitelist)
     client/public/*|public/*|client/src/*|src/*) DOC_ONLY=false; break ;;
+    # scripts/ = inputs de build (postbuild lit scripts/*.txt : whitelist core, dedupe)
+    scripts/*) DOC_ONLY=false; break ;;
     # === DOCS AUTORISÉES ===
     *.md|*.markdown) continue ;;
     *.txt) continue ;;
