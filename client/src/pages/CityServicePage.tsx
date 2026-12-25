@@ -17,7 +17,15 @@ export default function CityServicePage() {
  const isPlumber = ACTIVE_CONFIG.type === 'plomberie';
  const accentColor = isPlumber ? '#0e7490' : '#FF6B35';
  useEffect(() => {
- document.title = `${service.name} em ${city.name} | ${ACTIVE_CONFIG.businessName}`;
+ const serviceLabels: Record<string, string> = {
+  'quadros-eletricos': 'Quadros Elétricos',
+  'tomadas-interruptores': 'Tomadas e Interruptores',
+  'iluminacao': 'Iluminação',
+  'avarias-urgentes': 'Reparação de Avarias',
+ };
+ const cityLabel = city.name.toLowerCase() === 'macedo' ? 'Macedo de Cavaleiros' : city.name;
+ const title = `${serviceLabels[service.slug]} em ${cityLabel} | Norte Reparos`;
+ document.title = title.length <= 65 ? title : 'Eletricista · Reparação de Instalações | Norte Reparos';
  // Meta description
  let meta = document.querySelector('meta[name="description"]');
  if (!meta) {
@@ -25,7 +33,7 @@ export default function CityServicePage() {
  meta.setAttribute('name', 'description');
  document.head.appendChild(meta);
  }
- meta.setAttribute('content', `${service.name} em ${city.name}. Serviço profissional 24h. Sem compromisso. Ligue ${ACTIVE_CONFIG.phone}`);
+ meta.setAttribute('content', `${service.description} em ${city.name}. Orçamento por escrito. Atendimento telefónico 24h/24: 932 321 892.`);
  // Canonical URL
  const canonicalUrl = `https://${ACTIVE_CONFIG.domain}/${params.service}-${params.city}`;
  let canonical = document.querySelector('link[rel="canonical"]');

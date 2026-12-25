@@ -146,7 +146,7 @@ def body(c):
 
 def fix(h, c):
     n = c["name"]
-    title = f"Eletricista em {n} · Avarias, Quadros e Instalações | Norte Reparos"
+    title = f"Eletricista em {n} | Norte Reparos"
     desc = (f"Eletricista em {n} e arredores: avarias, quadros elétricos, tomadas, iluminação e instalações. "
             "70 €/h + 30 € deslocação (dias úteis). Orçamento por escrito. 932 321 892.")
     if START in h:

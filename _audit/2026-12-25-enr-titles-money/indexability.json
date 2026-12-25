@@ -1,0 +1,5 @@
+{
+  "mode": "preserve_current_postbuild",
+  "source": "dist/public",
+  "robots": {}
+}

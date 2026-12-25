@@ -1,0 +1,114 @@
+[
+  {
+    "path": "https://eletricista-norte-reparos.pt/",
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "path": "https://eletricista-norte-reparos.pt/4-documentos-instalacao-eletrica-quem-emite-quem-recebe",
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "path": "https://eletricista-norte-reparos.pt/5-sinais-instalacao-eletrica-perigosa",
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "path": "https://eletricista-norte-reparos.pt/aquecimento-eletrico-mogadouro",
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "path": "https://eletricista-norte-reparos.pt/aumento-de-potencia",
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "path": "https://eletricista-norte-reparos.pt/blog",
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "path": "https://eletricista-norte-reparos.pt/blog/5-sinais-falha-eletrica-urgente",
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "path": "https://eletricista-norte-reparos.pt/blog/aparelho-da-choque-causas-solucoes",
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "path": "https://eletricista-norte-reparos.pt/blog/aquecedor-eletrico-barulho-causa",
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "path": "https://eletricista-norte-reparos.pt/blog/aquecedor-oleo-vs-convector",
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "path": "https://eletricista-norte-reparos.pt/blog/aquecimento-cabos-eletricos",
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "path": "https://eletricista-norte-reparos.pt/blog/aquecimento-eletrico-vs-gas",
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "path": "https://eletricista-norte-reparos.pt/blog/aterramento-importancia",
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "path": "https://eletricista-norte-reparos.pt/blog/aumento-potencia-e-redes",
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "path": "https://eletricista-norte-reparos.pt/blog/automacao-residencial-casa-inteligente",
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "path": "https://eletricista-norte-reparos.pt/blog/avaria-quadro-eletrico-o-que-fazer",
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "path": "https://eletricista-norte-reparos.pt/blog/cabo-eletrico-quente-perigo",
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "path": "https://eletricista-norte-reparos.pt/blog/cabo-eletrico-seccoes",
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "path": "https://eletricista-norte-reparos.pt/blog/cabo-rigido-vs-flexivel",
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "path": "https://eletricista-norte-reparos.pt/blog/camera-termica-diagnostico-eletrico",
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "path": "https://eletricista-norte-reparos.pt/blog/casa-sem-luz-o-que-fazer",
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "path": "https://eletricista-norte-reparos.pt/blog/casa-toda-sem-luz-o-que-fazer",
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "path": "https://eletricista-norte-reparos.pt/blog/certificado-exploracao-eletrica",
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "path": "https://eletricista-norte-reparos.pt/blog/cheiro-ozono-casa-eletricidade",
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "path": "https://eletricista-norte-reparos.pt/blog/cheiro-plastico-queimado-tomada",
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "path": "https://eletricista-norte-reparos.pt/blog/cheiro-queimado-casa-eletricidade",
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "path": "https://eletricista-norte-reparos.pt/blog/cheiro-queimado-tomada-o-que-fazer",
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  },
+  {
+    "path": "https://eletricista-norte-reparos.pt/blog/cheiro-queimado-tomada-perigos",
+    "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+  }
+]
