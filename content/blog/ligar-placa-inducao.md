@@ -440,7 +440,7 @@ Em Trás-os-Montes, onde muitas casas têm instalações elétricas antigas (mon
 ✅ Instalação completa + Fichas eletrotécnicas assinadas por técnico profissional 
 ✅ Upgrade de quadro elétrico 
 ✅ Orçamento sem compromisso 
-✅ Garantia de 2 anos 
+✅ garantia do fabricante 
 
 **📞 Ligue Agora:** [932 321 892](tel:+351932321892) 
 **💬 WhatsApp:** [Clique aqui](https://wa.me/351932321892?text=Olá%2C%20preciso%20de%20instalar%20placa%20de%20indução!) 

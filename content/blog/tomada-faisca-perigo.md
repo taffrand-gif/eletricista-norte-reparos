@@ -208,7 +208,7 @@ Uma tomada a fazer faíscas **não é um problema pequeno** que pode esperar. É
 ✅ Emergências 24h/7 dias 
 ✅ Fichas eletrotécnicas assinadas por técnico profissional 
 ✅ Orçamento por escrito, sem compromisso 
-✅ Garantia de 2 anos 
+✅ garantia do fabricante 
 ✅ Técnico em menos de 2h (urgências)
 
 **📞 Ligue Agora:** [932 321 892](tel:+351932321892) 

@@ -386,7 +386,7 @@ Corrente: 100-1.000A (descontrolada)
 **Prefira:**
 - Marcas reconhecidas
 - Certificação CE
-- Garantia mínima 2 anos
+- garantia do fabricante
 
 ### 4. Não Sobrecarregue Circuitos
 
@@ -514,7 +514,7 @@ Curto-circuito é um **perigo real e grave**, responsável por **30-40% dos inc�
 - Equipamento profissional (megóhmetro, testadores)
 - Relatório detalhado
 - Orçamento transparente
-- Garantia de 2 anos no trabalho
+- garantia do fabricante nos equipamentos e peças
 - Disponível Atendimento 24h/7d para urgências
 
 **Proteja a sua família. Segurança elétrica é investimento, não despesa.**

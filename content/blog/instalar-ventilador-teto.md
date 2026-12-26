@@ -296,7 +296,7 @@ priority: "SEASONAL"
 
 ## 💰 Custos: DIY vs Profissional
 
-### Opção DIY (Faça Você Mesmo)
+### Opção DIY (Faça consigo Mesmo)
 
 **Materiais:**
 - Ventilador simples: €40-120
@@ -344,12 +344,12 @@ priority: "SEASONAL"
 ✅ Fixação segura e reforçada 
 ✅ Ligação elétrica conforme normas 
 ✅ Balanceamento das pás 
-✅ Garantia 1-2 anos 
+✅ garantia do fabricante 
 ✅ Limpeza após trabalho
 
 **Tempo de instalação:** 1-2 horas
 
-> 💡 **Quer instalação profissional?** Eletricista em Bragança: **[932 321 892](tel:+351932321892)** — Estimativa sem custo, fixação segura garantida.
+> 💡 **Quer instalação profissional?** Eletricista em Bragança: **[932 321 892](tel:+351932321892)** — Estimativa sem custo, fixação segura assegurada.
 
 ## ⚠️ Erros Comuns a Evitar
 
@@ -500,7 +500,7 @@ Instalar ventilador de teto é **relativamente simples** mas requer **atenção 
 ✅ Fixação segura e reforçada 
 ✅ Instalação conforme normas 
 ✅ Balanceamento profissional 
-✅ Garantia 2 anos no serviço 
+✅ garantia do fabricante nos equipamentos e peças 
 ✅ Fornecemos ventiladores de qualidade 
 ✅ Técnico em sua casa em 30-45 minutos 
 ✅ Cobrimos Bragança, Mirandela, Trás-os-Montes e toda a região

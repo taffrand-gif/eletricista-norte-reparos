@@ -113,7 +113,7 @@ export default function QuantoCustaArranjarQuadroEletrico() {
  <>
  <Helmet>
  <title>Quanto Custa Arranjar Quadro Elétrico? Preços 2026 | 932 321 892</title>
- <meta name="description" content="Quanto custa arranjar quadro elétrico? Preços 2026: substituir disjuntor 60-100€, quadro completo 300-800€. garantia incluída. Orçamento por escrito: 932 321 892" />
+ <meta name="description" content="Quanto custa arranjar quadro elétrico? Preços 2026: substituir disjuntor 60-100€, quadro completo 300-800€. garantia do fabricante nos equipamentos e peças. Orçamento por escrito: 932 321 892" />
  </Helmet>
  <Header />
  <main className="min-h-screen bg-gradient-to-b from-white to-orange-50">
@@ -130,7 +130,7 @@ export default function QuantoCustaArranjarQuadroEletrico() {
  </h1>
  <p className="text-xl mb-8">
  Preços claros e honestos: 60-800€ (depende serviço).
- garantia incluída. Sem compromisso sem compromisso.
+ garantia do fabricante nos equipamentos e peças. Sem compromisso sem compromisso.
  </p>
  <div className="flex flex-col sm:flex-row gap-4 justify-center">
  <a
@@ -195,8 +195,8 @@ export default function QuantoCustaArranjarQuadroEletrico() {
  <div className="mt-8 text-center">
  <p className="text-gray-600 mb-4">
  ✅ Sem compromisso sem compromisso<br />
- ✅ garantia incluída (obrigatório)<br />
- ✅ Garantia do serviço<br />
+ ✅ garantia do fabricante nos equipamentos e peças (obrigatório)<br />
+ ✅ garantia do fabricante nos equipamentos e peças<br />
  ✅ Atendimento urgente 24h disponível
  </p>
  <a
@@ -266,7 +266,7 @@ export default function QuantoCustaArranjarQuadroEletrico() {
  "Instalação profissional",
  "Teste de todos os circuitos",
  "certificação elétrica (obrigatória)",
- "Garantia do serviço",
+ "garantia do fabricante nos equipamentos e peças",
  "Limpeza após intervenção"
  ].map((item, index) => (
  <div key={index} className="flex items-start gap-3 bg-green-50 p-4 rounded-lg">
@@ -294,7 +294,7 @@ export default function QuantoCustaArranjarQuadroEletrico() {
  Precisa Arranjar Quadro Elétrico?
  </h2>
  <p className="text-xl mb-8 max-w-2xl mx-auto">
- Sem compromisso sem compromisso. garantia incluída.
+ Sem compromisso sem compromisso. garantia do fabricante nos equipamentos e peças.
  Atendimento urgente 24h.
  </p>
  <a

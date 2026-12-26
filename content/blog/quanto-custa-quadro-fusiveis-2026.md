@@ -71,7 +71,7 @@ Quadros com fusíveis não cumprem RTIEBT (Regras Técnicas Instalações Elétr
 | **Completo** | 24 | 10 circuitos | 750€ | 400€ | **1250€** |
 | **Premium** | 36 | 15 circuitos | 1000€ | 500€ | **1650€** |
 
-*Preços incluem: quadro, disjuntores, diferencial, proteção sobretensões, instalação, certificação, garantia 5 anos. Não incluem IVA (23%).*
+*Preços incluem: quadro, disjuntores, diferencial, proteção sobretensões, instalação, certificação, garantia do fabricante. Não incluem IVA (23%).*
 
 ### O Que Está Incluído
 
@@ -232,7 +232,7 @@ Quadros com fusíveis não cumprem RTIEBT (Regras Técnicas Instalações Elétr
 **Recebe:**
 - Fichas eletrotécnicas assinadas por técnico profissional original
 - Termo Responsabilidade
-- Garantia 5 anos
+- garantia do fabricante
 - Manual quadro
 - Contacto assistência
 
@@ -393,7 +393,7 @@ Quadros com fusíveis não cumprem RTIEBT (Regras Técnicas Instalações Elétr
 ✅ Quadros certificados (Schneider, Legrand)
 ✅ Instalação em 2-4 horas
 ✅ Fichas eletrotécnicas assinadas por técnico profissional incluída
-✅ Garantia 5 anos
+✅ garantia do fabricante
 ✅ Subvenções até 85%
 
 **WhatsApp:** [Pedir orçamento](https://wa.me/351932321892?text=Preciso modernizar quadro elétrico com fusíveis)

@@ -51,7 +51,7 @@ export const electricFaqs: FAQItem[] = [
  },
  {
  question: "Quais métodos de pagamento aceitam?",
- answer: "Aceitamos dinheiro, multibanco, transferência bancária, MB WAY e cheque. Para serviços superiores a 500€, podemos acordar pagamento faseado. Emitimos fatura-recibo com IVA à taxa legal."
+ answer: "Aceitamos dinheiro, Multibanco, MB Way, transferência bancária e cartão. Fatura com NIF. Valores TTC, IVA incluído."
  },
  {
  question: "Quando devo trocar o quadro elétrico antigo?",

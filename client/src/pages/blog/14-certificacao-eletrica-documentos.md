@@ -10,7 +10,7 @@ tags: ['certificação elétrica', 'documentos', 'processo', 'legal', 'seguranç
 
 # Certificação Elétrica - Documentos Necessários e Processo
 
-**Problemas com certificação elétrica em Trás-os-Montes?** Neste guia completo para 2026, apresentamos soluções profissionais, preços atualizados e processos otimizados para a região. Com ⚡ **Electricista Profissional**, tem garantia de qualidade e mensagem direta.
+**Problemas com certificação elétrica em Trás-os-Montes?** Neste guia completo para 2026, apresentamos soluções profissionais, preços atualizados e processos otimizados para a região. Com ⚡ **Electricista Profissional**, tem garantia do fabricante nos equipamentos e peças e mensagem direta.
 
 ## Documentos Necessários para Certificação Elétrica
 
@@ -80,7 +80,7 @@ Investir em serviços profissionais de certificação elétrica não é apenas u
 - **WhatsApp:** [Enviar mensagem](https://wa.me/351932321892)
 - **Email:** descreva o problema para análise preliminar
 
-**orçamento por escrito antes da intervenção no local. Resposta em 1h para emergências. Garantia de 12-36 meses conforme serviço.**
+**orçamento por escrito antes da intervenção no local. Resposta em 1h para emergências. garantia do fabricante.**
 
 ---
 

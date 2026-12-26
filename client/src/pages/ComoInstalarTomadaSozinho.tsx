@@ -95,7 +95,7 @@ export default function ComoInstalarTomadaSozinho() {
  "Verifica ligação à terra (proteção choque)",
  "Testa tomada com equipamento profissional",
  "Emite Orçamento por escrito (obrigatório)",
- "Garante conformidade com normas portuguesas",
+ "assegura conformidade com normas portuguesas",
  "Indica a garantia do fabricante nos equipamentos e peças"
  ];
  return (

@@ -457,7 +457,7 @@ Instalar uma ventoinha de teto é um **investimento inteligente** que proporcion
 - Consultoria (escolha modelo adequado)
 - Instalação profissional certificada
 - Reforço estrutural (se necessário)
-- Garantia de 2 anos no trabalho
+- garantia do fabricante nos equipamentos e peças
 
 **Cobertura:**
 - Bragança e arredores
@@ -471,10 +471,10 @@ Instalar uma ventoinha de teto é um **investimento inteligente** que proporcion
 - Verificação estrutural do teto
 - Instalação conforme normas de segurança
 - Teste completo de funcionamento
-- Garantia de 2 anos no trabalho
+- garantia do fabricante nos equipamentos e peças
 - Orçamento transparente sem surpresas
 
-**Refresque a sua casa com eficiência. Instalação profissional garante segurança e durabilidade.**
+**Refresque a sua casa com eficiência. Instalação profissional assegura segurança e durabilidade.**
 
 ---
 

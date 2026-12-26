@@ -92,7 +92,7 @@ Em Trás-os-Montes, onde muitas casas têm instalações elétricas antigas (30-
 
 **Custo:** €40-70 (substituir interruptor) 
 **Tempo:** 30 minutos 
-**Garantia:** 2 anos
+**Garantia do fabricante**
 
 ---
 
@@ -384,7 +384,7 @@ Luz a piscar pode ser desde um problema simples (lâmpada solta - €0) até gra
 ✅ Emergências 24h/7 dias 
 ✅ Fichas eletrotécnicas assinadas por técnico profissional 
 ✅ Orçamento sem compromisso 
-✅ Garantia de 2 anos 
+✅ garantia do fabricante 
 ✅ Técnico em menos de 2h (urgências)
 
 **📞 Ligue Agora:** [932 321 892](tel:+351932321892) 

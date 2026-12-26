@@ -36,7 +36,7 @@ A Fichas eletrotécnicas assinadas por técnico profissional é obrigatória por
 
 ### Porquê Existe?
 
-**Segurança:** Garante que a instalação não apresenta riscos de choque elétrico ou incêndio.
+**Segurança:** assegura que a instalação não apresenta riscos de choque elétrico ou incêndio.
 
 **Legalidade:** Obrigatória por lei (Decreto-Lei 226/2005) para proteger compradores e inquilinos.
 
@@ -81,7 +81,7 @@ A Fichas eletrotécnicas assinadas por técnico profissional é obrigatória por
 
 1. **Seguro habitação** - Algumas seguradoras exigem ou dão desconto
 2. **Imóvel com +20 anos** - Verificar segurança instalação. Veja [como escolher eletricista confiável](https://eletricista-norte-reparos.pt/blog/melhores-eletricistas-braganca-2026).
-3. **Compra de imóvel antigo** - Garantir que está conforme
+3. **Compra de imóvel antigo** - assegurar que está conforme
 4. **Após avaria grave** - Confirmar que ficou tudo seguro
 
 ## Processo Completo de Certificação
@@ -267,7 +267,7 @@ A Fichas eletrotécnicas assinadas por técnico profissional é obrigatória por
 
 **Ganho:** -1 dia
 
-### 2. Garantir Acesso Total
+### 2. assegurar Acesso Total
 - Chaves de todas divisões
 - Acesso ao quadro elétrico
 - Acesso ao contador
@@ -275,7 +275,7 @@ A Fichas eletrotécnicas assinadas por técnico profissional é obrigatória por
 **Ganho:** Evita reagendamento
 
 ### 3. Corrigir Problemas Conhecidos Antes
-Se sabe que tem problemas (ex: falta diferencial), corrija antes da inspeção. Veja [quando vale a pena fazer você mesmo](https://eletricista-norte-reparos.pt/blog/eletricista-vs-bricolagem-quando-vale-pena).
+Se sabe que tem problemas (ex: falta diferencial), corrija antes da inspeção. Veja [quando vale a pena fazer consigo mesmo](https://eletricista-norte-reparos.pt/blog/eletricista-vs-bricolagem-quando-vale-pena).
 
 **Ganho:** -2 a -3 dias
 
@@ -401,7 +401,7 @@ Se sabe que tem problemas (ex: falta diferencial), corrija antes da inspeção. 
 
 ### 1 Semana Antes
 - [ ] Agendar data inspeção
-- [ ] Garantir acesso todas divisões
+- [ ] assegurar acesso todas divisões
 - [ ] Avisar inquilinos (se aplicável)
 - [ ] Preparar questões para eletricista
 

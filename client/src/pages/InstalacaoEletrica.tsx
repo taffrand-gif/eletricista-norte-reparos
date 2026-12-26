@@ -20,7 +20,7 @@ export default function InstalacaoEletrica() {
  metaDescription.setAttribute('name', 'description');
  document.head.appendChild(metaDescription);
  }
- metaDescription.setAttribute('content', 'Instalação elétrica completa em Trás-os-Montes: obra nova, remodelação, diagnóstico. Eletricista profissional, materiais de qualidade, garantia no serviço. Sem compromisso.');
+ metaDescription.setAttribute('content', 'Instalação elétrica completa em Trás-os-Montes: obra nova, remodelação, diagnóstico. Eletricista profissional, materiais de qualidade, garantia do fabricante nos equipamentos e peças. Sem compromisso.');
  }, [config]);
  // Schema.org Service JSON-LD
  const serviceSchema = {
@@ -180,7 +180,7 @@ export default function InstalacaoEletrica() {
   </li>
   <li className="flex items-center gap-3">
   <span className="text-green-500">✓</span>
-  <span><strong>Garantia:</strong> Trabalho profissional com garantia extensa</span>
+  <span><strong>Garantia:</strong> Trabalho profissional com garantia do fabricante nos equipamentos e peças</span>
   </li>
   </ul>
 

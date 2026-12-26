@@ -499,7 +499,7 @@ keywords: ["reduzir consumo eletricidade", "poupar luz", "conta luz alta", "efic
 - Monitorização consumo
 - Relatórios mensais
 - Ajustes necessários
-- Garantir poupança
+- assegurar poupança
 - Suporte contínuo
 
 ## 🌍 Cobertura
@@ -516,7 +516,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 📞 **+351 932 321 892**
 💬 **[WhatsApp](https://wa.me/351932321892?text=Reduzir%20consumo%20eletricidade)**
 
-**Resposta mediante confirmação garantida. Análise consumo + recomendações personalizadas.**
+**Resposta mediante confirmação assegurada. Análise consumo + recomendações personalizadas.**
 
 ---
 

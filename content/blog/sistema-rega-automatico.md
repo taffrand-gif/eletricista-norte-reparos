@@ -531,7 +531,7 @@ keywords: ["rega automática", "sistema rega", "gota-a-gota", "aspersores", "Tr�
 - Hunter (aspersores)
 - Irritec (gota-a-gota)
 - Orbit (programadores)
-- Garantia 2-5 anos
+- garantia do fabricante
 
 ### Manutenção
 
@@ -555,7 +555,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 📞 **+351 932 321 892**
 💬 **[WhatsApp](https://wa.me/351932321892?text=Sistema%20rega%20automático)**
 
-**Resposta mediante confirmação garantida. Projeto personalizado sem compromisso.**
+**Resposta mediante confirmação assegurada. Projeto personalizado sem compromisso.**
 
 ---
 

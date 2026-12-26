@@ -595,7 +595,7 @@ Neste guia completo, vou explicar:
 ✅ Passagem de cabos profissional 
 ✅ Formação de utilização 
 ✅ Suporte técnico 
-✅ Garantia 2 anos 
+✅ garantia do fabricante 
 
 **📞 Ligue já: [932 321 892](tel:+351932321892)**
 
@@ -622,7 +622,7 @@ Um sistema de videovigilância:
 
 **Ligue JÁ: [932 321 892](tel:+351932321892)**
 
-**Eletricista com experiência • Avaliação grátis • Instalação profissional • Garantia 2 anos**
+**Eletricista com experiência • Avaliação grátis • Instalação profissional • garantia do fabricante**
 
 ---
 

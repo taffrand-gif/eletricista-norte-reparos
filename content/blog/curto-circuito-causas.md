@@ -370,7 +370,7 @@ TOTAL: 2.600W → SOBRECARGA 13%!
 **Verifique marcação CE:**
 - Não compre aparelhos muito baratos
 - Marcas de confiança
-- Garantia mínima 2 anos
+- garantia do fabricante
 
 ### 6. Não Faça DIY Elétrico
 **Eletricidade mata:**

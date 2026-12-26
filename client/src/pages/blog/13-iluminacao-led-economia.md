@@ -10,7 +10,7 @@ tags: ['iluminação led', 'economia', 'luz', 'instalação', 'poupança']
 
 # Iluminação LED - Economia até 80% na Fatura de Luz
 
-**Problemas com iluminação led em Trás-os-Montes?** Neste guia completo para 2026, apresentamos soluções profissionais, preços atualizados e processos otimizados para a região. Com ⚡ **Electricista Profissional**, tem garantia de qualidade e mensagem direta.
+**Problemas com iluminação led em Trás-os-Montes?** Neste guia completo para 2026, apresentamos soluções profissionais, preços atualizados e processos otimizados para a região. Com ⚡ **Electricista Profissional**, tem garantia do fabricante nos equipamentos e peças e mensagem direta.
 
 ## Por Que Mudar para Iluminação LED?
 
@@ -75,7 +75,7 @@ Investir em serviços profissionais de iluminação led não é apenas uma quest
 - **WhatsApp:** [Enviar mensagem](https://wa.me/351932321892)
 - **Email:** descreva o problema para análise preliminar
 
-**orçamento por escrito antes da intervenção no local. Resposta em 1h para emergências. Garantia de 12-36 meses conforme serviço.**
+**orçamento por escrito antes da intervenção no local. Resposta em 1h para emergências. garantia do fabricante.**
 
 ---
 

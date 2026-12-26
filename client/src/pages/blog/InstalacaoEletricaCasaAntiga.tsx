@@ -60,7 +60,7 @@ export default function InstalacaoEletricaCasaAntiga() {
  { "@type": "HowToStep", "position": 3, "name": "Instalação de Terra", "text": "Crave vareta de terra no exterior e ligue a todos os circuitos. A ligação à terra é obrigatória pela norma NP elétrica portuguesa." },
  { "@type": "HowToStep", "position": 4, "name": "Substituição de Cabos", "text": "Instale novos cabos de cobre em calhas ou tubagem, sem destruir paredes. Use calhas técnicas ou rodapés elétricos em casas de pedra ou granito." },
  { "@type": "HowToStep", "position": 5, "name": "Instalação do Quadro Elétrico Moderno", "text": "Instale quadro com disjuntores magnetotérmicos e diferencial 30mA para proteção completa contra sobrecargas e fugas à terra." },
- { "@type": "HowToStep", "position": 6, "name": "Certificação Elétrica", "text": "Emita e entregue a declaração de trabalho garantido por escrito, obrigatória para legalização da instalação." }
+ { "@type": "HowToStep", "position": 6, "name": "Certificação Elétrica", "text": "Emita e entregue a declaração de trabalho assegurado por escrito, obrigatória para legalização da instalação." }
  ]
  });
  document.head.appendChild(howtoScript);

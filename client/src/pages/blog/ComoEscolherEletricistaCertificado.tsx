@@ -344,9 +344,9 @@ const ComoEscolherEletricistaCertificado: React.FC = () => {
  <div>
  <h3 className="text-xl font-bold text-gray-900 mb-3">8. "Que garantia oferece pelo trabalho?"</h3>
  <p className="text-gray-700">
- <strong>Resposta esperada:</strong> Garantia do fabricante nos equipamentos e peças para mão-de-obra, mais garantia dos materiais.
+ <strong>Resposta esperada:</strong> Nos equipamentos e peças aplica-se a garantia do fabricante.
  <br/>
- <strong>Sinal de alerta:</strong> "Não dou garantia" ou "O trabalho é garantido enquanto estiver aqui."
+ <strong>Sinal de alerta:</strong> "Não dou garantia" ou "O trabalho é assegurado enquanto estiver aqui."
  </p>
  </div>
  <div>

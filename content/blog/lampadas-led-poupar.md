@@ -314,7 +314,7 @@ keywords: ["lâmpadas LED", "poupar energia", "iluminação LED", "eletricista",
 - GU10 (baioneta)
 - Outros
 
-**Levar lâmpada velha loja** (garantir compatibilidade)
+**Levar lâmpada velha loja** (assegurar compatibilidade)
 
 ### 4. Regulável (Dimmer)
 
@@ -531,7 +531,7 @@ keywords: ["lâmpadas LED", "poupar energia", "iluminação LED", "eletricista",
 
 - Marcas fiáveis (Philips, Osram)
 - Preços competitivos
-- Garantia 2-5 anos
+- garantia do fabricante
 - Stock permanente
 
 ### Instalação Profissional
@@ -540,7 +540,7 @@ keywords: ["lâmpadas LED", "poupar energia", "iluminação LED", "eletricista",
 - Dimmers LED
 - Sensores movimento
 - Iluminação exterior
-- Garantia serviço
+- garantia do fabricante nos equipamentos e peças
 
 ### Manutenção
 
@@ -570,7 +570,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 📞 **+351 932 321 892**
 💬 **[WhatsApp](https://wa.me/351932321892?text=Lâmpadas%20LED%20poupar)**
 
-**Resposta mediante confirmação garantida. Recomendação personalizada + orçamento.**
+**Resposta mediante confirmação assegurada. Recomendação personalizada + orçamento.**
 
 ---
 
@@ -589,7 +589,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 **Sim**. LED regulável (dimmable) precisa dimmer LED compatível. Dimmer antigo pode não funcionar (cintilação). Substituir dimmer €15-40. Eletricista instala €30-60.
 
 ### LED dura quanto?
-**25,000h** (25 anos uso normal 3h/dia). Vs incandescente 1,000h (1 ano). Marca fiável essencial. Garantia 2-5 anos. Não substituir 25 anos = conveniência + poupança.
+**25,000h** (25 anos uso normal 3h/dia). Vs incandescente 1,000h (1 ano). Marca fiável essencial. garantia do fabricante. Não substituir 25 anos = conveniência + poupança.
 
 ### Vale pena trocar todas?
 **Sim**. ROI 5-8 meses. Poupança €240/ano (casa 20 lâmpadas). Investimento €100-160. 10 anos: poupa €2,440. Menos calor, melhor luz, sem manutenção. Trocar imediatamente.

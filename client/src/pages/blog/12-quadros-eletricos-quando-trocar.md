@@ -10,7 +10,7 @@ tags: ['quadros elétricos', 'trocar', 'sinais', 'substituição', 'segurança']
 
 # Quadros Elétricos - Quando Trocar? Sinais e Soluções
 
-**Problemas com quadros elétricos em Trás-os-Montes?** Neste guia completo para 2026, apresentamos soluções profissionais, preços atualizados e processos otimizados para a região. Com ⚡ **Electricista Profissional**, tem garantia de qualidade e mensagem direta.
+**Problemas com quadros elétricos em Trás-os-Montes?** Neste guia completo para 2026, apresentamos soluções profissionais, preços atualizados e processos otimizados para a região. Com ⚡ **Electricista Profissional**, tem garantia do fabricante nos equipamentos e peças e mensagem direta.
 
 ## Sinais de Que Precisa Trocar o Quadro Elétrico
 
@@ -64,7 +64,7 @@ Investir em serviços profissionais de quadros elétricos não é apenas uma que
 - **WhatsApp:** [Enviar mensagem](https://wa.me/351932321892)
 - **Email:** descreva o problema para análise preliminar
 
-**orçamento por escrito antes da intervenção no local. Resposta em 1h para emergências. Garantia de 12-36 meses conforme serviço.**
+**orçamento por escrito antes da intervenção no local. Resposta em 1h para emergências. garantia do fabricante.**
 
 ---
 

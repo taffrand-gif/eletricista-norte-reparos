@@ -90,15 +90,15 @@ export default function TransparencePrix() {
  const faqPrix = [
  {
  question: "Porque os vossos preços são 15-20% mais elevados que a concorrência?",
- answer: "Os nossos preços refletem a qualidade superior do serviço: eletricistas com vasta experiência em Trás-os-Montes, materiais de marcas profissionais reconhecidas, garantia sobre os trabalhos realizados, chegada garantida Atendimento mediante confirmação, e trabalho conforme legislação portuguesa. Não fazemos trabalhos 'baratos' que falham em 6 meses. Investimos em formação contínua e equipamento profissional. O barato sai caro em eletricidade - um trabalho mal feito pode causar incêndios."
+ answer: "Os nossos preços refletem a qualidade superior do serviço: eletricistas com vasta experiência em Trás-os-Montes, materiais de marcas profissionais reconhecidas, garantia do fabricante nos equipamentos e peças, chegada A janela de chegada é confirmada por telefone e depende da situação operacional., e trabalho conforme legislação portuguesa. Não fazemos trabalhos 'baratos' que falham em 6 meses. Investimos em formação contínua e equipamento profissional. O barato sai caro em eletricidade - um trabalho mal feito pode causar incêndios."
  },
  {
  question: "O preço final pode ser diferente do orçamento?",
- answer: "Não. O preço que anunciamos ao telefone é o preço final. Se durante a intervenção descobrirmos problemas adicionais, paramos e explicamos o que encontrámos, quanto custará resolver, e só continuamos com a sua autorização. Zero surpresas na fatura. Garantido."
+ answer: "Não. O preço que anunciamos ao telefone é o preço final. Se durante a intervenção descobrirmos problemas adicionais, paramos e explicamos o que encontrámos, quanto custará resolver, e só continuamos com a sua autorização. Zero surpresas na fatura. assegurado."
  },
  {
- question: "Posso pagar em prestações?",
- answer: "Para intervenções acima de 200€, aceitamos pagamento em 2x sem juros (50% no início, 50% no final). Para projetos acima de 500€, podemos negociar planos de pagamento personalizados. Aceitamos multibanco, MB WAY, transferência e dinheiro."
+ question: "Quais as formas de pagamento?",
+ answer: "Aceitamos dinheiro, Multibanco, MB Way, transferência bancária e cartão. Fatura com NIF. Valores TTC, IVA incluído."
  },
  {
  question: "A deslocação está incluída no preço?",
@@ -114,7 +114,7 @@ export default function TransparencePrix() {
  },
  {
  question: "Porque devo escolher-vos em vez de um eletricista mais barato?",
- answer: "Porque valorizamos a sua segurança e paz de espírito. Um eletricista barato pode: usar materiais de baixa qualidade que falham rapidamente, não ter seguro (se causar danos, o problema é seu), não ter qualificação adequada para o trabalho (ilegal e perigoso), desaparecer quando há problemas. Nós somos uma empresa com 20 anos de experiência, com satisfeitos, seguro de responsabilidade civil, e garantia real. O barato sai caro."
+ answer: "Porque valorizamos a sua segurança e paz de espírito. Um eletricista barato pode: usar materiais de baixa qualidade que falham rapidamente, não ter seguro (se causar danos, o problema é seu), não ter qualificação adequada para o trabalho (ilegal e perigoso), desaparecer quando há problemas. Nós somos uma empresa com 20 anos de experiência, com satisfeitos, seguro de responsabilidade civil, e garantia do fabricante nos equipamentos e peças. O barato sai caro."
  }
  ];
  return (
@@ -148,7 +148,7 @@ export default function TransparencePrix() {
  <div className="flex flex-wrap justify-center gap-4 mb-12">
  <div className="flex items-center gap-2 bg-white/10 px-6 py-3 rounded-lg backdrop-blur-sm">
  <Check className="w-5 h-5 text-green-400" />
- <span className="font-semibold">Preços Fixos</span>
+ <span className="font-semibold">Preços publicados</span>
  </div>
  <div className="flex items-center gap-2 bg-white/10 px-6 py-3 rounded-lg backdrop-blur-sm">
  <Check className="w-5 h-5 text-green-400" />
@@ -322,7 +322,7 @@ export default function TransparencePrix() {
  </p>
  <p className="text-gray-300 text-lg leading-relaxed max-w-2xl mx-auto">
  Um trabalho elétrico mal feito pode causar incêndios, eletrocussões, e danos em equipamentos.
- Poupar 20€ hoje pode custar-lhe milhares amanhã. Nós garantimos segurança e qualidade.
+ Poupar 20€ hoje pode custar-lhe milhares amanhã. Nós priorizamos segurança e qualidade.
  </p>
  </div>
  </div>
@@ -346,7 +346,7 @@ export default function TransparencePrix() {
  </div>
  <div className="bg-white/10 backdrop-blur-sm p-6 rounded-xl">
  <div className="text-3xl font-black mb-2">6 meses</div>
- <div className="text-white/80">Garantia Arranjos</div>
+ <div className="text-white/80">garantia do fabricante nos equipamentos e peças</div>
  </div>
  <div className="bg-white/10 backdrop-blur-sm p-6 rounded-xl">
  <div className="text-3xl font-black mb-2">AT + RC</div>

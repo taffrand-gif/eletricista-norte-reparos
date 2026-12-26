@@ -31,10 +31,10 @@ function FAQ() {
  answer: 'Nos equipamentos e peças aplica-se a garantia do fabricante. Orçamento por escrito antes de qualquer intervenção, sem surpresas na fatura.'},
  {
  question: 'O que está incluído no serviço de eletricista?',
- answer: 'O serviço inclui: diagnóstico com multímetro profissional, mão de obra especializada, materiais básicos (disjuntores, cabos, tomadas), certificação elétrica quando aplicável, limpeza após intervenção, garantia. Não incluído: quadros elétricos completos, obras de alvenaria. Orçamento detalhado antes de iniciar.'},
+ answer: 'O serviço inclui: diagnóstico com multímetro profissional, mão de obra especializada, materiais básicos (disjuntores, cabos, tomadas), certificação elétrica quando aplicável, limpeza após intervenção, garantia do fabricante nos equipamentos e peças. Não incluído: quadros elétricos completos, obras de alvenaria. Orçamento detalhado antes de iniciar.'},
  {
- question: 'Aceitam pagamento com cartão e MB WAY?',
- answer: 'Sim, aceitamos pagamento por multibanco, MB WAY, transferência bancária, e dinheiro. Pagamento apenas após conclusão do serviço e sua total satisfação. Fatura fornecida. Valores TTC, IVA incluído.'},
+ question: 'Aceitam pagamento com cartão e MB Way?',
+ answer: 'Sim, aceitamos pagamento por Multibanco, MB Way, transferência bancária, e dinheiro. Pagamento apenas após conclusão do serviço e sua total satisfação. Fatura fornecida. Valores TTC, IVA incluído.'},
  ], []);
  // Inject FAQPage Schema
  useEffect(() => {

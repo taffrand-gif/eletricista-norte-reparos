@@ -7,7 +7,7 @@ category: "Instalações"
 excerpt: "Guia completo sobre instalação de tomadas exteriores. Preços, tipos (IP44/IP65), normas, materiais e processo de instalação."
 image: "/images-optimized/blog/blog-tomada-exterior.webp"
 metaTitle: "Tomada Exterior: Preço Instalação 2026 | Guia"
-metaDescription: "Instalar tomada exterior: 138-182€ (IP44), 158-210€ (IP65). Normas RTIEBT. Material certificado. Garantia 5 anos. Ligue 932 321 892!"
+metaDescription: "Instalar tomada exterior: 138-182€ (IP44), 158-210€ (IP65). Normas RTIEBT. Material certificado. garantia do fabricante. Ligue 932 321 892!"
 keywords: ["quanto custa tomada exterior", "instalar tomada jardim", "tomada ip65 preço", "tomada exterior estanque"]
 ---
 
@@ -42,7 +42,7 @@ Precisa de tomada no jardim, garagem ou terraço? Este guia completo explica qua
 | **20-30m** | 90€ | 145€ | 48€ | **298-348€** |
 | **30-50m** | 150€ | 180€ | 48€ | **393-443€** |
 
-*Preços incluem material certificado, instalação, testes e garantia 5 anos. Não incluem IVA (23%).*
+*Preços incluem material certificado, instalação, testes e garantia do fabricante. Não incluem IVA (23%).*
 
 ## IP44 vs IP65: Qual Escolher?
 
@@ -134,7 +134,7 @@ Precisa de tomada no jardim, garagem ou terraço? Este guia completo explica qua
 
 **Legrand Plexo (Recomendado)**
 - IP55/IP65
-- Garantia 10 anos
+- garantia do fabricante
 - Preço: 35-55€
 - Qualidade superior
 
@@ -385,7 +385,7 @@ Precisa de tomada no jardim, garagem ou terraço? Este guia completo explica qua
 ✅ Estimativa sem custo por telefone
 ✅ Material certificado (Legrand, Schneider)
 ✅ Instalação conforme normas RTIEBT
-✅ Garantia 5 anos
+✅ garantia do fabricante
 ✅ IP65 estanque recomendado
 
 **WhatsApp:** [Pedir orçamento](https://wa.me/351932321892?text=Preciso instalar tomada exterior)

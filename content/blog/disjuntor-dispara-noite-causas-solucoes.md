@@ -442,7 +442,7 @@ Não ligar tudo ao mesmo tempo.
 ✅ Identificação causa exata
 ✅ Orçamento antes de arranjar
 ✅ Arranjo no próprio dia
-✅ Garantia 12 meses
+✅ garantia do fabricante
 
 **WhatsApp:** [Diagnóstico urgente](https://wa.me/351932321892?text=Disjuntor dispara frequentemente, preciso diagnóstico)
 

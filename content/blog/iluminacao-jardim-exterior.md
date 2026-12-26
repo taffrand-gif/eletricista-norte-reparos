@@ -510,7 +510,7 @@ keywords: ["iluminação jardim", "iluminação exterior", "LED jardim", "solar 
 - Eletricistas com experiência
 - Sistema 230V ou 12V
 - Cabo enterrado profundo
-- IP65+ garantido
+- IP65+ assegurado
 - Certificação
 
 ### Todas as Soluções
@@ -527,9 +527,9 @@ keywords: ["iluminação jardim", "iluminação exterior", "LED jardim", "solar 
 - Osram (LED)
 - Steinel (sensores)
 - Paulmann (12V)
-- Garantia 2-5 anos
+- garantia do fabricante
 
-### Resposta Rápida
+### atendimento telefónico
 
 - **30-60 minutos** em Bragança, Mirandela, Macedo
 - Orçamento por escrito
@@ -550,7 +550,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 📞 **+351 932 321 892**
 💬 **[WhatsApp](https://wa.me/351932321892?text=Iluminação%20jardim)**
 
-**Resposta mediante confirmação garantida. Projeto personalizado sem compromisso.**
+**Resposta mediante confirmação assegurada. Projeto personalizado sem compromisso.**
 
 ---
 

@@ -419,7 +419,7 @@ function getWhyChooseUs(citySlug: string, serviceSlug: string) {
  },
  {
  icon: '📋',
- title: 'diagnóstico elétrico Garantida',
+ title: 'diagnóstico elétrico assegurada',
  description: 'Todos os trabalhos incluem inspeção elétrica detalhada. Regularizamos instalações antigas e fazemos o trabalho elétrico para venda ou arrendamento de imóveis.'
  }
  ]

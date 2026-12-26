@@ -410,7 +410,7 @@ Em Trás-os-Montes, onde muitas casas têm poucas tomadas (construções antigas
 ✅ Upgrade de quadro elétrico 
 ✅ Fichas eletrotécnicas assinadas por técnico profissional 
 ✅ Orçamento por escrito, sem compromisso 
-✅ Garantia de 2 anos 
+✅ garantia do fabricante 
 
 **📞 Ligue Agora:** [932 321 892](tel:+351932321892) 
 **💬 WhatsApp:** [Clique aqui](https://wa.me/351932321892?text=Olá%2C%20preciso%20de%20instalar%20tomadas%20adicionais!) 

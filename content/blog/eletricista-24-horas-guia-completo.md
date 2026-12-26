@@ -260,7 +260,7 @@ Avaria elétrica no meio da noite? Sem corrente num domingo? Este guia completo 
 
 ### PASSO 1: Ligação (< 3 toques)
 
-**Você liga:** 932 321 892
+**consigo liga:** 932 321 892
 
 **Atendemos:** Máximo 3 toques, pessoa real
 
@@ -292,7 +292,7 @@ Avaria elétrica no meio da noite? Sem corrente num domingo? Este guia completo 
 - Material estimado: 20-50€
 - **Total estimado: 100-300€**
 
-**Você decide:** Aceita ou não
+**consigo decide:** Aceita ou não
 
 **Duração:** 1-2 minutos
 
@@ -304,7 +304,7 @@ Avaria elétrica no meio da noite? Sem corrente num domingo? Este guia completo 
 - SMS com hora prevista
 - Contacto direto técnico
 
-**Você recebe SMS:**
+**consigo recebe SMS:**
 "João a caminho. Chegada prevista 22h35. Viatura XX-00-XX. Tel: 932 321 892"
 
 ### PASSO 5: Chegada e Diagnóstico
@@ -315,7 +315,7 @@ Avaria elétrica no meio da noite? Sem corrente num domingo? Este guia completo 
 - Confirma orçamento exato
 - Explica o que vai fazer
 
-**Você aprova:** Preço final antes de começar
+**consigo aprova:** Preço final antes de começar
 
 **Duração diagnóstico:** 10-20 minutos
 
@@ -333,7 +333,7 @@ Avaria elétrica no meio da noite? Sem corrente num domingo? Este guia completo 
 
 **Recebe:**
 - Fatura detalhada
-- Garantia 12 meses
+- garantia do fabricante
 - Conselhos prevenção
 - Contacto follow-up
 
@@ -413,10 +413,10 @@ Avaria elétrica no meio da noite? Sem corrente num domingo? Este guia completo 
 **Ligue AGORA: 932 321 892**
 
 ✅ Atendimento em <3 toques
-✅ Resposta mediante confirmação garantida-90 minutos
+✅ Resposta mediante confirmação assegurada-90 minutos
 ✅ Equipamento completo na viatura
 ✅ Preços transparentes
-✅ Garantia 12 meses
+✅ garantia do fabricante
 ✅ Atendimento 24h/7d/7 dias
 
 **WhatsApp:** [Urgência elétrica](https://wa.me/351932321892?text=Urgência elétrica! Preciso ajuda)

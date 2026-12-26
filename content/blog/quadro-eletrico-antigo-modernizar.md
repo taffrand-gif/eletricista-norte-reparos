@@ -418,7 +418,7 @@ Em Trás-os-Montes, onde muitas casas têm 30-40 anos, quadros elétricos antigo
 ✅ Modernização completa de quadros 
 ✅ Fichas eletrotécnicas assinadas por técnico profissional incluída 
 ✅ Orçamento sem compromisso 
-✅ Garantia de 2 anos 
+✅ garantia do fabricante 
 ✅ Trabalhos em 1-3 dias 
 
 **📞 Ligue Agora:** [932 321 892](tel:+351932321892) 

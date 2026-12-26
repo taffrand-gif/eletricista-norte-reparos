@@ -39,7 +39,7 @@ export default function RelatedArticles({ currentArticleSlug }: RelatedArticlesP
  { 
  slug: 'protecao-contra-sobrecargas', 
  title: 'Proteção Contra Sobrecargas e Curto-Circuitos', 
- excerpt: 'Sistemas de proteção essenciais para garantir a segurança elétrica da sua casa.',
+ excerpt: 'Sistemas de proteção essenciais para assegurar a segurança elétrica da sua casa.',
  category: 'Segurança'
  },
  { 

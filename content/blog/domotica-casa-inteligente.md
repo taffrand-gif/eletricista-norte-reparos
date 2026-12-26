@@ -503,7 +503,7 @@ keywords: ["domótica", "casa inteligente", "automação", "smart home", "Trás-
 - Instalação profissional
 - Programação automações
 - Formação utilizador
-- Garantia 2 anos
+- garantia do fabricante
 
 ### Suporte Contínuo
 
@@ -513,7 +513,7 @@ keywords: ["domótica", "casa inteligente", "automação", "smart home", "Trás-
 - Resolução problemas
 - Contratos manutenção
 
-### Resposta Rápida
+### atendimento telefónico
 
 - **30-60 minutos** em Bragança, Mirandela, Macedo
 - Orçamento por escrito
@@ -534,7 +534,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 📞 **+351 932 321 892**
 💬 **[WhatsApp](https://wa.me/351932321892?text=Domótica%20casa%20inteligente)**
 
-**Resposta mediante confirmação garantida. Projeto personalizado sem compromisso.**
+**Resposta mediante confirmação assegurada. Projeto personalizado sem compromisso.**
 
 ---
 
