@@ -11,9 +11,9 @@ priority: "HIGH DEMAND"
 
 # Quadro Elétrico: Guia Completo de Manutenção e Segurança (2026)
 
-**O quadro elétrico é o coração da instalação elétrica da sua casa.** Um quadro bem mantido garante segurança e eficiência. Neste guia completo, vou mostrar-lhe **como fazer manutenção**, sinais de perigo, quando substituir e tudo sobre segurança do quadro elétrico.
+**O quadro elétrico é o coração da instalação elétrica da sua casa.** Um quadro bem mantido assegura segurança e eficiência. Neste guia completo, vou mostrar-lhe **como fazer manutenção**, sinais de perigo, quando substituir e tudo sobre segurança do quadro elétrico.
 
-> ⚠️ **Quadro com problemas?** Eletricista com experiência em Bragança: **[932 321 892](tel:+351932321892)** — Inspeção, manutenção e substituição com garantia.
+> ⚠️ **Quadro com problemas?** Eletricista com experiência em Bragança: **[932 321 892](tel:+351932321892)** — Inspeção, manutenção e substituição.
 
 ## 🔍 O Que É o Quadro Elétrico?
 
@@ -298,7 +298,7 @@ priority: "HIGH DEMAND"
 | Com Fichas eletrotécnicas assinadas por técnico profissional | Incluído |
 | Urgência 24h | +€100-200 |
 
-> 💡 **Precisa de inspeção ou substituição?** Eletricista com experiência: **[932 321 892](tel:+351932321892)** — Estimativa sem custo, trabalho garantido.
+> 💡 **Precisa de inspeção ou substituição?** Eletricista com experiência: **[932 321 892](tel:+351932321892)** — Estimativa sem custo, trabalho assegurado.
 
 ## 🛡️ Segurança do Quadro Elétrico
 
@@ -446,7 +446,7 @@ O quadro elétrico é **essencial para segurança** da sua casa:
 ✅ Substituição de disjuntores 
 ✅ Instalação de quadros novos 
 ✅ Fichas eletrotécnicas assinadas por técnico profissional incluído 
-✅ Garantia 2 anos no serviço 
+✅ garantia do fabricante nos equipamentos e peças 
 ✅ Orçamento por escrito, sem compromisso 
 ✅ Cobrimos Bragança, Mirandela, Trás-os-Montes e toda a região
 

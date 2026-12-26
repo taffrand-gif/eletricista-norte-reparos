@@ -372,7 +372,7 @@ Um quadro elétrico que dispara constantemente não é apenas um incómodo — �
 - Orçamento transparente antes de iniciar
 |- Eletricistas qualificados conforme normas em vigor
 - Fichas eletrotécnicas assinadas por técnico profissional incluída
-- Garantia de 2 anos em todo o trabalho
+- garantia do fabricante em todo o trabalho
 - Disponível Atendimento 24h/7d para urgências
 
 **Não espere que o problema se agrave. Um quadro que dispara hoje pode causar um incêndio amanhã.**

@@ -163,7 +163,7 @@ Chamar um eletricista ao domingo custa mais por várias razões legítimas:
 ✅ Diagnóstico profissional com equipamento
 ✅ Tempo de trabalho efetivo
 ✅ Conhecimento técnico com experiência
-✅ Garantia 12 meses no arranjo
+✅ garantia do fabricante no arranjo
 ✅ Limpeza após intervenção
 
 ### Deslocação Inclui:
@@ -265,9 +265,9 @@ Chamar um eletricista ao domingo custa mais por várias razões legítimas:
 
 ✅ Atendimento mediante confirmação Atendimento 24h/7d
 ✅ Estimativa sem custo por telefone
-✅ Resposta mediante confirmação garantida-90 minutos
+✅ Resposta mediante confirmação assegurada-90 minutos
 ✅ Preços transparentes sem surpresas
-✅ Garantia 12 meses
+✅ garantia do fabricante
 
 **WhatsApp:** [Clique para enviar mensagem](https://wa.me/351932321892?text=Olá, preciso de eletricista urgente ao domingo)
 

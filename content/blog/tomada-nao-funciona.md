@@ -288,7 +288,7 @@ Mecanismo de proteção infantil está bloqueado ou rígido.
 
 ## 💰 Custos de Arranjo
 
-### Soluções DIY (Faça Você Mesmo)
+### Soluções DIY (Faça consigo Mesmo)
 
 | Solução | Custo | Dificuldade | Risco |
 |---------|-------|-------------|-------|
@@ -311,7 +311,7 @@ Mecanismo de proteção infantil está bloqueado ou rígido.
 | Arranjar curto-circuito | €80-300 |
 | Urgência 24h | +€50-80 |
 
-> 💡 **Tomada não funciona?** Eletricista com experiência: **[932 321 892](tel:+351932321892)** — Diagnóstico rápido, arranjo garantida.
+> 💡 **Tomada não funciona?** Eletricista com experiência: **[932 321 892](tel:+351932321892)** — Diagnóstico rápido, arranjo assegurada.
 
 ## 🔍 Diagnóstico Completo Passo a Passo
 
@@ -474,7 +474,7 @@ Na maioria dos casos, tomada que não funciona tem **causa identificável e solu
 ✅ Diagnóstico rápido Atendimento mediante confirmação 
 ✅ Arranjo imediata 
 ✅ Materiais de qualidade em stock 
-✅ Garantia 1 ano no serviço 
+✅ garantia do fabricante nos equipamentos e peças 
 ✅ Preços transparentes 
 ✅ Técnico em sua casa em 30-45 minutos 
 ✅ Cobrimos Bragança, Mirandela, Trás-os-Montes e toda a região

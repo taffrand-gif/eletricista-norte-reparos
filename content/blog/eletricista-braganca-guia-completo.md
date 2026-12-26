@@ -12,7 +12,7 @@ Tudo o que precisa saber sobre contratar um eletricista em Bragança. Preços, c
 
 ## Cobertura e tempo de resposta em Bragança
 
-Bragança é a nossa Zona 3 (deslocação 30€, hora a 85€). Tempo médio de chegada: 34 minutos. Cobrimos todas as freguesias: Sé, Santa Maria, São Vicente, Meixedo, Mós, Coelhoso, e arredores. Para emergências, podemos estar no local em 30-45 minutos.
+Em Bragança e arredores, em dias úteis (09h–18h): 70 €/h + 30 € de deslocação; à noite, fins de semana e feriados: 100 €/h + 50 €. Cobrimos todas as freguesias: Sé, Santa Maria, São Vicente, Meixedo, Mós, Coelhoso, e arredores. A janela de chegada é confirmada por telefone e depende da situação operacional.
 
 ## Problemas elétricos mais frequentes em Bragança
 
@@ -20,7 +20,7 @@ Bragança tem muitas casas antigas com instalações elétricas obsoletas — pr
 
 ## Preços eletricista em Bragança
 
-Diagnóstico elétrico a partir de 90€, substituição de quadro elétrico a partir de 280€ (inclui certificação), avaria urgente a partir de 110€, iluminação LED a partir de 75€. Todos os preços incluem deslocação na Zona 3.
+Trabalhos fora da grille horária publicada são orçamentados por escrito antes da intervenção.
 
 ## Certificação elétrica em Bragança
 
@@ -32,4 +32,4 @@ Se vai vender, comprar ou alugar um imóvel em Bragança, vai precisar de um cer
 
 **Norte Reparos** — Serviço profissional no distrito de Bragança. Atendimento 24h, 7 dias por semana. Orçamentos por telefone ou WhatsApp: **+351 932 321 892**
 
-Servimos Bragança e todas as freguesias envolventes. Ligue já — Resposta mediante confirmação garantida.
+Servimos Bragança e todas as freguesias envolventes. Ligue já — Resposta mediante confirmação assegurada.

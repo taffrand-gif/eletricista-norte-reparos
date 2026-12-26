@@ -392,7 +392,7 @@ Contacte imediatamente se:
 ### 1. Use Lâmpadas de Qualidade
 - Philips, Osram, Ledvance
 - Evite marcas muito baratas
-- Verifique garantia (mínimo 2 anos)
+- Verifique garantia do fabricante (2 anos)
 
 ### 2. Instalação Correta
 - Aperte bem a lâmpada
@@ -466,7 +466,7 @@ Uma lâmpada que pisca não é apenas irritante — pode indicar **problemas el�
 - Diagnóstico preciso com equipamento profissional
 - Arranjo rápida (30-90 minutos)
 - Materiais de qualidade (Philips, Legrand, Schneider)
-- Garantia de 2 anos no trabalho
+- garantia do fabricante nos equipamentos e peças
 - Disponível Atendimento 24h/7d para urgências
 
 **Não ignore o problema. Lâmpada que pisca pode indicar perigo de incêndio.**

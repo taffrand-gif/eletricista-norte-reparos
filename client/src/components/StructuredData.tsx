@@ -120,7 +120,7 @@ export default function StructuredData() {
  "foundingDate": config.company.yearEstablished,
  "knowsLanguage": ["pt-PT"],
  "currenciesAccepted": "EUR",
- "paymentAccepted": ["Cash", "Credit Card", "Bank Transfer", "MB WAY"],
+ "paymentAccepted": ["Cash", "Credit Card", "Bank Transfer", "MB Way"],
  "makesOffer": config.services.map(service => ({
  "@type": "Offer",
  "itemOffered": {
@@ -314,7 +314,7 @@ export default function StructuredData() {
  ],
  "priceRange":"€€",
  "currenciesAccepted": "EUR",
- "paymentAccepted": ["Cash", "Credit Card", "Bank Transfer", "MB WAY"],
+ "paymentAccepted": ["Cash", "Credit Card", "Bank Transfer", "MB Way"],
  "knowsLanguage": ["pt-PT"],
  "slogan": "Serviço 24h/7d em Trás-os-Montes • Orçamento por escrito"
  };

@@ -31,7 +31,7 @@ export default function Servicos() {
  'Instalação de tomadas e interruptores',
  'Proteção com disjuntores diferenciais',
  'Cumprimento das normas de segurança',
- 'Garantia no material e mão de obra'
+ 'garantia do fabricante nos equipamentos e peças'
  ],
  image: '/images-optimized/services/service-quadro-eletrico.jpg',
  priceRange: 'A partir de €200'
@@ -92,7 +92,7 @@ export default function Servicos() {
  </h1>
  <p className="text-xl mb-8 max-w-3xl">
  Serviços elétricos completos para residências, comércios e indústrias.
- Profissionais com experiência, materiais de qualidade e garantia no serviço.
+ Profissionais com experiência, materiais de qualidade e garantia do fabricante nos equipamentos e peças.
  </p>
  <div className="flex flex-col sm:flex-row gap-4">
  <a
@@ -187,7 +187,7 @@ export default function Servicos() {
  },
  {
  question: "Oferecem garantia nos serviços?",
- answer: "Sim, oferecemos garantia do fabricante nos equipamentos e peças de mão de obra e garantia do fabricante nos materiais fornecidos por nós."
+ answer: "Sim, Os equipamentos e peças têm a garantia do fabricante."
  },
  {
  question: "Trabalham com urgências Atendimento 24h/7d?",

@@ -197,7 +197,7 @@ export default function Chaves() {
  Trabalhamos em ambientes com alta humidade como termas e spas.
  Utilizamos materiais específicos: interruptores à prova de água,
  iluminação IP68, e sistemas de proteção contra condensação
- para garantir segurança máxima.
+ para assegurar segurança máxima.
  </p>
  </div>
  </div>

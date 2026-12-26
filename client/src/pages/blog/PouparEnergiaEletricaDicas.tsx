@@ -228,7 +228,7 @@ const PouparEnergiaEletricaDicas: React.FC = () => {
  </div>
  <div className="bg-white p-6 rounded-xl border border-gray-200">
  <h3 className="font-bold text-gray-900 mb-2">9. Manter a Instalação Elétrica em Bom Estado</h3>
- <p className="text-gray-700">Fios danificados, ligações soltas e quadros elétricos antigos causam perdas de energia. Uma revisão periódica garante eficiência e segurança.</p>
+ <p className="text-gray-700">Fios danificados, ligações soltas e quadros elétricos antigos causam perdas de energia. Uma revisão periódica assegura eficiência e segurança.</p>
  </div>
  <div className="bg-white p-6 rounded-xl border border-gray-200">
  <h3 className="font-bold text-gray-900 mb-2">10. Considerar Energia Solar</h3>

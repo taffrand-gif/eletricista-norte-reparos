@@ -119,7 +119,7 @@ export default function PoupancaEnergiaInverno() {
  {
  numero: 8,
  titulo: "Instale Sensores de Movimento",
- descricao: "Em corredores, garagens e exteriores, sensores garantem que as luzes só acendem quando necessário.",
+ descricao: "Em corredores, garagens e exteriores, sensores asseguram que as luzes só acendem quando necessário.",
  poupanca: "30-50% na iluminação dessas zonas",
  investimento: "15€ - 40€ por sensor"
  },

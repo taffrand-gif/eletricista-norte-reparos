@@ -61,7 +61,7 @@ Atendemos toda a cidade de Bragança e arredores:
 - **Bairros Residenciais** - São Lázaro, Santa Apolónia
 - **Áreas Rurais** - Até 30km do centro
 
-### Equipamento Profissional que Garante Qualidade
+### Equipamento Profissional que assegura Qualidade
 
 Trabalhamos apenas com equipamento de marcas reconhecidas:
 - **Ferramentas Knipex e Wiha** - Durabilidade e precisão
@@ -81,7 +81,7 @@ Trabalhamos apenas com equipamento de marcas reconhecidas:
 **Resposta:** Aceitamos dinheiro, transferência bancária, MB Way e cartão de débito/crédito.
 
 ### Oferecem garantia nos serviços de urgência?
-**Resposta:** Sim, todos os serviços têm garantia de 12 meses para mão-de-obra e 24 meses para materiais fornecidos por nós.
+**Resposta:** Sim. Os equipamentos e peças têm a garantia do fabricante.
 
 ## Dicas para Prevenir Emergências Eléctricas
 

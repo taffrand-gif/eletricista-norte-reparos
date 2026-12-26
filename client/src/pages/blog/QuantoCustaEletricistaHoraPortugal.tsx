@@ -23,7 +23,7 @@ export default function QuantoCustaEletricistaHoraPortugal() {
  {
  question: 'Como funciona o pagamento em Trás-os-Montes?',
  answer:
- 'A Norte Reparos emite fatura com NIF após cada intervenção. O pagamento é combinado no orçamento por escrito (multibanco, MBWAY, numerário ou transferência). Não se cobra nada antes do orçamento estar aprovado por escrito pelo cliente.',
+ 'A Norte Reparos emite fatura com NIF após cada intervenção. O pagamento é combinado no orçamento por escrito (Multibanco, MB Way, numerário ou transferência). Não se cobra nada antes do orçamento estar aprovado por escrito pelo cliente.',
  },
  {
  question: 'Posso pedir um orçamento sem compromisso?',

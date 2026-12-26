@@ -276,7 +276,7 @@ const QuandoTrocarInstalacaoEletrica: React.FC = () => {
  </div>
  <div className="bg-white p-6 rounded-xl border border-gray-200">
  <h3 className="font-bold text-gray-900 mb-2">Posso renovar apenas parte da instalação?</h3>
- <p className="text-gray-700">Sim, é possível fazer renovações parciais — por exemplo, substituir apenas o quadro elétrico ou renovar um andar. No entanto, para garantir segurança total, recomenda-se a renovação completa quando a instalação tem mais de 30 anos.</p>
+ <p className="text-gray-700">Sim, é possível fazer renovações parciais — por exemplo, substituir apenas o quadro elétrico ou renovar um andar. No entanto, para assegurar segurança total, recomenda-se a renovação completa quando a instalação tem mais de 30 anos.</p>
  </div>
  </div>
  <script type="application/ld+json">
@@ -286,7 +286,7 @@ const QuandoTrocarInstalacaoEletrica: React.FC = () => {
  "mainEntity": [
  { "@type": "Question", "name": "É obrigatório renovar a instalação elétrica?", "acceptedAnswer": { "@type": "Answer", "text": "Não existe obrigação legal de renovar, exceto em caso de venda ou arrendamento do imóvel, onde é necessário um certificado de instalação elétrica válido. No entanto, por questões de segurança, é altamente recomendado renovar instalações com mais de 30 anos." } },
  { "@type": "Question", "name": "Quanto tempo demora a renovação completa?", "acceptedAnswer": { "@type": "Answer", "text": "Para um apartamento T2, a renovação completa demora entre 3 e 5 dias úteis. Para moradias maiores, pode demorar 1 a 2 semanas. Durante a obra, é possível manter eletricidade parcial na maioria dos casos." } },
- { "@type": "Question", "name": "Posso renovar apenas parte da instalação?", "acceptedAnswer": { "@type": "Answer", "text": "Sim, é possível fazer renovações parciais — por exemplo, substituir apenas o quadro elétrico ou renovar um andar. No entanto, para garantir segurança total, recomenda-se a renovação completa quando a instalação tem mais de 30 anos." } }
+ { "@type": "Question", "name": "Posso renovar apenas parte da instalação?", "acceptedAnswer": { "@type": "Answer", "text": "Sim, é possível fazer renovações parciais — por exemplo, substituir apenas o quadro elétrico ou renovar um andar. No entanto, para assegurar segurança total, recomenda-se a renovação completa quando a instalação tem mais de 30 anos." } }
  ]
  })}
  </script>
@@ -302,7 +302,7 @@ const QuandoTrocarInstalacaoEletrica: React.FC = () => {
  <div className="md:w-3/4">
  <h3 className="text-2xl font-bold text-gray-900 mb-2">Sobre o Autor</h3>
  <p className="text-gray-700 mb-4">
- A equipa Norte Reparos, com 12 anos de atividade na região, é especializada em renovação de instalações elétricas. Realizamos diagnóstico, testes e correção de não conformidades para garantir a segurança e conformidade da sua instalação.
+ A equipa Norte Reparos, com 12 anos de atividade na região, é especializada em renovação de instalações elétricas. Realizamos diagnóstico, testes e correção de não conformidades para assegurar a segurança e conformidade da sua instalação.
  </p>
  <p className="text-gray-600">Para questões técnicas ou orçamentos, contacte através do telefone ou WhatsApp acima.</p>
  </div>

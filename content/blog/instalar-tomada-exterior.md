@@ -195,7 +195,7 @@ O código IP indica a proteção contra sólidos e líquidos:
 
 ## 💰 Custos: DIY vs Profissional
 
-### Opção DIY (Faça Você Mesmo)
+### Opção DIY (Faça consigo Mesmo)
 
 **Materiais:** €80-180
 - Tomada IP65: €15-35
@@ -231,7 +231,7 @@ O código IP indica a proteção contra sólidos e líquidos:
 ✅ Instalação conforme normas 
 ✅ Testes de segurança 
 ✅ Fichas eletrotécnicas assinadas por técnico profissional (se necessário) 
-✅ Garantia 2 anos 
+✅ garantia do fabricante 
 
 **Tempo de instalação:** 1-2 horas
 
@@ -354,7 +354,7 @@ A instalação de tomada no exterior requer **cuidados especiais de segurança**
 ✅ Instalação conforme normas RTIEBT 
 ✅ Fichas eletrotécnicas assinadas por técnico profissional incluído 
 ✅ Materiais de qualidade (IP65) 
-✅ Garantia 2 anos no serviço 
+✅ garantia do fabricante nos equipamentos e peças 
 ✅ Técnico em sua casa em 30-45 minutos 
 ✅ Cobrimos Bragança, Mirandela, Trás-os-Montes e toda a região
 

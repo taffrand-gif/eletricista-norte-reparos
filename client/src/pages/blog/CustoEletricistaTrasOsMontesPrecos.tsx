@@ -96,7 +96,7 @@ const CustoEletricistaTrasOsMontesPrecos: React.FC = () => {
  Contratar um eletricista em <Link to="/servicos">Trás-os-Montes</Link> envolve variáveis únicas da região: distâncias grandes,
  casas com décadas (ou séculos) de idade, condições climáticas rigorosas e menor disponibilidade
  de profissionais especializados. Neste guia completo, apresento uma tabela detalhada de preços
- médios para 2026, fatores específicos da região que influenciam os custos, e como garantir
+ médios para 2026, fatores específicos da região que influenciam os custos, e como assegurar
  orçamentos justos e transparentes.
  </p>
  </div>
@@ -353,7 +353,7 @@ const CustoEletricistaTrasOsMontesPrecos: React.FC = () => {
  <div className="mt-6 p-6 bg-green-50 border border-green-200 rounded-xl">
  <h4 className="font-bold text-green-800 text-lg mb-2">💡 Dica para Poupar:</h4>
  <p className="text-green-700">
- Para renovações, considere fazer a <strong>demolição e preparo</strong> você mesmo
+ Para renovações, considere fazer a <strong>demolição e preparo</strong> consigo mesmo
  (retirar tomadas antigas, abrir roços simples). Isto pode reduzir a mão-de-obra em
  20-30%. Mas <strong>NUNCA</strong> mexa na parte elétrica ativa - deixe sempre para o profissional.
  </p>
@@ -380,9 +380,9 @@ const CustoEletricistaTrasOsMontesPrecos: React.FC = () => {
  <div className="flex items-start gap-4">
  <div className="bg-amber-100 text-amber-800 rounded-full w-8 h-8 flex items-center justify-center flex-shrink-0">2</div>
  <div>
- <h4 className="font-bold text-gray-900 mb-2">Comprar os materiais você mesmo</h4>
+ <h4 className="font-bold text-gray-900 mb-2">Comprar os materiais consigo mesmo</h4>
  <p className="text-gray-700">
- Peça lista de materiais ao eletricista e compre você em grandes superfícies
+ Peça lista de materiais ao eletricista e compre consigo em grandes superfícies
  (Leroy Merlin, AKI) ou online. Economiza 15-30% na margem do profissional.
  Mas <strong>compre exatamente o especificado</strong> - não troque marcas.
  </p>

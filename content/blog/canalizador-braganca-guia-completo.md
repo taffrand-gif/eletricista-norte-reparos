@@ -20,7 +20,7 @@ Bragança tem um parque habitacional envelhecido, com muitas casas construídas 
 
 ## Preços médios em Bragança
 
-Os preços praticados na nossa empresa são tabelados por zonas. Para Bragança (Zona 3), a deslocação é de 30€ e o preço-hora da mão de obra é 80€/h. Exemplos de preços fixos: desentupimento a partir de 110€, busca de fuga a partir de 150€, reparação urgente a partir de 110€. Todos os valores são comunicados ao telefone antes da deslocação.
+Os preços praticados na nossa empresa seguem a grille publicada: em dias úteis (09h–18h), 70 €/h + 30 € de deslocação; à noite, fins de semana e feriados, 100 €/h + 50 € de deslocação. Todos os valores são comunicados ao telefone antes da deslocação.
 
 ## Porquê escolher Norte Reparos em Bragança
 
@@ -32,4 +32,4 @@ Temos experiência, temos equipamento profissional (câmaras termográficas FLIR
 
 **Norte Reparos** — Serviço profissional no distrito de Bragança. Atendimento 24h, 7 dias por semana. Orçamentos por telefone ou WhatsApp: **+351 928 484 451**
 
-Servimos Bragança e todas as freguesias envolventes. Ligue já — Resposta mediante confirmação garantida.
+Servimos Bragança e todas as freguesias envolventes. Ligue já — Resposta mediante confirmação assegurada.

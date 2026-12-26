@@ -449,7 +449,7 @@ keywords: ["proteção sobretensão", "DPS", "raios", "picos tensão", "Trás-os
 - Materiais qualidade
 - Teste funcionamento
 - Certificado instalação
-- Garantia 2 anos
+- garantia do fabricante
 
 ### Manutenção Preventiva
 
@@ -458,7 +458,7 @@ keywords: ["proteção sobretensão", "DPS", "raios", "picos tensão", "Trás-os
 - Substituição se necessário
 - Contratos disponíveis
 
-### Resposta Rápida
+### atendimento telefónico
 
 - **30-60 minutos** em Bragança, Mirandela, Macedo
 - 24h/7d incluindo feriados
@@ -479,7 +479,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 📞 **+351 932 321 892**
 💬 **[WhatsApp](https://wa.me/351932321892?text=Proteção%20sobretensão)**
 
-**Resposta mediante confirmação garantida. Proteja equipamentos antes tempestade.**
+**Resposta mediante confirmação assegurada. Proteja equipamentos antes tempestade.**
 
 ---
 

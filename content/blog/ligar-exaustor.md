@@ -479,10 +479,10 @@ Instalar um exaustor é **investimento essencial** para manter ar saudável (eli
 |- Eletricistas qualificados conforme normas em vigor
 - Instalação conforme normas elétricas
 - Teste completo de extração
-- Garantia de 1 ano no trabalho
+- garantia do fabricante nos equipamentos e peças
 - Orçamento transparente sem surpresas
 
-**Respire ar saudável. Instalação profissional garante eficácia e segurança.**
+**Respire ar saudável. Instalação profissional assegura eficácia e segurança.**
 
 ---
 

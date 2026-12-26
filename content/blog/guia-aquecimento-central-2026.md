@@ -120,7 +120,7 @@ Os preços médios nacionais em 2026:
 5. **Referências verificáveis** (clientes anteriores)
 6. **Fatura detalhada** sempre
 7. **Orçamento por escrito** antes do trabalho
-8. **Garantia** de 1 ano mínimo nos trabalhos
+8. **Garantia do fabricante nos equipamentos e peças**
 9. **Equipa qualificada** (não apenas o dono)
 10. **Equipamento próprio** (não aluga)
 

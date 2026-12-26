@@ -112,7 +112,7 @@ Contratos anteriores a 2007 não precisam (mas recomendado).
 - Ampliação >50% instalação
 
 **Porquê:**
-Garantir instalação conforme normas desde início.
+assegurar instalação conforme normas desde início.
 
 **Consequência sem certificado:**
 - EDP não liga contador

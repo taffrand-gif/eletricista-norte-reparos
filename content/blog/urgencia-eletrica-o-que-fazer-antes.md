@@ -7,7 +7,7 @@ category: "Segurança"
 excerpt: "Guia urgência elétrica: como agir nos primeiros minutos, cortar corrente com segurança, documentar problema e preparar intervenção."
 image: "/images-optimized/blog/blog-seguranca-urgencia.webp"
 metaTitle: "Urgência Elétrica: O Que Fazer Antes | Guia"
-metaDescription: "Urgência elétrica: desligue quadro, não toque água, documente problema. 8 erros fatais evitar. Resposta mediante confirmação garantida-90min. Ligue 932 321 892!"
+metaDescription: "Urgência elétrica: desligue quadro, não toque água, documente problema. 8 erros fatais evitar. Resposta mediante confirmação assegurada-90min. Ligue 932 321 892!"
 keywords: ["urgência elétrica o que fazer", "como cortar corrente casa", "emergência elétrica", "cheiro queimado eletricidade"]
 schema:
  type: "HowTo"
@@ -206,7 +206,7 @@ Inundação atingiu tomadas/quadro.
 ### ❌ ERRO #2: Religar Disjuntor Repetidamente
 
 **Situação:**
-Disjuntor dispara, você religa, dispara novamente.
+Disjuntor dispara, consigo religa, dispara novamente.
 
 **NUNCA:**
 Religar mais de 2 vezes.
@@ -352,7 +352,7 @@ Se sem luz, eletricista precisa ver.
 **Perguntar:**
 - O que causou problema
 - Como prevenir
-- Garantia arranjo
+- garantia do fabricante nos equipamentos e peças
 
 ### Após Intervenção (15 min)
 
@@ -363,7 +363,7 @@ Se sem luz, eletricista precisa ver.
 
 **Receber:**
 - Fatura detalhada
-- Garantia por escrito
+- fatura com NIF e garantia do fabricante nos equipamentos e peças
 - Contacto follow-up
 
 **Testar:**
@@ -398,7 +398,7 @@ Se sem luz, eletricista precisa ver.
 - Problema rede EDP
 - Ligar 800 506 506 (EDP Distribuição)
 
-**Se só você SEM corrente:**
+**Se só consigo SEM corrente:**
 - Problema sua instalação
 - Ligar eletricista
 
@@ -495,11 +495,11 @@ Se sem luz, eletricista precisa ver.
 **Ligue IMEDIATAMENTE: 932 321 892**
 
 ✅ Atendimento <3 toques
-✅ Resposta mediante confirmação garantida-90 minutos
+✅ Resposta mediante confirmação assegurada-90 minutos
 ✅ Atendimento 24h/7d/7 dias
 ✅ Equipamento completo
 ✅ Orçamento antes arranjar
-✅ Garantia 12 meses
+✅ garantia do fabricante
 
 **WhatsApp:** [Urgência AGORA](https://wa.me/351932321892?text=URGÊNCIA ELÉTRICA! Preciso ajuda imediata)
 

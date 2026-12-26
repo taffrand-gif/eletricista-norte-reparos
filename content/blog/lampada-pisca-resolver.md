@@ -364,7 +364,7 @@ priority: "HIGH DEMAND"
 **Qualidade:**
 - Marcas: Philips, Osram, GE, Ledvance
 - Evite marcas desconhecidas muito baratas
-- Garantia mínima 2 anos
+- garantia do fabricante
 
 **Compatibilidade:**
 - LED regulável se tem dimmer
@@ -439,7 +439,7 @@ R: SIM, mas verifique: potência máxima, se tem dimmer (use LED regulável), es
 - ✅ Atendimento 24h/7d (urgências elétricas)
 - ✅ Eletricista com experiência chega Atendimento mediante confirmação
 - ✅ Diagnóstico grátis (se contratar serviço)
-- ✅ Garantia 12 meses em todos os serviços
+- ✅ garantia do fabricante nos equipamentos e peças
 - ✅ Certificação elétrica incluída
 
 💬 **WhatsApp:** [Clique para falar connosco](https://wa.me/351932321892?text=Olá,%20tenho%20uma%20lâmpada%20que%20pisca%20e%20preciso%20de%20ajuda)

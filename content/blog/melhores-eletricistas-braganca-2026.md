@@ -112,7 +112,7 @@ Pedir apólice seguro (nome, validade, valor)
 
 **Red flag:** Chega só com chave fendas e alicate
 
-### 7. Garantia Trabalho
+### 7. garantia do fabricante nos equipamentos e peças
 
 **Mínimo aceitável:** 12 meses
 
@@ -123,7 +123,7 @@ Pedir apólice seguro (nome, validade, valor)
 - Material instalado
 - Defeitos instalação
 
-**Por escrito:** Sempre exigir garantia escrita
+**Por escrito:** Sempre exigir fatura com NIF e garantia do fabricante nos equipamentos e peças
 
 **Red flag:** "Não dou garantia, faço bem à primeira"
 
@@ -240,7 +240,7 @@ Saber se pode deixar chaves
 
 **Porquê suspeito:**
 - Risco desaparecer com dinheiro
-- Sem garantia trabalho feito
+- Sem garantia do fabricante nos equipamentos e peças feito
 - Sinal má gestão financeira
 
 **Aceitável:** 30-50% sinal, resto após conclusão
@@ -325,7 +325,7 @@ Saber se pode deixar chaves
 
 - [ ] Recebeu fatura detalhada
 - [ ] Recebeu Fichas eletrotécnicas assinadas por técnico profissional (se aplicável)
-- [ ] Recebeu garantia por escrito
+- [ ] Recebeu fatura com NIF e garantia do fabricante nos equipamentos e peças
 - [ ] Trabalho testado e funcional
 - [ ] Área limpa
 
@@ -387,7 +387,7 @@ Cobertura completa danos
 ### ✅ Preços Transparentes
 Orçamento escrito detalhado, sem surpresas
 
-### ✅ Garantia 5 Anos
+### ✅ garantia do fabricante
 Material + mão obra
 
 ### ✅ Disponível Atendimento 24h/7d
@@ -399,7 +399,7 @@ Megger, multímetro, detetor cabos
 ### ✅ Reviews 4.9/5
 500+ clientes satisfeitos
 
-### ✅ Limpeza Garantida
+### ✅ Limpeza assegurada
 Proteções + limpeza após trabalho
 
 ### ✅ Comunicação Clara
@@ -419,7 +419,7 @@ Explicamos tudo em português simples
 ✅ Orçamento por escrito, sem compromisso
 ✅ Fichas eletrotécnicas assinadas por técnico profissional verificável
 ✅ 15+ anos experiência
-✅ Garantia 5 anos
+✅ garantia do fabricante
 ✅ Preços transparentes
 ✅ Reviews 4.9/5
 

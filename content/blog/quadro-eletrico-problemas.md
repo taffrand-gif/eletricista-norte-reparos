@@ -235,7 +235,7 @@ TOTAL: 11-15 circuitos
 - Diferencial defeituoso → Substituir €60-120
 - Instalação antiga → Arranjar fugas €150-500
 
-**IMPORTANTE:** Diferencial que desarma está a PROTEGER você! Não desative!
+**IMPORTANTE:** Diferencial que desarma está a PROTEGER consigo! Não desative!
 
 ### 7. Quadro Sobreaquecido (1,5% dos casos)
 
@@ -277,7 +277,7 @@ TOTAL: 11-15 circuitos
 
 **Solução:** Identificar e etiquetar circuitos €40-80
 
-**DIY:** Pode fazer você mesmo:
+**DIY:** Pode fazer consigo mesmo:
 1. Desligue 1 disjuntor de cada vez
 2. Verifique o que desligou
 3. Etiquete no quadro
@@ -401,7 +401,7 @@ TOTAL: 11-15 circuitos
 
 ## Manutenção Preventiva do Quadro
 
-### Inspeção Anual (Você Mesmo):
+### Inspeção Anual (consigo Mesmo):
 
 **O que verificar:**
 1. Quadro limpo (sem pó)
@@ -448,7 +448,7 @@ R: SIM! Sem diferencial = risco eletrocussão. Fusíveis = proteção inadequada
 
 ## Conclusão: Quadro Elétrico é Investimento em Segurança
 
-**Quadro elétrico moderno protege sua família e casa.** Investimento de €600-1.200 garante segurança, previne incêndios e cumpre lei. Quadros antigos (30+ anos) são bombas-relógio - substituição não é despesa, é necessidade.
+**Quadro elétrico moderno protege sua família e casa.** Investimento de €600-1.200 assegura segurança, previne incêndios e cumpre lei. Quadros antigos (30+ anos) são bombas-relógio - substituição não é despesa, é necessidade.
 
 ### 🚨 Problema no Quadro Elétrico? Ligue JÁ!
 
@@ -460,7 +460,7 @@ R: SIM! Sem diferencial = risco eletrocussão. Fusíveis = proteção inadequada
 - ✅ Inspeção completa do quadro €80-150
 - ✅ Substituição quadro completo €600-1.500
 - ✅ Fichas eletrotécnicas assinadas por técnico profissional incluída
-- ✅ Garantia 12 meses em todos os serviços
+- ✅ garantia do fabricante nos equipamentos e peças
 
 💬 **WhatsApp:** [Emergência elétrica](https://wa.me/351932321892?text=Olá,%20tenho%20problema%20no%20quadro%20elétrico!)
 

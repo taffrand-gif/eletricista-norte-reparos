@@ -130,13 +130,13 @@ O preço de uma instalação elétrica completa varia significativamente conform
 **Resposta:** Todos os valores mencionados são sem IVA (23%). O IVA aplica-se sobre o total da fatura.
 
 ### Posso comprar os materiais eu mesmo para economizar?
-**Resposta:** Sim, mas recomendamos a orientação do electricista para garantir compatibilidade. Alguns profissionais oferecem desconto na mão-de-obra se o cliente fornecer materiais.
+**Resposta:** Sim, mas recomendamos a orientação do electricista para assegurar compatibilidade. Alguns profissionais oferecem desconto na mão-de-obra se o cliente fornecer materiais.
 
 ### Há diferença de preço entre zonas urbanas e rurais?
 **Resposta:** Sim, em zonas rurais pode haver acréscimo de 10-20% devido a deslocamentos e logística.
 
-### Oferecem financiamento ou pagamento faseado?
-**Resposta:** Sim, para obras acima de €3.000 oferecemos planos de pagamento em 3-12 meses sem juros.
+### Quais as formas de pagamento?
+**Resposta:** Pagamento em dinheiro, Multibanco, MB Way, transferência bancária ou cartão. Fatura com NIF.
 
 ## Conclusão: Investimento que Valoriza o Seu Imóvel
 

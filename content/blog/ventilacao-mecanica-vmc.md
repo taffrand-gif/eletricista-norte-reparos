@@ -395,7 +395,7 @@ keywords: ["VMC", "ventilação mecânica", "humidade casa", "bolor", "Trás-os-
 
 **Duplo fluxo**:
 - Filtros entrada: 6-12 meses (€20-60)
-- Filtros extração: 12-24 meses (€15-40)
+- Filtros extração: garantia do fabricante (€15-40)
 - Depende poluição exterior
 
 **Simples fluxo**:
@@ -470,12 +470,12 @@ keywords: ["VMC", "ventilação mecânica", "humidade casa", "bolor", "Trás-os-
 - Verificação débitos
 - Garantia funcionamento
 
-### Resposta Rápida
+### atendimento telefónico
 
 - **30-60 minutos** em Bragança, Mirandela, Macedo
 - Orçamento por escrito
 - Instalação agendada
-- Garantia 2 anos
+- garantia do fabricante
 
 ## 🌍 Cobertura
 
@@ -491,7 +491,7 @@ Atendemos **86 cidades** em Trás-os-Montes:
 📞 **+351 932 321 892**
 💬 **[WhatsApp](https://wa.me/351932321892?text=VMC%20ventilação)**
 
-**Resposta mediante confirmação garantida. Projeto personalizado sem compromisso.**
+**Resposta mediante confirmação assegurada. Projeto personalizado sem compromisso.**
 
 ---
 

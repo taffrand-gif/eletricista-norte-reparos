@@ -15,7 +15,7 @@ priority: "HIGH DEMAND"
 
 ## ⚠️ AVISO DE SEGURANÇA CRÍTICO
 
-**Disjuntor que desarma está a PROTEGER você!**
+**Disjuntor que desarma está a PROTEGER consigo!**
 
 **NUNCA faça isto:**
 - Forçar disjuntor que desarma repetidamente
@@ -515,7 +515,7 @@ R: SIM! 20+ anos = desgaste, pode não proteger adequadamente. Substitua por seg
 
 ## Conclusão: Disjuntor Protege Sua Vida
 
-**Disjuntor que desarma está a fazer seu trabalho - proteger você e sua casa.** Não force, não desative, não ignore. Investimento de €60-120 em diagnóstico previne incêndio de €50.000+. Sua segurança não tem preço!
+**Disjuntor que desarma está a fazer seu trabalho - proteger consigo e sua casa.** Não force, não desative, não ignore. Investimento de €60-120 em diagnóstico previne incêndio de €50.000+. Sua segurança não tem preço!
 
 ### 🚨 Disjuntor Desarma Constantemente? Ligue JÁ!
 
@@ -526,7 +526,7 @@ R: SIM! 20+ anos = desgaste, pode não proteger adequadamente. Substitua por seg
 - ✅ Diagnóstico completo €60-120
 - ✅ Substituir disjuntor €40-80
 - ✅ Adicionar circuito €150-400
-- ✅ Garantia 12 meses
+- ✅ garantia do fabricante
 - ✅ Fichas eletrotécnicas assinadas por técnico profissional incluída
 
 💬 **WhatsApp:** [Emergência elétrica](https://wa.me/351932321892?text=Olá,%20o%20disjuntor%20desarma%20constantemente!)
