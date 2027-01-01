@@ -12,8 +12,10 @@
     "check": "tsc --noEmit",
     "test": "node --test scripts/check-sitemap-drift.test.mjs",
     "format": "prettier --write .",
-    "lint": "eslint . --ext .ts,.tsx --max-warnings 0",
-    "optimize-images": "node scripts/optimize-images.js"
+    "lint": "eslint client/src shared",
+    "optimize-images": "node scripts/optimize-images.js",
+    "ci:quality": "node scripts/ci/quality-gate.mjs",
+    "ci:static": "python3 -I scripts/ci/check_static.py --served-root client/public --baseline scripts/ci/static-baseline.json"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",
