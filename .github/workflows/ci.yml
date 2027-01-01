@@ -6,9 +6,13 @@ on:
   pull_request:
     branches: [ main ]
 
+permissions:
+  contents: read
+
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
 
     steps:
     - uses: actions/checkout@v4
@@ -23,6 +27,19 @@ jobs:
 
     - name: Install dependencies
       run: npm ci --legacy-peer-deps
+
+    # Served static pages (client/public): script balance, no text left in <head>,
+    # no empty <h1>, every JSON parses. Known issues: scripts/ci/static-baseline.json.
+    - name: Static guard
+      run: npm run ci:static
+
+    # tsc --noEmit + eslint (client/src, shared). Ceiling per file|code in
+    # scripts/ci/quality-baseline.json: known debt passes, any new error fails.
+    - name: Quality gate (types + lint)
+      run: npm run ci:quality
+
+    - name: Unit tests
+      run: npm test
 
     - name: Build
       run: npm run build
