@@ -190,6 +190,7 @@
     {"source": "/blog/quanto-custa-instalar-alarme-casa.html", "statusCode": 410, "destination": "/"},
     {"source": "/blog/quanto-custa-instalar-alarme", "statusCode": 410, "destination": "/"},
     {"source": "/blog/quanto-custa-instalar-alarme.html", "statusCode": 410, "destination": "/"},
+    {"source": "/blog/quanto-custa-instalar-alarme/", "statusCode": 410, "destination": "/"},
         {"source": "/eletricista-fonfra", "statusCode": 410, "destination": "/"},
     {"source": "/eletricista-fonfra.html", "statusCode": 410, "destination": "/"},
     {"source": "/eletricista-gallegos-del-ro.html", "statusCode": 410, "destination": "/"},
