@@ -5053,9 +5053,14 @@
     },
     {
       "source": "/(.*)",
-      "destination": "/app"
+      "destination": "/api/404"
     }
   ],
+  "functions": {
+    "api/404.js": {
+      "includeFiles": ["data/valid-routes.json", "dist/public/404.html", "dist/public/index.html"]
+    }
+  },
   "headers": [
     {
       "source": "/assets/(.*)",
