@@ -83,6 +83,9 @@ export default function TransparencePrix() {
  // Taux horaire et majorations (RÈGLE OFFICIELLE Philippe)
  const tauxHoraire = {
  base: "70€/hora",
+ // 20-BUSINESS-FACTS pricing.night_weekend_holiday : 100 €/hora (noite, fim de semana, feriado)
+ weekend: "100 €/hora",
+ urgent: "100 €/hora",
  majoracao: "Noite, fim de semana e feriado: 100 €/hora + deslocação 50 €",
  deplacement: "30 € (dia) / 50 € (noite, fim de semana e feriado)"
  };
@@ -120,7 +123,7 @@ export default function TransparencePrix() {
  return (
  <>
  <SEOHead
- title={`Preços do Eletricista em Trás-os-Montes | ${config.name}`}
+ title={`Preços do Eletricista em Trás-os-Montes | ${config.businessName}`}
  description="Preços publicados: 70 €/h em dias úteis (9h–18h), 100 €/h fora desse horário, fins de semana e feriados. Deslocação 30 €/50 €. Orçamento por escrito."
  />
  <Header />
