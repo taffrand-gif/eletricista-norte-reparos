@@ -1,0 +1,9 @@
+{
+ "_note": "Known issues (file|kind) at generation time. New files/kinds fail CI; fix them, then regenerate with --write-baseline.",
+ "entries": [
+  "client/public/aquecimento-eletrico-macedo.html|head",
+  "client/public/domotica-casa-inteligente.html|head",
+  "client/public/eletricista-abacas.html|head",
+  "client/public/melhor-avaria-vila-real.html|head"
+ ]
+}

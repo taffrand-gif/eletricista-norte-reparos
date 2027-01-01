@@ -135,3 +135,6 @@ _indexing/
 *.bak-*
 *.orig
 *.rej
+
+# Scripts CI Python
+__pycache__/
