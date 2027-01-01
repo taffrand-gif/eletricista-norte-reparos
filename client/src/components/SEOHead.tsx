@@ -3,12 +3,23 @@
 import { useEffect } from 'react';
 import { useSite } from '@/contexts/SiteContext';
 import { useLocation } from 'wouter';
-export default function SEOHead() {
+type SEOHeadProps = {
+ title?: string;
+ description?: string;
+ canonical?: string;
+};
+export default function SEOHead({ title, description, canonical: canonicalUrl }: SEOHeadProps = {}) {
  const { config } = useSite();
  const [location] = useLocation();
  useEffect(() => {
- // Atualizar título do documento
- document.title = config.title;
+ // Título/descrição da rota (props) têm prioridade sobre o título/descrição globais.
+ // Este componente está no layout: no montagem inicial corre DEPOIS da página;
+ // por isso não sobrescreve o que a página já definiu (props ou Helmet data-rh).
+ const ownsTitle = !!document.querySelector('title[data-rh="true"], title[data-seo-page]');
+ if (!ownsTitle) {
+ document.title = title ?? config.title;
+ if (title) document.querySelector('title')?.setAttribute('data-seo-page', 'true');
+ }
  // Definir idioma
  document.documentElement.lang = 'pt-PT';
  // Função auxiliar para atualizar ou criar meta tag
@@ -28,7 +39,11 @@ export default function SEOHead() {
  element.setAttribute(attribute, value);
  };
  // Meta tags básicas
- updateMetaTag('meta[name="description"]', 'content', config.description);
+ const ownsDesc = !!document.querySelector('meta[name="description"][data-rh="true"], meta[name="description"][data-seo-page]');
+ if (!ownsDesc) {
+ updateMetaTag('meta[name="description"]', 'content', description ?? config.description);
+ if (description) document.querySelector('meta[name="description"]')?.setAttribute('data-seo-page', 'true');
+ }
  updateMetaTag('meta[name="author"]', 'content', config.name);
  updateMetaTag('meta[name="robots"]', 'content', 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1');
  updateMetaTag('meta[name="googlebot"]', 'content', 'index, follow');
@@ -67,7 +82,7 @@ export default function SEOHead() {
  document.head.appendChild(hreflang);
  }
  hreflang.href = `https://${config.domain}`;
- }, [config, location]);
+ }, [config, location, title, description, canonicalUrl]);
  return null; // Este componente não renderiza nada
 }
 // Estender interface Window para TypeScript

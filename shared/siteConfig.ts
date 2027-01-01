@@ -88,6 +88,8 @@ export interface SiteConfig {
  // Service metadata for dynamic routing
  serviceName: string;
  serviceSlug: string;
+ // Marca publicada (footer, title) — utilisée dans le JSON-LD author/publisher
+ businessName: string;
 }
 
 // GRELHA TARIFÁRIA 2026
@@ -172,6 +174,7 @@ export const siteConfig: SiteConfig = {
  // Service routing metadata
  serviceName: 'Eletricista',
  serviceSlug: 'eletricista',
+ businessName: 'Norte Reparos',
 
  // Testimonials for Testimonials component
  testimonials: [

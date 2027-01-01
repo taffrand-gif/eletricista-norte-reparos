@@ -1,17 +1,11 @@
 {
- "_note": "Dette de types/lint au 2027-01-01 (f2c669111b). Plafond par fichier|code: il ne peut que baisser. Nouvelles erreurs = CI rouge. Regénérer après correction: node scripts/ci/quality-gate.mjs --update (revue du diff obligatoire).",
+ "_note": "Dette de types/lint au 2027-01-01 (e5ac3a0c1e). Plafond par fichier|code: il ne peut que baisser. Nouvelles erreurs = CI rouge. Regénérer après correction: node scripts/ci/quality-gate.mjs --update (revue du diff obligatoire).",
  "tsc": {
   "client/src/components/GoogleReviews.tsx|TS2339": 2,
   "client/src/pages/CityServicePage.tsx|TS2339": 11,
   "client/src/pages/CityServicePage.tsx|TS7006": 2,
   "client/src/pages/CityServicePage.tsx|TS2503": 1,
-  "client/src/pages/FAQ.tsx|TS2322": 1,
   "client/src/pages/InstalacaoEletrica.tsx|TS2322": 1,
-  "client/src/pages/QuantoTempoDemoraInstalarTomada.tsx|TS2339": 2,
-  "client/src/pages/QuantoTempoDemoraTrocarQuadroEletrico.tsx|TS2339": 2,
-  "client/src/pages/QuantoTempoSemLuzCasa.tsx|TS2339": 2,
-  "client/src/pages/TransparencePrix.tsx|TS2322": 1,
-  "client/src/pages/TransparencePrix.tsx|TS2339": 2,
   "shared/types.ts|TS2307": 1
  },
  "eslint": {

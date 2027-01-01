@@ -83,7 +83,9 @@ function normalizeSeoHead(html) {
   }
   for (const f of found) html = html.replace(f.raw, '');
 
-  const descRe = /<meta\s+name=["']description["']\s+content="([^"]*)"/i;
+  // La regex englobe la balise entière (attributs intermédiaires, « /> ») : sinon le
+  // remplacement laissait un « > » orphelin après la meta (famille R145).
+  const descRe = /<meta(?=[^>]*\sname=["']description["'])[^>]*?\scontent="([^"]*)"[^>]*?>/i;
   const dm = descRe.exec(html);
   let desc = dm ? dm[1].replace(/\s+/g, ' ').trim() : '';
   if (!desc || desc.length < 80 || desc.length > 160) {
@@ -107,6 +109,12 @@ function normalizeSeoHead(html) {
     if (dm) html = html.replace(dm[0], tag);
     else html = html.replace(/<\/head>/i, `${tag}\n</head>`);
   }
+  // Une seule meta description : le rendu cumule Helmet + SEOHead global. On garde
+  // la première (normalisée ci-dessus, priorité au titre/description de la route)
+  // et on retire les doublons.
+  let firstDesc = true;
+  html = html.replace(/<meta(?=[^>]*\sname=["']description["'])[^>]*?\scontent="[^"]*"[^>]*?>/gi,
+    (tag) => (firstDesc ? ((firstDesc = false), tag) : ''));
   return html.replace(/<\/head>/i, `<title>${title.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')}</title>\n</head>`);
 }
 
