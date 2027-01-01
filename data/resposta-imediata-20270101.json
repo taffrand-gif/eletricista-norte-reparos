@@ -1,0 +1,217 @@
+{
+ "site": "eletricista-norte-reparos",
+ "version": "20270101",
+ "root": "client/public",
+ "phone": "+351932321892",
+ "phone_fmt": "+351 932 321 892",
+ "wa": "351932321892",
+ "pages": {
+  "blog/como-ligar-interruptor-duplo": {
+   "direct": "Para ligar um interruptor duplo, a fase entra no borne L e sai em dois retornos: L1 alimenta a primeira lâmpada e L2 a segunda, com cabo de 1,5 mm² e neutro direto às duas lâmpadas. Desligue a energia antes.",
+   "faqs": [
+    {
+     "q": "Como ligar um interruptor duplo passo a passo?",
+     "a": "Corte a energia no disjuntor do circuito e confirme com um detetor de tensão. No interruptor, o fio de fase entra no borne L. Ligam-se dois retornos, um em L1 e outro em L2, cada um até à sua lâmpada. Na caixa da lâmpada, o retorno liga-se ao casquilho e o neutro passa direto até às duas lâmpadas. Use cabo de 1,5 mm² e fixe bem cada ligação antes de voltar a ligar a energia."
+    }
+   ]
+  },
+  "blog/como-ligar-interruptor-simples": {
+   "direct": "Ligar um interruptor simples tem três ligações: a fase entra no borne L, o retorno sai do borne L1 até à lâmpada e o neutro segue direto até à lâmpada. O interruptor corta apenas a fase. Nunca use o azul como retorno.",
+   "faqs": [
+    {
+     "q": "Como ligar um interruptor simples com dois fios?",
+     "a": "Num interruptor simples com dois fios, um é a fase e o outro é o retorno para a lâmpada. A fase chega ao borne L, vinda do quadro, e o retorno sai pelo borne L1 até ao casquilho da lâmpada. O neutro não passa pelo interruptor: vai direto até à lâmpada. Assim, o interruptor só corta a fase, o que é obrigatório por segurança. Se faltar fase na caixa, o problema está no circuito."
+    }
+   ]
+  },
+  "blog/guia-cores-fios-eletricos": {
+   "direct": "Em Portugal, pelo RTIEBT, o fio de fase pode ser castanho, preto ou cinzento, o neutro é azul-claro e o fio de proteção (terra) é verde-amarelo. O verde-amarelo nunca serve de fase ou neutro. Perante dúvida, meça a tensão antes de ligar.",
+   "faqs": [
+    {
+     "q": "Qual é a cor do fio fase e do fio neutro em Portugal?",
+     "a": "O fio de fase (L), com 230 V, pode ser castanho, preto ou cinzento. O fio de neutro (N) é sempre azul-claro. O fio de proteção (PE) é verde-amarelo e liga-se à terra, nunca à fase nem ao neutro. Instalações antigas podem ter fios pretos usados como fase ou mesmo como retorno; por isso, em dúvida, confirme com um multímetro ou pedra de toque antes de intervir, sempre com a energia cortada."
+    }
+   ]
+  },
+  "blog/como-ligar-interruptor-e-tomada": {
+   "direct": "Interruptor e tomada podem ficar no mesmo espelho, mas só em circuitos compatíveis. A tomada precisa de fase, neutro e terra, e a sua ligação não deve passar pelo interruptor. Se faltar neutro ou terra na caixa, não improvise: chame um eletricista.",
+   "faqs": [
+    {
+     "q": "Como ligar tomada e interruptor juntos?",
+     "a": "No mesmo espelho, o interruptor usa a fase e o retorno para a lâmpada, e a tomada precisa de fase, neutro e terra, ligados diretamente ao circuito dela. Não se aproveitam os fios do interruptor para alimentar a tomada: a tomada não pode ficar atrás do interruptor. Se o circuito da luz não tem neutro ou terra na caixa, é preciso puxar fios novos. Circuitos diferentes exigem condutores próprios."
+    }
+   ]
+  },
+  "blog/como-instalar-tomada-eletrica": {
+   "direct": "Para instalar uma tomada em Portugal, corte a energia no quadro e ligue três fios: fase no borne L, neutro no borne N e terra no borne de terra, em cima ao centro. Use cabo de 2,5 mm² num circuito dedicado.",
+   "faqs": [
+    {
+     "q": "Como ligar uma tomada com três fios em Portugal?",
+     "a": "Num circuito habitual com cabo de 2,5 mm², a tomada tem três bornes: L para a fase (castanho ou preto), N para o neutro (azul-claro) e o borne de terra, em cima e ao centro, para o verde-amarelo. Corte a energia, confirme a ausência de tensão e ligue cada fio ao borne certo, bem apertado. Depois volte a montar a tampa antes de religar. Uma ligação invertida ou uma terra mal fixada é um risco real."
+    }
+   ]
+  },
+  "blog/como-instalar-sensor-movimento-guia": {
+   "direct": "Para instalar um sensor de movimento ligado a uma lâmpada, corte a energia e ligue a fase ao borne L do sensor, o retorno à lâmpada ao borne do sensor e o neutro direto à lâmpada. Ajuste o tempo de corte.",
+   "faqs": [
+    {
+     "q": "Como ligar um sensor de movimento a uma lâmpada?",
+     "a": "O sensor interrompe a fase, tal como um interruptor. A fase chega ao borne L do sensor, o retorno sai do sensor e segue até à lâmpada, e o neutro passa direto até à lâmpada. Em sensores de parede, confirme o esquema do fabricante, porque alguns pedem fase permanente para alimentar o recetor. No exterior, use um modelo adequado à chuva, com boa fixação."
+    }
+   ]
+  },
+  "blog/como-instalar-regulador-intensidade-luz": {
+   "direct": "Para instalar um regulador de intensidade (dimmer), o regulador substitui o interruptor: a fase entra, o retorno sai para a lâmpada e o neutro vai direto. Confirme que as lâmpadas são compatíveis com o dimmer, para evitar cintilação ou ruído.",
+   "faqs": [
+    {
+     "q": "Posso usar um regulador de intensidade com lâmpadas LED?",
+     "a": "Sim, desde que as lâmpadas e o regulador sejam compatíveis. Muitos dimmers modernos são indicados para LED, mas algumas lâmpadas LED cintilam ou fazem ruído com reguladores antigos de lâmpada incandescente. Confirme na embalagem se a lâmpada é regulável e respeite a carga mínima do regulador. Na ligação, o dimmer fica no lugar do interruptor: fase, retorno e neutro direto."
+    }
+   ]
+  },
+  "blog/como-instalar-campainha-sem-fios": {
+   "direct": "Para instalar uma campainha sem fios, fixe o botão à porta com pilha e ligue o recetor à tomada ou a uma caixa elétrica, conforme o modelo. Emparelhe pelo botão de ligação e escolha um toque distinto.",
+   "faqs": [
+    {
+     "q": "Como instalar uma campainha sem fios à tomada?",
+     "a": "Os modelos mais simples têm um recetor que se liga diretamente a uma tomada de 230 V e um botão com pilha junto da porta. Depois de ligado, prima o botão de emparelhamento no recetor e, de seguida, o botão da porta. O alcance depende das paredes da casa. Se o recetor não tiver fichas, a alimentação deve ser feita por um eletricista na caixa elétrica mais próxima."
+    }
+   ]
+  },
+  "blog/como-instalar-estores-eletricos": {
+   "direct": "Para ligar estores elétricos, o motor tem habitualmente fase, neutro e dois condutores de subida e descida, ligados a um interruptor ou comando próprio. Corte a energia e respeite o esquema do fabricante, que varia de motor para motor.",
+   "faqs": [
+    {
+     "q": "Como ligar um motor de estores elétricos?",
+     "a": "Um motor de estore elétrico tem normalmente três condutores de alimentação (fase, neutro e terra, quando existe) e dois de comando, um para subir e outro para descer. O comando é feito por um interruptor de dois botões ou por um módulo de automação. Os motores não são todos iguais: alguns são de 230 V e outros de 24 V, com esquemas diferentes. Use o esquema do fabricante antes de ligar."
+    }
+   ]
+  },
+  "blog/como-instalar-motor-portao-eletrico": {
+   "direct": "Ligar o motor de um portão elétrico exige uma alimentação protegida no quadro, uma caixa de comando e os dispositivos de segurança obrigatórios, como as fotocélulas. A ligação do motor, dos fins de curso e dos comandos deve seguir o esquema do fabricante.",
+   "faqs": [
+    {
+     "q": "Como ligar o motor de um portão elétrico na energia?",
+     "a": "A energia chega à caixa de comando a partir de um circuito protegido no quadro, com cabo adequado e terra. Na caixa de comando ligam-se o motor, os fins de curso, as fotocélulas e o comando (botão ou telecomando), segundo o esquema do fabricante. As fotocélulas são obrigatórias por segurança. Para portões de duas folhas, confirme o tipo de motorização antes de comprar o kit."
+    }
+   ]
+  },
+  "blog/como-instalar-tomada-inteligente-wifi": {
+   "direct": "Para instalar uma tomada inteligente WiFi, ligue-a como uma tomada normal (fase, neutro e terra), abra a aplicação do fabricante e junte o aparelho à rede WiFi de 2,4 GHz. Depois, defina horários e controlos pelo telemóvel ou por voz.",
+   "faqs": [
+    {
+     "q": "Como configurar uma tomada inteligente WiFi?",
+     "a": "Depois da instalação, baixe a aplicação do fabricante e crie uma conta. A tomada entra em modo de ligação, geralmente ao premir o botão durante alguns segundos. Na aplicação, escolha adicionar dispositivo e ligue-a à rede WiFi de 2,4 GHz, que é a compatível com a maioria destas tomadas. Confirme se precisa de neutro na caixa. Para tomadas de parede, a ligação elétrica tem de ser feita com a energia cortada."
+    }
+   ]
+  },
+  "blog/domotica-casa-inteligente-guia-completo": {
+   "direct": "A domótica numa casa começa com poucos passos: escolher uma plataforma, começar pela iluminação e pelas tomadas inteligentes e só depois avançar para sensores e aquecimento. O eletricista verifica a instalação de base antes de qualquer automação.",
+   "faqs": [
+    {
+     "q": "Preciso de eletricista para instalar domótica?",
+     "a": "Para aparelhos que se ligam a uma tomada, como tomadas inteligentes ou lâmpadas WiFi, não é necessário eletricista: basta configurar a aplicação. Mas interruptores inteligentes, módulos no quadro ou sensores ligados à instalação exigem trabalho elétrico. Antes de automatizar, é bom verificar se o quadro, a terra e os circuitos estão em bom estado. Instalações antigas podem não aceitar bem os módulos."
+    }
+   ]
+  },
+  "blog/luzes-piscam-em-casa-causas": {
+   "direct": "Quando as luzes piscam em casa, as causas mais comuns são uma ligação solta, lâmpadas ou drivers LED com defeito, um disjuntor ou diferencial fraco ou uma potência contratada insuficiente. Piscar frequente justifica um diagnóstico por eletricista.",
+   "faqs": [
+    {
+     "q": "Porque é que as luzes piscam quando ligo um aparelho forte?",
+     "a": "Se as luzes tremem ou piscam ao ligar o forno, a máquina de lavar ou um aparelho de grande potência, o problema costuma estar na alimentação: potência contratada no limite, um disjuntor ou diferencial a falhar ou ligações soltas nos bornes. Também pode ser uma lâmpada LED ou driver com defeito, mas nesse caso só pisca essa lâmpada. Se for em toda a casa, peça um diagnóstico."
+    }
+   ]
+  },
+  "blog/diferencial-disjuntor-para-que-serve": {
+   "direct": "O disjuntor protege os fios contra sobrecargas e curto-circuitos. O diferencial (ID) protege as pessoas: dispara quando deteta uma fuga de corrente, por exemplo num aparelho com defeito. Os dois são obrigatórios no quadro elétrico e têm funções diferentes.",
+   "faqs": [
+    {
+     "q": "Qual é a diferença entre disjuntor e diferencial?",
+     "a": "O disjuntor corta o circuito quando a corrente passa acima do valor permitido, seja por sobrecarga, seja por curto-circuito, protegendo os cabos de aquecerem e arderem. O diferencial compara a corrente que entra com a que sai e dispara quando há uma fuga, por exemplo para a carcaça de um aparelho ou para a água. Protege as pessoas contra eletrocussão. Num quadro elétrico devem existir os dois."
+    }
+   ]
+  },
+  "blog/como-saber-se-tomada-tem-terra": {
+   "direct": "Para saber se uma tomada tem terra, use um testador de tomadas que se liga à ficha: as luzes indicam se a fase, o neutro e a terra estão presentes e corretos. Visualmente, confirme se existe fio verde-amarelo ligado ao borne de terra.",
+   "faqs": [
+    {
+     "q": "É perigoso ter uma tomada sem terra?",
+     "a": "Sim. Sem ligação à terra, uma fuga de corrente numa carcaça metálica, como uma máquina de lavar ou um frigorífico, pode passar pelo corpo de quem lhe toca, porque não há caminho alternativo para a corrente. O diferencial do quadro ajuda a proteger, mas não substitui a terra. Em zonas húmidas, como casas de banho e cozinhas, a terra é ainda mais importante."
+    }
+   ]
+  },
+  "blog/tomada-queimada-perigos-solucoes": {
+   "direct": "Uma tomada queimada é perigosa: desligue o disjuntor desse circuito, não a volte a usar e chame um eletricista. O calor da tomada indica muitas vezes uma ligação solta ou uma sobrecarga, e o problema pode estar no fio por trás da caixa.",
+   "faqs": [
+    {
+     "q": "Porque é que uma tomada fica queimada?",
+     "a": "As causas mais comuns são bornes mal apertados, que aquecem com a passagem da corrente, e circuitos sobrecarregados com extensões e fichas múltiplas. Também pesam fios com isolamento envelhecido e tomadas de qualidade fraca. O calor faz derreter o plástico e, às vezes, queima o fio por trás da caixa. Trocar só a tomada pode não resolver: é preciso verificar a ligação inteira."
+    }
+   ]
+  },
+  "blog/fio-derretido-causas-perigos": {
+   "direct": "Cheiro a fio queimado em casa é sinal de perigo. Corte a energia do circuito no quadro e não volte a usar as tomadas afetadas. Costuma vir de uma ligação solta, uma sobrecarga ou um aparelho com defeito: chame um eletricista.",
+   "faqs": [
+    {
+     "q": "Posso continuar a usar a tomada se o cheiro a fio queimado desapareceu?",
+     "a": "Não. Um cheiro que desaparece não significa que o problema desapareceu. Uma ligação solta ou um isolamento danificado pode continuar a aquecer sem se notar. Mantenha a tomada fora de uso e chame um eletricista para abrir a caixa e verificar os bornes e os fios. Se houver fumo, fios a descoberto ou chamas, corte a energia geral e chame ajuda."
+    }
+   ]
+  },
+  "blog/curto-circuito-causas-prevencao": {
+   "direct": "O curto-circuito acontece quando a fase e o neutro (ou a terra) se tocam sem passar pela carga, provocando faíscas, calor e risco de incêndio. As causas mais comuns são cabos danificados, ligações soltas e aparelhos com defeito.",
+   "faqs": [
+    {
+     "q": "Quais são as causas mais comuns de um curto-circuito em casa?",
+     "a": "As causas mais comuns são cabos com isolamento danificado, por roedores, pregos ou desgaste, ligações soltas nos bornes de tomadas e interruptores, aparelhos com defeito e adaptadores ou extensões sobrecarregadas. Também aparecem por água a entrar em caixas elétricas. Prevenir passa por inspecionar o quadro, não sobrecarregar os circuitos e mandar reparar cabos danificados. O diagnóstico com câmara térmica ajuda a encontrar pontos quentes."
+    }
+   ]
+  },
+  "blog/potencia-contratada-como-aumentar": {
+   "direct": "Para aumentar a potência contratada, primeiro saiba a potência atual, na fatura ou na área de cliente da distribuidora. Depois, peça o aumento ao comercializador. Em casas antigas, o ramal ou o quadro podem precisar de revisão antes.",
+   "faqs": [
+    {
+     "q": "Como aumentar a potência do contador da luz?",
+     "a": "A potência contratada aparece na fatura e na área de cliente do comercializador, com o contador. O pedido de aumento é feito ao comercializador de energia, que trata do processo com a distribuidora. Antes de avançar, um eletricista deve verificar se o quadro, os cabos e o diferencial suportam a nova potência, sobretudo em instalações antigas. Se os disjuntores disparam sem todos os aparelhos ligados, também pode haver um problema na instalação."
+    }
+   ]
+  },
+  "blog/poupar-energia-eletrica-dicas": {
+   "direct": "Poupar energia em casa começa em pequenas mudanças: trocar as lâmpadas por LED, desligar os aparelhos em standby, regular o frigorífico e a temperatura, usar termoacumulador com temporizador e lavar a roupa a frio e com a máquina cheia.",
+   "faqs": [
+    {
+     "q": "Qual é a forma mais rápida de poupar energia elétrica em casa?",
+     "a": "As trocas com efeito mais rápido são as lâmpadas LED em toda a casa e o desligar dos aparelhos em standby, como televisores, recetores e carregadores. Depois, regular o frigorífico à temperatura certa e afastá-lo da parede, usar temporizador no termoacumulador e lavar a roupa a baixa temperatura. Um eletricista pode também verificar o quadro e a iluminação para reduzir consumos permanentes."
+    }
+   ]
+  },
+  "blog/preco-eletricista-portugal": {
+   "direct": "Em Portugal, o preço de um eletricista depende do serviço, da região e da urgência. Na Norte Reparos, em Trás-os-Montes, a mão de obra custa 70 €/hora em dias úteis (09:00–18:00), mais 30 € de deslocação, com orçamento escrito antes da intervenção.",
+   "faqs": [
+    {
+     "q": "Quanto custa um eletricista à hora em Trás-os-Montes?",
+     "a": "Em dias úteis, das 09:00 às 18:00, a mão de obra custa 70 €/hora TTC e a deslocação 30 €. À noite, aos fins de semana e feriados, custa 100 €/hora TTC e a deslocação 50 €. Valores TTC, IVA incluído. Cada hora iniciada é devida e o orçamento é por escrito antes da intervenção. Os preços de materiais são indicados à parte, conforme o trabalho."
+    }
+   ]
+  },
+  "blog/quanto-custa-instalacao-eletrica-completa": {
+   "direct": "Uma instalação elétrica completa não tem preço por metro quadrado fiável: depende dos pontos, do tipo de parede, do quadro e da certificação. Peça uma visita para orçamento. A Norte Reparos cobra 70 €/hora TTC em dias úteis, mais 30 € de deslocação.",
+   "faqs": [
+    {
+     "q": "Qual é o preço de uma instalação elétrica residencial por metro quadrado?",
+     "a": "Um preço por metro quadrado não é fiável, porque duas casas com a mesma área podem ter metade dos pontos. O valor real depende do número de tomadas, interruptores e circuitos, do tipo de parede (tijolo, pladur ou pedra), do quadro elétrico e da certificação DGEG com Ficha Eletrotécnica. O orçamento faz-se por escrito depois de conhecer a casa. Na Norte Reparos, a mão de obra é de 70 €/hora TTC em dias úteis, mais deslocação."
+    }
+   ]
+  },
+  "blog/tabela-preco-instalacao-eletrica-residencial": {
+   "direct": "Na Norte Reparos, a tabela de instalação elétrica residencial parte de uma base simples: mão de obra de 70 €/hora TTC em dias úteis (09:00–18:00) e deslocação de 30 €. À noite e fim de semana, 100 €/hora.",
+   "faqs": [
+    {
+     "q": "Qual é o preço da mão de obra de eletricista e da deslocação em Trás-os-Montes?",
+     "a": "Em dias úteis, das 09:00 às 18:00: 70 €/hora TTC de mão de obra e 30 € de deslocação. À noite, aos fins de semana e feriados: 100 €/hora TTC e 50 € de deslocação. Valores TTC, IVA incluído. Cada hora iniciada é devida. O orçamento é escrito antes da intervenção e a deslocação é devida quando realizada. Os materiais são indicados conforme o trabalho."
+    }
+   ]
+  }
+ }
+}
