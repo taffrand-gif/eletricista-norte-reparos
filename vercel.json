@@ -3,7 +3,7 @@
   "outputDirectory": "dist/public",
   "devCommand": "npm run dev",
   "installCommand": "npm install --legacy-peer-deps",
-  "framework": "vite",
+  "framework": null,
   "redirects": [
     {"source": "/", "has": [{"type": "host", "value": "www.eletricista-norte-reparos.pt"}], "destination": "https://eletricista-norte-reparos.pt/", "statusCode": 301},
     {"source": "/blog/como-instalar-interruptor", "destination": "/blog/como-ligar-interruptor-simples", "statusCode": 301},
