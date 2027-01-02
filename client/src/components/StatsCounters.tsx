@@ -8,7 +8,7 @@ interface CounterProps {
  prefix?: string;
 }
 function AnimatedCounter({ end, duration = 2000, suffix = '', prefix = '' }: CounterProps) {
- const [count, setCount] = useState(0);
+ const [count, setCount] = useState(end); // snapshot prérendu = valeur finale (pas 0)
  const [isVisible, setIsVisible] = useState(false);
  const ref = useRef<HTMLDivElement>(null);
  useEffect(() => {
@@ -59,7 +59,7 @@ export default function StatsCounters() {
  { value: 4.9, suffix: '/5', label: 'Avaliação Clientes', icon: '🌟' },
  ]
  : [
- { value: 24, suffix: '/7', label: 'Serviço disponível', icon: '⚡' },
+ { value: 24, suffix: '/7', label: 'Atendimento telefónico', icon: '⚡' },
  { value: 70, suffix: '€', label: 'Preço hora (sem surpresas)', icon: '💶' },
  { value: 100, suffix: '%', label: 'Orçamento prévio', icon: '📋' },
  { value: 2, suffix: ' anos', label: 'garantia do fabricante nos equipamentos e peças', icon: '🛡️' },

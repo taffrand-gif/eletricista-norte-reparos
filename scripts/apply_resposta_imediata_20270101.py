@@ -21,7 +21,7 @@ BASELINE = Path("scripts/ci/resposta-imediata-baseline-20270101.json")
 MARK = 'data-resposta-imediata="20270101"'
 STYLE = ("background:#fff;border:1px solid #ffcc80;border-left:5px solid #FF6B35;"
          "border-radius:10px;padding:20px;margin:24px auto;max-width:920px")
-BLOCK_RE = re.compile(r'\n?<section class="resposta-imediata" aria-label="Resposta imediata" ' + re.escape(MARK) + r'[\s\S]*?</section>\n?')
+BLOCK_RE = re.compile(r'\n?<section class="resposta-imediata" aria-label="(?:Resposta imediata|Atendimento telefónico 24h/24)" ' + re.escape(MARK) + r'[\s\S]*?</section>\n?')
 LD_RE = re.compile(r'(<script\b[^>]*type="application/ld\+json"[^>]*>)([\s\S]*?)(</script>)')
 H1_RE = re.compile(r"<h1\b[^>]*>([\s\S]*?)</h1>", re.I)
 
@@ -122,8 +122,8 @@ def render_block(cat, entry):
     p = entry["faqs"][0]
     phone, fmt, wa = cat["phone"], cat["phone_fmt"], cat["wa"]
     return (
-        f'\n<section class="resposta-imediata" aria-label="Resposta imediata" {MARK} style="{STYLE}">\n'
-        f'<h2 style="margin-top:0">Resposta imediata</h2>\n'
+        f'\n<section class="resposta-imediata" aria-label="Atendimento telefónico 24h/24" {MARK} style="{STYLE}">\n'
+        f'<h2 style="margin-top:0">Atendimento telefónico 24h/24</h2>\n'
         f'<p>{esc(entry["direct"])}</p>\n'
         f'<p><strong>{esc(p["q"])}</strong> {esc(p["a"])}</p>\n'
         f'<p><a href="tel:{phone}">{fmt}</a> · <a href="https://wa.me/{wa}">WhatsApp</a></p>\n'
