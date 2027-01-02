@@ -15,7 +15,8 @@
     "lint": "eslint client/src shared",
     "optimize-images": "node scripts/optimize-images.js",
     "ci:quality": "node scripts/ci/quality-gate.mjs",
-    "ci:static": "python3 -I scripts/ci/check_static.py --served-root client/public --baseline scripts/ci/static-baseline.json"
+    "ci:static": "python3 -I scripts/ci/check_static.py --served-root client/public --baseline scripts/ci/static-baseline.json",
+    "ci:links": "python3 -I scripts/ci/check_links_enr.py --baseline scripts/ci/links-baseline-enr.json"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",
